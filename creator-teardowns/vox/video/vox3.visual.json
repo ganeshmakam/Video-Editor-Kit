@@ -1,0 +1,76 @@
+{
+  "id": "vox3",
+  "duration_s": 31.92,
+  "fps": 30.0,
+  "width": 720,
+  "height": 1280,
+  "cuts": [
+    2.667,
+    5.2,
+    7.0,
+    9.633,
+    11.933,
+    13.0,
+    14.767,
+    15.3,
+    28.133
+  ],
+  "shots_s": [
+    2.667,
+    2.533,
+    1.8,
+    2.633,
+    2.3,
+    1.067,
+    1.767,
+    0.533,
+    12.833,
+    3.792
+  ],
+  "cuts_per_10s": 2.82,
+  "median_shot_s": 2.42,
+  "zooms": [
+    {
+      "t": 7.0,
+      "kind": "punch",
+      "scale": 0.5,
+      "duration_s": 0.0,
+      "on_cut": true
+    },
+    {
+      "t": 9.633,
+      "kind": "punch",
+      "scale": 2.0,
+      "duration_s": 0.0,
+      "on_cut": true
+    },
+    {
+      "t": 9.667,
+      "kind": "push",
+      "scale": 0.96,
+      "duration_s": 1.0,
+      "on_cut": false
+    },
+    {
+      "t": 11.933,
+      "kind": "punch",
+      "scale": 0.56,
+      "duration_s": 0.0,
+      "on_cut": true
+    },
+    {
+      "t": 28.133,
+      "kind": "punch",
+      "scale": 2.0,
+      "duration_s": 0.0,
+      "on_cut": true
+    }
+  ],
+  "zooms_per_min": 9.4,
+  "sheets": [
+    "C:\\Video-Editor-Kit\\creator-teardowns\\vox\\sheets\\vox3-01.jpg",
+    "C:\\Video-Editor-Kit\\creator-teardowns\\vox\\sheets\\vox3-02.jpg",
+    "C:\\Video-Editor-Kit\\creator-teardowns\\vox\\sheets\\vox3-03.jpg",
+    "C:\\Video-Editor-Kit\\creator-teardowns\\vox\\sheets\\vox3-04.jpg"
+  ]
+}

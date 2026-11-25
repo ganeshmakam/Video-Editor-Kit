@@ -1,0 +1,129 @@
+{
+  "handle": "diego-almeda",
+  "name": "DIEGO Almeda",
+  "name_on_screen": "DIOGO ALMEIDA (TypeSafe AI launch film)",
+  "videos": 1,
+  "source": "Reference/Sample-For-Video-Editing.mp4, 176.4s, 848x480, 23.976 fps",
+  "aspect": "16:9",
+  "pace": {
+    "wpm": 156,
+    "max_pause_s": 0.9,
+    "pause_median_s": 0.54,
+    "cuts_per_10s": 2.8,
+    "median_shot_s": 3.0,
+    "talking_head_share_pct": 37,
+    "graphics_share_pct": 63,
+    "longest_run_without_a_visual_change_s": 3.0
+  },
+  "zoom": {
+    "per_min": 0,
+    "kind": "none",
+    "note": "No punch-ins on the face. Variety comes from cutting between two camera angles and from the graphics, which do move (pan, push, tilt)."
+  },
+  "structure": [
+    { "t": "0.0-7.4", "beat": "Cold open. Profile close-up, no music, a typed lower-third window builds his credentials line by line." },
+    { "t": "7.4-17.7", "beat": "Pixel-block wipe to a white grid canvas. Music starts. Diagram explains the back story." },
+    { "t": "17.7-26.4", "beat": "Back to face for the question, then white canvas for the answer." },
+    { "t": "26.4-36.7", "beat": "Pink stage: the problem (three cards), then black stage: three flaws on a rotating list." },
+    { "t": "36.7-51.0", "beat": "Longest face section (14s), two angles alternating about every 3s, every line carries a text treatment." },
+    { "t": "51.0-59.7", "beat": "Product name reveal on black (particle ring), music thins out, then three features and an acronym tree." },
+    { "t": "59.7-102.8", "beat": "Proof: side-by-side terminal race, diagrams, a 3D bar field, a bar chart with his picture inset." },
+    { "t": "102.8-134.0", "beat": "Benefits on face, then numbers: counter to 100x, price, bar chart, scatter plot." },
+    { "t": "134.0-147.7", "beat": "Close on face, tagline in boxes on black, logo and URL." },
+    { "t": "147.7-176.4", "beat": "Joke disclaimer card on pink, text fills in word by word, quiet music." }
+  ],
+  "camera": {
+    "angles": 2,
+    "a_cam": "Front-on medium shot, subject centred, warm wood-slat wall, orange bench. Used for direct statements.",
+    "b_cam": "Profile close-up from his right, subject on the right half of frame, looking off camera, soft window background. Leaves the left half empty for text.",
+    "alternation": "A and B swap about every 3 seconds inside a face section, on a sentence or clause boundary.",
+    "wardrobe": "A different T-shirt in every chapter (8 outfits). The shirt text is a joke that matches the chapter. It marks chapters without a title card."
+  },
+  "stages": {
+    "note": "Every full-screen graphic sits on one of three flat backgrounds. The background changes when the topic changes.",
+    "white": { "bg": "#FFFFFF", "grid": "#F9F9F9 thin lines, large squares", "ink": "#000000", "use": "explaining how something works" },
+    "pink": { "bg": "#EA7AA2", "texture": "dark halftone / dither blobs at the edges (#994F6A to #683148)", "ink": "#000000", "use": "the problem, the competitors, charts, the disclaimer" },
+    "black": { "bg": "#000000", "grid": "faint perspective floor grid or dot grid", "ink": "#FFFFFF", "dim": "#818181", "use": "the product, big numbers, the close" }
+  },
+  "colors": {
+    "accent": "#EA7AA2",
+    "text_on_footage": "#FFFFFF",
+    "text_dim": "#818181",
+    "chart_bar_on_pink": "#CD6389",
+    "chart_dimmed_pink": "#8A4961",
+    "rule": "One accent only. Pink is the incoming word, the highlighted box and the whole background of one stage. No second accent colour except brand logos and chart dots."
+  },
+  "type": {
+    "display_font_match": "Inter Tight or Geist (the original looks like a paid neo-grotesque such as PP Neue Montreal; not confirmed)",
+    "display_weight": 400,
+    "display_tracking_em": -0.03,
+    "mono_font_match": "Geist Mono or JetBrains Mono",
+    "mono_use": "name window, tags, terminal, chart row labels, small UI labels, always small, often caps",
+    "case": "sentence",
+    "sizes_pct_of_frame_height": { "phrase_on_face": 11, "boxed_label": 7, "hero_word": 16, "giant_number_behind_head": 40, "graphic_headline": 9 }
+  },
+  "captions": {
+    "present": true,
+    "kind": "selected phrases, not a full transcript",
+    "coverage": "Every line gets on-screen text, but only the 2 to 6 words that carry it, sometimes shortened.",
+    "words_per_caption": 4,
+    "lines": "1 to 3 short lines, left aligned, stacked",
+    "sync": "Each word appears on the frame its spoken word starts (within 1 frame at 24 fps).",
+    "animation": "word by word; the newest word arrives in accent pink and turns white when the next word lands",
+    "highlight_color": "#EA7AA2",
+    "color": "#FFFFFF",
+    "stroke": false,
+    "box": false,
+    "shadow": "none or very soft",
+    "position": "in the empty half of the frame, never on the face; on the front-on shot the text sits partly behind his head and shoulders",
+    "variants": [
+      "plain stacked phrase (profile shot)",
+      "thin white outlined box with tiny corner ticks, joined to a second box or to the speaker by a 1px line",
+      "one giant word across the lower third (Automation)",
+      "giant counting number behind his head with a boxed label on a leader line (100x / Cheaper)",
+      "icon bullet list that builds line by line (Reliable, Fast, Self-consistent, Type-safe)"
+    ]
+  },
+  "graphics": {
+    "rule": "One idea per screen, built from thin lines, small boxes and sentence text. Nothing is decorative: each element appears when its word is spoken.",
+    "camera_on_canvas": "The graphic is a large canvas and the view slides or pushes from one element to the next, so the scene keeps moving between words.",
+    "motifs": [
+      "tiny L-shaped corner ticks on every text block and box",
+      "1px connector lines with a dot or arrow end",
+      "small inline icons inside a sentence (a bulb in 'post-training', a money bag in 'trillion-dollar', a clock in '100x faster')",
+      "retro window cards with a black title bar and mono text",
+      "word spacing that starts loose and tightens as the phrase completes",
+      "stacked list on a tilted wheel where the spoken item is white and the rest are grey",
+      "chart row or point highlighted by a white box while the rest of the chart dims",
+      "counter that rolls up to the spoken number (4x to 100x in about 0.8s)",
+      "particle ring that tightens into a clean circle before a title"
+    ],
+    "types_seen": ["flow diagram", "mock chat window", "three cards", "rotating list", "acronym tree", "side-by-side terminals", "tile grid filling in", "isometric 3D bar field", "bar chart with inset portrait", "hub and spoke icons", "price equation", "scatter plot", "logo lockup", "long text card"],
+    "density": "a new word or element about every 0.3 to 0.6 seconds while he speaks; a new screen every 3 seconds"
+  },
+  "transitions": {
+    "default": "hard cut, placed 1 to 2 frames before the first word of the next line",
+    "signature": "pixel-block wipe: white squares on a coarse grid pop on at random over about 10 frames (0.4s) until the frame is white, while the next graphic is already drawing through them. Used twice, both times face to white stage.",
+    "others": ["particle ring converging to a circle (0.4s) into the product title", "radial speed lines behind the counter", "white frame border snapping onto a chart, then a push-in to the highlighted point"],
+    "not_used": ["cross dissolves", "whip pans", "zoom blurs", "glitch", "light leaks"]
+  },
+  "audio": {
+    "measured_not_heard": true,
+    "integrated_lufs": -19.6,
+    "true_peak_dbfs": -5.9,
+    "music": {
+      "tempo_bpm_estimate": 128,
+      "character_estimate": "steady electronic bed with a sustained mid tone (about 300 to 400 Hz) and constant low end",
+      "entry": "No beat for the first 7.4s. About 0.3s of near silence at 7.35-7.65s, then the track enters on the pixel wipe.",
+      "level": "Loud for a voice-over bed: quietest gaps sit about 10 dB under speech, typical gaps only 2 dB under.",
+      "dropouts_s": ["52-56 (product name and first features)", "70-72 ('Meanwhile')", "98-102 ('they can't hallucinate')", "114-116 (before '100 times faster')", "130-132 ('Jev is super smart')"],
+      "ending": "Hard stop near 146s, short silence, then a second, much quieter low track under the disclaimer (about 12.6 LU lower)."
+    },
+    "sfx": "High-frequency clicks land within 0.15s of 20 of the 49 detected picture changes (the 41 cuts plus the larger graphic changes) and in most gaps between phrases. Likely soft UI ticks on text and element entrances, but they could not be separated from the drums by measurement. No large low-end impacts were found on them (5 of 49)."
+  },
+  "notes": {
+    "sample_size": "One video. The user's request mentioned five; only one file was in the Reference folder.",
+    "name": "Saved under the user's spelling. The name window in the video reads DIOGO ALMEIDA.",
+    "resolution": "Measured from a 480p copy, so fine detail (exact fonts, line weights) is an estimate."
+  }
+}

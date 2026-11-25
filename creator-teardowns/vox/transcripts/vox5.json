@@ -1,0 +1,939 @@
+{
+  "text": "So you can now make walk style collage animations like this, using Claude, without animating a single frame. The paper cutout style you see in explainer videos and documentaries, and Claude can now build it for you inside a real video editor. So here's how to do it. Head over to Invidio's MCP page and select Claude. Hit connect, then copy the prompt for your agent and paste it into Claude. And it will finish the setup by itself. Now you can drop new reference folders, ask it to make it an explainer on any topic you want. Not only that, it doesn't just give you a video file, it builds a full video timeline inside Invidio video timeline that you can edit. If you want the full setup guide, top here in the comments and I'll send them over.",
+  "language_code": "en",
+  "audio_duration_secs": 38.338,
+  "words": [
+    {
+      "text": "So",
+      "start": 0.0,
+      "end": 0.1,
+      "type": "word"
+    },
+    {
+      "text": "you",
+      "start": 0.1,
+      "end": 0.2,
+      "type": "word"
+    },
+    {
+      "text": "can",
+      "start": 0.2,
+      "end": 0.32,
+      "type": "word"
+    },
+    {
+      "text": "now",
+      "start": 0.32,
+      "end": 0.48,
+      "type": "word"
+    },
+    {
+      "text": "make",
+      "start": 0.48,
+      "end": 0.8,
+      "type": "word"
+    },
+    {
+      "text": "walk",
+      "start": 0.8,
+      "end": 1.12,
+      "type": "word"
+    },
+    {
+      "text": "style",
+      "start": 1.12,
+      "end": 1.36,
+      "type": "word"
+    },
+    {
+      "text": "collage",
+      "start": 1.36,
+      "end": 1.72,
+      "type": "word"
+    },
+    {
+      "text": "animations",
+      "start": 1.72,
+      "end": 2.26,
+      "type": "word"
+    },
+    {
+      "text": "like",
+      "start": 2.26,
+      "end": 2.6,
+      "type": "word"
+    },
+    {
+      "text": "this,",
+      "start": 2.6,
+      "end": 3.04,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 3.04,
+      "end": 3.28,
+      "type": "spacing"
+    },
+    {
+      "text": "using",
+      "start": 3.28,
+      "end": 3.7,
+      "type": "word"
+    },
+    {
+      "text": "Claude,",
+      "start": 3.7,
+      "end": 4.22,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 4.22,
+      "end": 4.42,
+      "type": "spacing"
+    },
+    {
+      "text": "without",
+      "start": 4.42,
+      "end": 4.66,
+      "type": "word"
+    },
+    {
+      "text": "animating",
+      "start": 4.66,
+      "end": 5.36,
+      "type": "word"
+    },
+    {
+      "text": "a",
+      "start": 5.36,
+      "end": 5.6,
+      "type": "word"
+    },
+    {
+      "text": "single",
+      "start": 5.6,
+      "end": 5.94,
+      "type": "word"
+    },
+    {
+      "text": "frame.",
+      "start": 5.94,
+      "end": 6.5,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 6.5,
+      "end": 6.88,
+      "type": "spacing"
+    },
+    {
+      "text": "The",
+      "start": 6.88,
+      "end": 6.94,
+      "type": "word"
+    },
+    {
+      "text": "paper",
+      "start": 6.94,
+      "end": 7.16,
+      "type": "word"
+    },
+    {
+      "text": "cutout",
+      "start": 7.16,
+      "end": 7.46,
+      "type": "word"
+    },
+    {
+      "text": "style",
+      "start": 7.46,
+      "end": 7.72,
+      "type": "word"
+    },
+    {
+      "text": "you",
+      "start": 7.72,
+      "end": 7.9,
+      "type": "word"
+    },
+    {
+      "text": "see",
+      "start": 7.9,
+      "end": 8.16,
+      "type": "word"
+    },
+    {
+      "text": "in",
+      "start": 8.16,
+      "end": 8.34,
+      "type": "word"
+    },
+    {
+      "text": "explainer",
+      "start": 8.34,
+      "end": 8.74,
+      "type": "word"
+    },
+    {
+      "text": "videos",
+      "start": 8.74,
+      "end": 9.04,
+      "type": "word"
+    },
+    {
+      "text": "and",
+      "start": 9.04,
+      "end": 9.56,
+      "type": "word"
+    },
+    {
+      "text": "documentaries,",
+      "start": 9.56,
+      "end": 10.2,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 10.2,
+      "end": 10.54,
+      "type": "spacing"
+    },
+    {
+      "text": "and",
+      "start": 10.54,
+      "end": 10.58,
+      "type": "word"
+    },
+    {
+      "text": "Claude",
+      "start": 10.58,
+      "end": 10.84,
+      "type": "word"
+    },
+    {
+      "text": "can",
+      "start": 10.84,
+      "end": 11.0,
+      "type": "word"
+    },
+    {
+      "text": "now",
+      "start": 11.0,
+      "end": 11.2,
+      "type": "word"
+    },
+    {
+      "text": "build",
+      "start": 11.2,
+      "end": 11.52,
+      "type": "word"
+    },
+    {
+      "text": "it",
+      "start": 11.52,
+      "end": 11.68,
+      "type": "word"
+    },
+    {
+      "text": "for",
+      "start": 11.68,
+      "end": 11.88,
+      "type": "word"
+    },
+    {
+      "text": "you",
+      "start": 11.88,
+      "end": 12.08,
+      "type": "word"
+    },
+    {
+      "text": "inside",
+      "start": 12.08,
+      "end": 12.56,
+      "type": "word"
+    },
+    {
+      "text": "a",
+      "start": 12.56,
+      "end": 12.82,
+      "type": "word"
+    },
+    {
+      "text": "real",
+      "start": 12.82,
+      "end": 13.12,
+      "type": "word"
+    },
+    {
+      "text": "video",
+      "start": 13.12,
+      "end": 13.6,
+      "type": "word"
+    },
+    {
+      "text": "editor.",
+      "start": 13.6,
+      "end": 13.94,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 13.94,
+      "end": 14.28,
+      "type": "spacing"
+    },
+    {
+      "text": "So",
+      "start": 14.28,
+      "end": 14.3,
+      "type": "word"
+    },
+    {
+      "text": "here's",
+      "start": 14.3,
+      "end": 14.52,
+      "type": "word"
+    },
+    {
+      "text": "how",
+      "start": 14.52,
+      "end": 14.62,
+      "type": "word"
+    },
+    {
+      "text": "to",
+      "start": 14.62,
+      "end": 14.7,
+      "type": "word"
+    },
+    {
+      "text": "do",
+      "start": 14.7,
+      "end": 14.82,
+      "type": "word"
+    },
+    {
+      "text": "it.",
+      "start": 14.82,
+      "end": 14.92,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 14.92,
+      "end": 14.98,
+      "type": "spacing"
+    },
+    {
+      "text": "Head",
+      "start": 14.98,
+      "end": 15.08,
+      "type": "word"
+    },
+    {
+      "text": "over",
+      "start": 15.08,
+      "end": 15.26,
+      "type": "word"
+    },
+    {
+      "text": "to",
+      "start": 15.26,
+      "end": 15.4,
+      "type": "word"
+    },
+    {
+      "text": "Invidio's",
+      "start": 15.4,
+      "end": 15.8,
+      "type": "word"
+    },
+    {
+      "text": "MCP",
+      "start": 15.8,
+      "end": 16.22,
+      "type": "word"
+    },
+    {
+      "text": "page",
+      "start": 16.22,
+      "end": 16.5,
+      "type": "word"
+    },
+    {
+      "text": "and",
+      "start": 16.5,
+      "end": 16.9,
+      "type": "word"
+    },
+    {
+      "text": "select",
+      "start": 16.9,
+      "end": 17.2,
+      "type": "word"
+    },
+    {
+      "text": "Claude.",
+      "start": 17.2,
+      "end": 17.76,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 17.76,
+      "end": 17.98,
+      "type": "spacing"
+    },
+    {
+      "text": "Hit",
+      "start": 17.98,
+      "end": 18.1,
+      "type": "word"
+    },
+    {
+      "text": "connect,",
+      "start": 18.1,
+      "end": 18.48,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 18.48,
+      "end": 18.76,
+      "type": "spacing"
+    },
+    {
+      "text": "then",
+      "start": 18.76,
+      "end": 18.9,
+      "type": "word"
+    },
+    {
+      "text": "copy",
+      "start": 18.9,
+      "end": 19.12,
+      "type": "word"
+    },
+    {
+      "text": "the",
+      "start": 19.12,
+      "end": 19.3,
+      "type": "word"
+    },
+    {
+      "text": "prompt",
+      "start": 19.3,
+      "end": 19.58,
+      "type": "word"
+    },
+    {
+      "text": "for",
+      "start": 19.58,
+      "end": 19.82,
+      "type": "word"
+    },
+    {
+      "text": "your",
+      "start": 19.82,
+      "end": 19.94,
+      "type": "word"
+    },
+    {
+      "text": "agent",
+      "start": 19.94,
+      "end": 20.26,
+      "type": "word"
+    },
+    {
+      "text": "and",
+      "start": 20.26,
+      "end": 20.66,
+      "type": "word"
+    },
+    {
+      "text": "paste",
+      "start": 20.66,
+      "end": 20.96,
+      "type": "word"
+    },
+    {
+      "text": "it",
+      "start": 20.96,
+      "end": 21.08,
+      "type": "word"
+    },
+    {
+      "text": "into",
+      "start": 21.08,
+      "end": 21.3,
+      "type": "word"
+    },
+    {
+      "text": "Claude.",
+      "start": 21.3,
+      "end": 21.74,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 21.74,
+      "end": 21.84,
+      "type": "spacing"
+    },
+    {
+      "text": "And",
+      "start": 21.84,
+      "end": 21.98,
+      "type": "word"
+    },
+    {
+      "text": "it",
+      "start": 21.98,
+      "end": 22.08,
+      "type": "word"
+    },
+    {
+      "text": "will",
+      "start": 22.08,
+      "end": 22.2,
+      "type": "word"
+    },
+    {
+      "text": "finish",
+      "start": 22.2,
+      "end": 22.42,
+      "type": "word"
+    },
+    {
+      "text": "the",
+      "start": 22.42,
+      "end": 22.62,
+      "type": "word"
+    },
+    {
+      "text": "setup",
+      "start": 22.62,
+      "end": 22.86,
+      "type": "word"
+    },
+    {
+      "text": "by",
+      "start": 22.86,
+      "end": 23.14,
+      "type": "word"
+    },
+    {
+      "text": "itself.",
+      "start": 23.14,
+      "end": 23.48,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 23.48,
+      "end": 23.68,
+      "type": "spacing"
+    },
+    {
+      "text": "Now",
+      "start": 23.68,
+      "end": 23.78,
+      "type": "word"
+    },
+    {
+      "text": "you",
+      "start": 23.78,
+      "end": 23.88,
+      "type": "word"
+    },
+    {
+      "text": "can",
+      "start": 23.88,
+      "end": 23.98,
+      "type": "word"
+    },
+    {
+      "text": "drop",
+      "start": 23.98,
+      "end": 24.16,
+      "type": "word"
+    },
+    {
+      "text": "new",
+      "start": 24.16,
+      "end": 24.32,
+      "type": "word"
+    },
+    {
+      "text": "reference",
+      "start": 24.32,
+      "end": 24.62,
+      "type": "word"
+    },
+    {
+      "text": "folders,",
+      "start": 24.62,
+      "end": 25.08,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 25.08,
+      "end": 25.34,
+      "type": "spacing"
+    },
+    {
+      "text": "ask",
+      "start": 25.34,
+      "end": 25.54,
+      "type": "word"
+    },
+    {
+      "text": "it",
+      "start": 25.54,
+      "end": 25.62,
+      "type": "word"
+    },
+    {
+      "text": "to",
+      "start": 25.62,
+      "end": 25.7,
+      "type": "word"
+    },
+    {
+      "text": "make",
+      "start": 25.7,
+      "end": 25.86,
+      "type": "word"
+    },
+    {
+      "text": "it",
+      "start": 25.86,
+      "end": 25.94,
+      "type": "word"
+    },
+    {
+      "text": "an",
+      "start": 25.94,
+      "end": 26.04,
+      "type": "word"
+    },
+    {
+      "text": "explainer",
+      "start": 26.04,
+      "end": 26.62,
+      "type": "word"
+    },
+    {
+      "text": "on",
+      "start": 26.62,
+      "end": 26.86,
+      "type": "word"
+    },
+    {
+      "text": "any",
+      "start": 26.86,
+      "end": 27.1,
+      "type": "word"
+    },
+    {
+      "text": "topic",
+      "start": 27.1,
+      "end": 27.48,
+      "type": "word"
+    },
+    {
+      "text": "you",
+      "start": 27.48,
+      "end": 27.84,
+      "type": "word"
+    },
+    {
+      "text": "want.",
+      "start": 27.84,
+      "end": 28.1,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 28.1,
+      "end": 28.3,
+      "type": "spacing"
+    },
+    {
+      "text": "Not",
+      "start": 28.3,
+      "end": 28.5,
+      "type": "word"
+    },
+    {
+      "text": "only",
+      "start": 28.5,
+      "end": 28.7,
+      "type": "word"
+    },
+    {
+      "text": "that,",
+      "start": 28.7,
+      "end": 28.88,
+      "type": "word"
+    },
+    {
+      "text": "it",
+      "start": 28.88,
+      "end": 29.18,
+      "type": "word"
+    },
+    {
+      "text": "doesn't",
+      "start": 29.18,
+      "end": 29.5,
+      "type": "word"
+    },
+    {
+      "text": "just",
+      "start": 29.5,
+      "end": 29.6,
+      "type": "word"
+    },
+    {
+      "text": "give",
+      "start": 29.6,
+      "end": 29.82,
+      "type": "word"
+    },
+    {
+      "text": "you",
+      "start": 29.82,
+      "end": 29.96,
+      "type": "word"
+    },
+    {
+      "text": "a",
+      "start": 29.96,
+      "end": 30.08,
+      "type": "word"
+    },
+    {
+      "text": "video",
+      "start": 30.08,
+      "end": 30.4,
+      "type": "word"
+    },
+    {
+      "text": "file,",
+      "start": 30.4,
+      "end": 30.68,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 30.68,
+      "end": 30.88,
+      "type": "spacing"
+    },
+    {
+      "text": "it",
+      "start": 30.88,
+      "end": 30.96,
+      "type": "word"
+    },
+    {
+      "text": "builds",
+      "start": 30.96,
+      "end": 31.18,
+      "type": "word"
+    },
+    {
+      "text": "a",
+      "start": 31.18,
+      "end": 31.32,
+      "type": "word"
+    },
+    {
+      "text": "full",
+      "start": 31.32,
+      "end": 31.52,
+      "type": "word"
+    },
+    {
+      "text": "video",
+      "start": 31.52,
+      "end": 31.74,
+      "type": "word"
+    },
+    {
+      "text": "timeline",
+      "start": 31.74,
+      "end": 32.1,
+      "type": "word"
+    },
+    {
+      "text": "inside",
+      "start": 32.1,
+      "end": 32.6,
+      "type": "word"
+    },
+    {
+      "text": "Invidio",
+      "start": 32.6,
+      "end": 33.14,
+      "type": "word"
+    },
+    {
+      "text": "video",
+      "start": 33.14,
+      "end": 33.28,
+      "type": "word"
+    },
+    {
+      "text": "timeline",
+      "start": 33.28,
+      "end": 33.58,
+      "type": "word"
+    },
+    {
+      "text": "that",
+      "start": 33.58,
+      "end": 33.98,
+      "type": "word"
+    },
+    {
+      "text": "you",
+      "start": 33.98,
+      "end": 34.12,
+      "type": "word"
+    },
+    {
+      "text": "can",
+      "start": 34.12,
+      "end": 34.24,
+      "type": "word"
+    },
+    {
+      "text": "edit.",
+      "start": 34.24,
+      "end": 34.48,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 34.48,
+      "end": 34.68,
+      "type": "spacing"
+    },
+    {
+      "text": "If",
+      "start": 34.68,
+      "end": 34.8,
+      "type": "word"
+    },
+    {
+      "text": "you",
+      "start": 34.8,
+      "end": 34.92,
+      "type": "word"
+    },
+    {
+      "text": "want",
+      "start": 34.92,
+      "end": 35.04,
+      "type": "word"
+    },
+    {
+      "text": "the",
+      "start": 35.04,
+      "end": 35.12,
+      "type": "word"
+    },
+    {
+      "text": "full",
+      "start": 35.12,
+      "end": 35.26,
+      "type": "word"
+    },
+    {
+      "text": "setup",
+      "start": 35.26,
+      "end": 35.44,
+      "type": "word"
+    },
+    {
+      "text": "guide,",
+      "start": 35.44,
+      "end": 35.76,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 35.76,
+      "end": 36.0,
+      "type": "spacing"
+    },
+    {
+      "text": "top",
+      "start": 36.0,
+      "end": 36.18,
+      "type": "word"
+    },
+    {
+      "text": "here",
+      "start": 36.18,
+      "end": 36.44,
+      "type": "word"
+    },
+    {
+      "text": "in",
+      "start": 36.44,
+      "end": 36.58,
+      "type": "word"
+    },
+    {
+      "text": "the",
+      "start": 36.58,
+      "end": 36.66,
+      "type": "word"
+    },
+    {
+      "text": "comments",
+      "start": 36.66,
+      "end": 36.92,
+      "type": "word"
+    },
+    {
+      "text": "and",
+      "start": 36.92,
+      "end": 37.38,
+      "type": "word"
+    },
+    {
+      "text": "I'll",
+      "start": 37.38,
+      "end": 37.56,
+      "type": "word"
+    },
+    {
+      "text": "send",
+      "start": 37.56,
+      "end": 37.7,
+      "type": "word"
+    },
+    {
+      "text": "them",
+      "start": 37.7,
+      "end": 37.88,
+      "type": "word"
+    },
+    {
+      "text": "over.",
+      "start": 37.88,
+      "end": 38.06,
+      "type": "word"
+    }
+  ],
+  "_engine": "whisper",
+  "_source": "C:\\Video-Editor-Kit\\creator-teardowns\\vox\\video\\vox5.mp4"
+}

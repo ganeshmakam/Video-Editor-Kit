@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  @font-face { font-family: "Montserrat"; src: url("fonts/Montserrat-900.woff2") format("woff2"); font-weight: 900; font-display: block; }
+  @font-face { font-family: "Fredoka"; src: url("fonts/Fredoka-700.woff2") format("woff2"); font-weight: 700; font-display: block; }
+  @font-face { font-family: "Segoe UI Emoji"; src: local("Segoe UI Emoji"); font-display: block; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; padding:0; width:100%; height:100%; overflow:hidden; background:#000; }
+  #stage { position:relative; width:1080px; height:1920px; overflow:hidden; background:#000; }
+  .host { position:absolute; left:0; top:0; width:1080px; height:1920px; overflow:hidden; }
+  .scene { position:absolute; inset:0; overflow:hidden; opacity:0; }
+  .cam { position:absolute; inset:0; will-change:transform; }
+  .cam > img.bg { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; display:block; }
+  .vig { position:absolute; inset:0; pointer-events:none; background:radial-gradient(ellipse 80% 70% at 50% 46%, rgba(0,0,0,0) 55%, rgba(40,20,10,.34) 100%); }
+  .ly { position:absolute; visibility:hidden; will-change:transform; }
+
+  /* glowing message bubble */
+  .bub { width:200px; height:140px; border-radius:62px; background:#A8F0D2; box-shadow:0 0 34px 12px rgba(150,255,215,.55), inset 0 -10px 18px rgba(40,140,110,.35), inset 0 8px 14px rgba(255,255,255,.6); }
+  .bub::after { content:""; position:absolute; left:34px; bottom:-26px; width:46px; height:46px; background:#A8F0D2; border-radius:0 0 0 46px; transform:skewX(-18deg); box-shadow:inset 6px -6px 10px rgba(40,140,110,.25); }
+
+  /* clay patch over the webcam */
+  .patch { width:200px; height:176px; border-radius:46% 52% 48% 50%; background:linear-gradient(160deg, #A9A6A2 0%, #8D8A86 55%, #74716D 100%); box-shadow:0 10px 18px rgba(0,0,0,.35), inset 0 6px 10px rgba(255,255,255,.35), inset 0 -8px 12px rgba(0,0,0,.25); }
+
+  /* clay titles: puffy blue letters with stacked depth */
+  .title { font-family:"Fredoka", system-ui, sans-serif; font-weight:700; color:#2E9CDB; line-height:.96; white-space:nowrap; letter-spacing:.01em;
+    -webkit-text-stroke:10px #FFF6E8; paint-order:stroke fill;
+    text-shadow: 0 3px 0 #2387C2, 0 6px 0 #1E77AD, 0 9px 0 #1A6797, 0 12px 0 #165A84, 0 22px 26px rgba(40,20,10,.35); }
+  .title span { display:inline-block; transform-origin:50% 80%; }
+
+  /* phone chat on the blank screen */
+  .chat { left:362px; top:520px; width:356px; height:850px; border-radius:30px; background:#1C1F22; overflow:hidden; font-family:system-ui, "Segoe UI", sans-serif; color:#E9EDEF; }
+  .chat .hd { height:96px; background:#24292D; display:flex; align-items:center; gap:14px; padding:26px 20px 0; font-size:22px; font-weight:700; }
+  .chat .av { width:44px; height:44px; border-radius:50%; background:#F2B48E; }
+  .chat .hd small { display:block; font-size:15px; font-weight:400; color:#8FD3B5; }
+  .msg { max-width:270px; padding:12px 16px; border-radius:18px; font-size:20px; line-height:1.25; }
+  .msg.in { left:18px; background:#2C3236; border-top-left-radius:4px; }
+  .msg.out { right:18px; background:#1F6F55; border-top-right-radius:4px; }
+  .msg.pic { padding:6px; }
+  .msg.pic img { display:block; width:210px; height:280px; object-fit:cover; border-radius:13px; }
+
+  /* the mascot */
+  #bird { left:0; top:0; width:240px; height:194px; z-index:50; opacity:0; }
+  #bird-flip { position:absolute; inset:0; }
+  #bird-in { position:absolute; inset:0; transform-origin:50% 60%; }
+  #bird-in img { width:100%; height:100%; display:block; }
+
+  /* one word at a time, white with a soft glow */
+  #cap { position:absolute; left:0; top:1400px; width:1080px; height:0; z-index:80; display:flex; align-items:center; justify-content:center; pointer-events:none; }
+  #cap-w { position:relative; font-family:"Montserrat", system-ui, sans-serif; font-weight:900; font-size:62px; line-height:1; color:#fff; text-transform:uppercase; white-space:nowrap; letter-spacing:.02em;
+    text-shadow:0 0 14px rgba(255,255,255,.75), 0 0 34px rgba(255,255,255,.35), 0 3px 10px rgba(0,0,0,.45); visibility:hidden; }
+  #cap-e { position:absolute; left:50%; bottom:100%; margin-bottom:10px; font-size:84px; line-height:1; translate:-50% 0; font-family:"Segoe UI Emoji", sans-serif; text-shadow:none; }
+</style>
+</head>
+<body>
+<div id="stage" data-composition-id="clay-story" data-start="0" data-duration="62" data-fps="30" data-width="1080" data-height="1920">
+
+  <div class="host" id="bgwrap"><video id="bg" src="bg.mp4" muted playsinline data-start="0" data-duration="62" data-track-index="1" style="position:absolute; inset:0; width:1080px; height:1920px; object-fit:cover;"></video></div>
+
+  <!-- S01 meet Marcus -->
+  <div class="host clip" id="h01" data-start="0" data-duration="6.25" data-track-index="3"><div class="scene" id="s01"><div class="cam" id="c01"></div><div class="vig"></div></div></div>
+  <!-- S02 typing -->
+  <div class="host clip" id="h02" data-start="6.05" data-duration="1.35" data-track-index="4"><div class="scene" id="s02"><div class="cam" id="c02"></div><div class="vig"></div></div></div>
+  <!-- S03 webcam macro -->
+  <div class="host clip" id="h03" data-start="7.2" data-duration="4.85" data-track-index="3"><div class="scene" id="s03"><div class="cam" id="c03">
+    </div><div class="vig"></div></div></div>
+  <!-- S04 safe -->
+  <div class="host clip" id="h04" data-start="11.85" data-duration="2.05" data-track-index="4"><div class="scene" id="s04"><div class="cam" id="c04"></div><div class="vig"></div></div></div>
+  <!-- S05 dial macro -->
+  <div class="host clip" id="h05" data-start="13.7" data-duration="2.55" data-track-index="3"><div class="scene" id="s05"><div class="cam" id="c05"></div><div class="vig"></div></div></div>
+  <!-- S06 broom -->
+  <div class="host clip" id="h06" data-start="16.05" data-duration="1.95" data-track-index="4"><div class="scene" id="s06"><div class="cam" id="c06"></div><div class="vig"></div></div></div>
+  <!-- S07 envelope -->
+  <div class="host clip" id="h07" data-start="17.8" data-duration="3.5" data-track-index="3"><div class="scene" id="s07"><div class="cam" id="c07"></div><div class="vig"></div></div></div>
+  <!-- S08 beanbag, message leaves the phone -->
+  <div class="host clip" id="h08" data-start="21.1" data-duration="2.4" data-track-index="4"><div class="scene" id="s08"><div class="cam" id="c08">
+    <div class="ly bub" id="b08" style="left:660px; top:850px;"></div></div><div class="vig"></div></div></div>
+  <!-- S09 hole in the wall -->
+  <div class="host clip" id="h09" data-start="23.3" data-duration="1.55" data-track-index="3"><div class="scene" id="s09"><div class="cam" id="c09">
+    <div class="ly bub" id="b09" style="left:400px; top:830px;"></div></div><div class="vig"></div></div></div>
+  <!-- S10 vortex -->
+  <div class="host clip" id="h10" data-start="24.65" data-duration="2.15" data-track-index="4"><div class="scene" id="s10"><div class="cam" id="c10" style="transform-origin:530px 1000px;"></div>
+    <div class="ly bub" id="b10" style="left:430px; top:930px;"></div></div></div>
+  <!-- S11 server room -->
+  <div class="host clip" id="h11" data-start="26.6" data-duration="1.8" data-track-index="3"><div class="scene" id="s11"><div class="cam" id="c11">
+    <div class="ly bub" id="b11" style="left:820px; top:600px; width:100px; height:70px; border-radius:32px;"></div></div><div class="vig"></div></div></div>
+  <!-- S12 laughing -->
+  <div class="host clip" id="h12" data-start="28.2" data-duration="3.9" data-track-index="4"><div class="scene" id="s12"><div class="cam" id="c12">
+    <div class="ly bub" id="b12" style="left:935px; top:440px; width:84px; height:60px; border-radius:28px;"></div></div><div class="vig"></div></div></div>
+  <!-- S13 sad -->
+  <div class="host clip" id="h13" data-start="31.9" data-duration="6.05" data-track-index="3"><div class="scene" id="s13"><div class="cam" id="c13"></div><div class="vig"></div></div></div>
+  <!-- S14 hopeful -->
+  <div class="host clip" id="h14" data-start="37.75" data-duration="3.2" data-track-index="4"><div class="scene" id="s14"><div class="cam" id="c14"></div><div class="vig"></div></div></div>
+  <!-- S15 NO SERVER -->
+  <div class="host clip" id="h15" data-start="40.75" data-duration="2.8" data-track-index="3"><div class="scene" id="s15"><div class="cam" id="c15"></div><div class="vig"></div>
+    <div class="ly title" id="t1" style="left:0; width:1080px; text-align:center; top:420px; font-size:168px;">NO SERVER</div></div></div>
+  <!-- S16 NO PHONE NUMBER / NO EMAIL -->
+  <div class="host clip" id="h16" data-start="43.35" data-duration="6.1" data-track-index="4"><div class="scene" id="s16"><div class="cam" id="c16"></div><div class="vig"></div>
+    <div class="ly title" id="t2" style="left:470px; width:600px; text-align:center; top:380px; font-size:112px;">NO PHONE<br/>NUMBER</div>
+    <div class="ly title" id="t3" style="left:470px; width:600px; text-align:center; top:430px; font-size:118px;">NO EMAIL</div></div></div>
+  <!-- S17 kitchen, happy -->
+  <div class="host clip" id="h17" data-start="49.25" data-duration="3.3" data-track-index="3"><div class="scene" id="s17"><div class="cam" id="c17"></div><div class="vig"></div></div></div>
+  <!-- S18 the chat -->
+  <div class="host clip" id="h18" data-start="52.35" data-duration="2.95" data-track-index="4"><div class="scene" id="s18"><div class="cam" id="c18">
+    <div class="ly chat" id="chat" style="visibility:visible;">
+      <div class="hd"><div class="av"></div><div>Alex<small>online</small></div></div>
+      <div class="ly msg in" id="m1" style="top:130px;">bro I set up Keet in 1 minute 😮</div>
+      <div class="ly msg out pic" id="m2" style="top:230px;"><img src="img/s15.jpg"/></div>
+      <div class="ly msg out" id="m3" style="top:540px;">man this is THE solution</div>
+    </div></div><div class="vig"></div></div></div>
+  <!-- S17b kitchen again -->
+  <div class="host clip" id="h19" data-start="55.1" data-duration="2.75" data-track-index="3"><div class="scene" id="s17b"><div class="cam" id="c17b"></div><div class="vig"></div></div></div>
+  <!-- S19 the bird on his head -->
+  <div class="host clip" id="h20" data-start="57.65" data-duration="4.35" data-track-index="4"><div class="scene" id="s19"><div class="cam" id="c19"></div><div class="vig"></div></div></div>
+
+  <div class="ly" id="bird" style="visibility:visible;"><div id="bird-flip"><div id="bird-in"><img src="img/bird.png"/></div></div></div>
+
+  <div id="cap"><div id="cap-w"><span id="cap-t"></span><span id="cap-e"></span></div></div>
+
+  <script src="gsap.min.js"></script>
+  <script>
+  (function () {
+    const D = 62;
+    const tl = window.gsap.timeline({ paused: true });
+    const WORDS = /*WORDS*/[];
+    const st = function (d) { return 'steps(' + Math.max(1, Math.round(d * 12)) + ')'; }; // camera moves at 12 fps, like stop motion
+    const on = function (sel, t0, t1) { tl.set(sel, { opacity: 1 }, t0); if (t1 != null) tl.set(sel, { opacity: 0 }, t1); };
+    const cam = function (sel, t0, t1, from, to, origin) {
+      if (origin) tl.set(sel, { transformOrigin: origin }, 0);
+      tl.fromTo(sel, Object.assign({ scale: 1, x: 0, y: 0, rotation: 0 }, from), Object.assign({ scale: 1, x: 0, y: 0, rotation: 0 }, to, { duration: t1 - t0, ease: st(t1 - t0), immediateRender: false }), t0);
+    };
+    const pop = function (sel, t, dur) { tl.set(sel, { visibility: 'visible' }, t); tl.fromTo(sel, { scale: 0.2, opacity: 0 }, { scale: 1, opacity: 1, duration: dur || 0.32, ease: 'back.out(2.6)', immediateRender: false }, t); };
+
+    // scene switches: hard cuts, as in the reference
+    const T = { s01: 0, s02: 6.15, s03: 7.3, s04: 11.95, s05: 13.8, s06: 16.15, s07: 17.9, s08: 21.2, s09: 23.4, s10: 24.75, s11: 26.7,
+      s12: 28.3, s13: 32.0, s14: 37.85, s15: 40.85, s16: 43.45, s17: 49.35, s18: 52.45, s17b: 55.2, s19: 57.75, end: D };
+    const ORDER = ['s01','s02','s03','s04','s05','s06','s07','s08','s09','s10','s11','s12','s13','s14','s15','s16','s17','s18','s17b','s19','end'];
+    for (let i = 0; i < ORDER.length - 1; i++) on('#' + ORDER[i], T[ORDER[i]], ORDER[i + 1] === 'end' ? null : T[ORDER[i + 1]]);
+
+
+    // the message bubble: leaves the phone, slips into the wall, falls to the server
+    pop('#b08', 22.2, 0.3);
+    tl.to('#b08', { y: -680, x: 140, rotation: 8, duration: 1.2, ease: 'power1.in' }, 22.5);
+    tl.set('#b09', { visibility: 'visible' }, T.s09);
+    tl.fromTo('#b09', { x: -320, y: -560, scale: 1.1, rotation: -10 }, { x: 0, y: 0, scale: 0.12, rotation: 6, duration: 1.0, ease: 'power2.in', immediateRender: false }, T.s09);
+    tl.set('#b09', { opacity: 0 }, T.s09 + 1.0);
+    tl.set('#b10', { visibility: 'visible' }, T.s10);
+    tl.fromTo('#b10', { scale: 1.2, rotation: 0 }, { scale: 0.08, rotation: -260, duration: 1.85, ease: 'power2.in', immediateRender: false }, T.s10);
+    pop('#b11', 27.3, 0.3);
+    tl.set('#b12', { visibility: 'visible' }, T.s12);
+
+    // clay titles, letters pop as the bird flies over them
+    const letters = function (sel) {
+      const el = document.querySelector(sel); const out = [];
+      el.innerHTML = el.innerHTML.split(/(<br\/?>)/).map(function (part) {
+        if (/^<br/.test(part)) return part;
+        return part.split('').map(function (c) { return c === ' ' ? ' ' : '<span>' + c + '</span>'; }).join('');
+      }).join('');
+      el.querySelectorAll('span').forEach(function (s) { out.push(s); });
+      return out;
+    };
+    const write = function (sel, t0, t1, rot) {
+      const sp = letters(sel); tl.set(sel, { visibility: 'visible', rotation: rot || 0 }, t0);
+      sp.forEach(function (s, i) {
+        const t = t0 + (t1 - t0) * i / Math.max(1, sp.length - 1);
+        tl.fromTo(s, { scale: 0, y: -60 }, { scale: 1, y: 0, duration: 0.28, ease: 'back.out(3)', immediateRender: false }, t);
+      });
+    };
+    write('#t1', 41.25, 42.05, -3);
+    write('#t2', 44.45, 45.2, 3);
+    tl.to('#t2', { scale: 0, opacity: 0, duration: 0.2, ease: 'back.in(2)' }, 46.45);
+    write('#t3', 46.75, 47.35, -3);
+
+    // the mascot: flies in on "But then", hovers, writes the titles, plays in the kitchen
+    const B = '#bird';
+    const flap = function (t0, t1) { const n = Math.floor((t1 - t0) / 0.14); if (n > 0) tl.fromTo('#bird-in', { scaleY: 1, scaleX: 1 }, { scaleY: 0.84, scaleX: 1.06, duration: 0.07, yoyo: true, repeat: n * 2 - 1, ease: 'sine.inOut', immediateRender: false }, t0); };
+    const fly = function (t, dur, x, y, ease) { tl.to(B, { x: x, y: y, duration: dur, ease: ease || 'sine.inOut' }, t); };
+    const face = function (t, dir) { tl.set('#bird-flip', { scaleX: dir }, t); };
+    tl.set(B, { x: 1200, y: 180, rotation: 0, scale: 1, opacity: 0 }, 0);
+    tl.set(B, { opacity: 1 }, 35.95); face(35.95, 1);
+    fly(35.95, 0.8, 780, 300, 'power2.out'); tl.fromTo(B, { rotation: -14 }, { rotation: 0, duration: 0.8, ease: 'power2.out', immediateRender: false }, 35.95);
+    fly(36.75, 1.1, 790, 270); fly(37.85, 0.01, 760, 250);
+    tl.fromTo(B, { scale: 1 }, { scale: 1.18, duration: 0.14, yoyo: true, repeat: 1, ease: 'sine.out', immediateRender: false }, 38.08);
+    fly(38.4, 1.2, 790, 290); fly(39.6, 1.2, 770, 250);
+    fly(T.s15, 0.01, -260, 160); face(T.s15, 1);
+    fly(40.86, 0.38, 60, 150, 'power2.out'); fly(41.25, 0.85, 860, 130, 'none'); fly(42.1, 1.3, 840, 170);
+    fly(T.s16, 0.01, 1160, 120); face(T.s16, -1);
+    fly(43.46, 0.9, 880, 110, 'power2.out'); face(44.35, 1); fly(44.35, 0.01, 440, 120); fly(44.36, 0.9, 860, 100, 'none');
+    fly(45.3, 1.3, 820, 80); face(46.65, 1); fly(46.65, 0.01, 450, 170); fly(46.66, 0.75, 860, 150, 'none'); fly(47.45, 1.85, 830, 110);
+    fly(T.s17, 0.01, -260, 260); face(T.s17, 1);
+    fly(49.36, 1.0, 360, 330, 'power2.out'); fly(50.4, 1.0, 700, 260); face(51.4, -1); fly(51.4, 1.0, 470, 380);
+    tl.set(B, { opacity: 0 }, T.s18);
+    tl.set(B, { opacity: 1, x: 120, y: 300 }, T.s17b); face(T.s17b, 1);
+    fly(55.21, 1.1, 650, 220); fly(56.3, 1.4, 700, 470, 'power1.in');
+    tl.set(B, { opacity: 0 }, T.s19);
+    flap(35.95, T.s18); flap(T.s17b, T.s19);
+    // a slow hover bob on top of the flight
+    tl.fromTo('#bird-flip', { y: 0 }, { y: -14, duration: 0.45, yoyo: true, repeat: Math.floor((T.s19 - 35.95) / 0.45), ease: 'sine.inOut', immediateRender: false }, 35.95);
+
+    // chat on the phone
+    pop('#m1', 52.55, 0.28); pop('#m2', 52.79, 0.3); pop('#m3', 53.97, 0.28);
+
+    // captions: one word at a time with an emoji over the key words
+    const EMO = { 'privacy@3': '🔒', 'carefully': '🔍', 'password': '🔐', 'emails': '✉️', 'idea': '💡', 'phone@44': '📱', 'privacy@51': '✨', 'texting': '💬', 'server@24': '🖥️' };
+    const CAPS = [];
+    for (let i = 0; i < WORDS.length; i++) {
+      const w = WORDS[i], next = WORDS[i + 1];
+      const word = w.w.replace(/[^A-Za-z0-9']/g, '');
+      const end = next ? Math.min(next.s, w.e + 0.45) : w.e + 0.9;
+      const key = word.toLowerCase();
+      const emo = EMO[key + '@' + Math.floor(w.s)] || EMO[key] || '';
+      CAPS.push([w.s - 0.03, end, word, emo]);
+    }
+    const capW = document.querySelector('#cap-w'), capT = document.querySelector('#cap-t'), capE = document.querySelector('#cap-e'), cap = document.querySelector('#cap');
+    const clock = { t: 0 }; let last = -2;
+    const paint = function () {
+      const t = clock.t; let k = -1;
+      for (let i = 0; i < CAPS.length; i++) { if (t >= CAPS[i][0] && t < CAPS[i][1]) { k = i; break; } }
+      cap.style.top = (t >= T.s18 && t < T.s17b ? 1560 : 1400) + 'px';
+      if (k !== last) { last = k; if (k < 0) { capW.style.visibility = 'hidden'; } else { capT.textContent = CAPS[k][2]; capE.textContent = CAPS[k][3]; capW.style.visibility = 'visible'; } }
+      if (k >= 0) { const p = Math.min(1, (t - CAPS[k][0]) / 0.09); capW.style.transform = 'scale(' + (0.82 + 0.18 * p) + ')'; capE.style.transform = 'scale(' + Math.min(1, (t - CAPS[k][0]) / 0.14) + ')'; }
+    };
+    tl.fromTo(clock, { t: 0 }, { t: D, duration: D, ease: 'none', onUpdate: paint, immediateRender: false }, 0);
+    paint();
+
+    tl.to({}, { duration: D }, 0);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["clay-story"] = tl;
+  })();
+  </script>
+</div>
+</body>
+</html>

@@ -1,0 +1,10 @@
+Clay Story: recreation of "Keet Animation" (Keet by Holepunch, YouTube Short q0xV2rDo2wY). Private style study, not for publishing as Keet.
+
+Stills (19 scenes + mascot): Higgsfield, Nano Banana Pro 2K, generated 2026-10-31; all Marcus shots used s01 as the character reference.
+  Prompts: shot-prompts.md (the Canva test stills were not used).
+Motion: Higgsfield, Kling 3.0 pro image-to-video, 2 takes per shot, best take cut to its slot (clips/assemble.py, prompts in motion-prompts.md).
+Overlays: HyperFrames (local): bubbles, clay titles, chat screen, the flying bird and captions are HTML/CSS over the clips.
+Voice: Microsoft Edge neural TTS (edge-tts), voice en-US-AndrewNeural at -12% rate. Free; check Microsoft's terms before commercial use.
+Music: "Ukulele" by Astounded, Freesound 484844, CC0. Picked by measurement (steady level, 4 LU range), not by ear.
+SFX: pop.mp3 (project template); "Super Cute Bird Tweets" by MATRIXXX_, Freesound 714572, CC0.
+Fonts: Montserrat 900 (captions), Fredoka 700 (titles), both SIL Open Font License. Emoji: Segoe UI Emoji (Windows system font).

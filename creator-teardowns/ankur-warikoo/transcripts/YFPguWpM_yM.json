@@ -1,0 +1,819 @@
+{
+  "text": "15 ,000 rupees per month's budget. Rent, 4 ,000 rupees. Shared accommodation. Phone, Wi -Fi, electricity, 800 rupees. Bus, Metro, Occasional, Auto, 1200 rupees per travel. Food, 3 ,500 rupees. Tiffin, and home cooking. Toiletry, laundry, everything, 1000 rupees. Emergency fund, every month, 1500 rupees. So, total is 12 ,000 rupees. Out of the remaining 3 ,000 rupees, 1000 rupees for your entertainment. For your party. 2000 rupees for investment. 12 % return, 10 % step up. In 5 years, you'll have 2 lakh rupees. In 10 years, 6 ,8 ,000 rupees. And 20 years later, 48 ,90 ,000 rupees.",
+  "language_code": "en",
+  "audio_duration_secs": 33.413,
+  "words": [
+    {
+      "text": "15",
+      "start": 0.0,
+      "end": 0.16,
+      "type": "word"
+    },
+    {
+      "text": ",000",
+      "start": 0.16,
+      "end": 0.44,
+      "type": "word"
+    },
+    {
+      "text": "rupees",
+      "start": 0.44,
+      "end": 0.6,
+      "type": "word"
+    },
+    {
+      "text": "per",
+      "start": 0.6,
+      "end": 0.76,
+      "type": "word"
+    },
+    {
+      "text": "month's",
+      "start": 0.76,
+      "end": 1.18,
+      "type": "word"
+    },
+    {
+      "text": "budget.",
+      "start": 1.18,
+      "end": 1.46,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 1.46,
+      "end": 2.28,
+      "type": "spacing"
+    },
+    {
+      "text": "Rent,",
+      "start": 2.28,
+      "end": 2.66,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 2.66,
+      "end": 2.78,
+      "type": "spacing"
+    },
+    {
+      "text": "4",
+      "start": 2.78,
+      "end": 2.96,
+      "type": "word"
+    },
+    {
+      "text": ",000",
+      "start": 2.96,
+      "end": 3.14,
+      "type": "word"
+    },
+    {
+      "text": "rupees.",
+      "start": 3.14,
+      "end": 3.38,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 3.38,
+      "end": 3.72,
+      "type": "spacing"
+    },
+    {
+      "text": "Shared",
+      "start": 3.72,
+      "end": 3.92,
+      "type": "word"
+    },
+    {
+      "text": "accommodation.",
+      "start": 3.92,
+      "end": 4.32,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 4.32,
+      "end": 4.64,
+      "type": "spacing"
+    },
+    {
+      "text": "Phone,",
+      "start": 4.64,
+      "end": 4.82,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 4.82,
+      "end": 4.96,
+      "type": "spacing"
+    },
+    {
+      "text": "Wi",
+      "start": 4.96,
+      "end": 5.04,
+      "type": "word"
+    },
+    {
+      "text": "-Fi,",
+      "start": 5.04,
+      "end": 5.26,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 5.26,
+      "end": 5.4,
+      "type": "spacing"
+    },
+    {
+      "text": "electricity,",
+      "start": 5.4,
+      "end": 5.54,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 5.54,
+      "end": 5.92,
+      "type": "spacing"
+    },
+    {
+      "text": "800",
+      "start": 5.92,
+      "end": 6.2,
+      "type": "word"
+    },
+    {
+      "text": "rupees.",
+      "start": 6.2,
+      "end": 6.5,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 6.5,
+      "end": 6.62,
+      "type": "spacing"
+    },
+    {
+      "text": "Bus,",
+      "start": 6.62,
+      "end": 6.8,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 6.8,
+      "end": 7.0,
+      "type": "spacing"
+    },
+    {
+      "text": "Metro,",
+      "start": 7.0,
+      "end": 7.2,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 7.2,
+      "end": 7.44,
+      "type": "spacing"
+    },
+    {
+      "text": "Occasional,",
+      "start": 7.44,
+      "end": 7.82,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 7.82,
+      "end": 8.06,
+      "type": "spacing"
+    },
+    {
+      "text": "Auto,",
+      "start": 8.06,
+      "end": 8.22,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 8.22,
+      "end": 8.32,
+      "type": "spacing"
+    },
+    {
+      "text": "1200",
+      "start": 8.32,
+      "end": 9.02,
+      "type": "word"
+    },
+    {
+      "text": "rupees",
+      "start": 9.02,
+      "end": 9.38,
+      "type": "word"
+    },
+    {
+      "text": "per",
+      "start": 9.38,
+      "end": 9.44,
+      "type": "word"
+    },
+    {
+      "text": "travel.",
+      "start": 9.44,
+      "end": 9.64,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 9.64,
+      "end": 10.0,
+      "type": "spacing"
+    },
+    {
+      "text": "Food,",
+      "start": 10.0,
+      "end": 10.2,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 10.2,
+      "end": 10.58,
+      "type": "spacing"
+    },
+    {
+      "text": "3",
+      "start": 10.58,
+      "end": 10.76,
+      "type": "word"
+    },
+    {
+      "text": ",500",
+      "start": 10.76,
+      "end": 11.02,
+      "type": "word"
+    },
+    {
+      "text": "rupees.",
+      "start": 11.02,
+      "end": 11.28,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 11.28,
+      "end": 11.74,
+      "type": "spacing"
+    },
+    {
+      "text": "Tiffin,",
+      "start": 11.74,
+      "end": 12.16,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 12.16,
+      "end": 12.44,
+      "type": "spacing"
+    },
+    {
+      "text": "and",
+      "start": 12.44,
+      "end": 12.48,
+      "type": "word"
+    },
+    {
+      "text": "home",
+      "start": 12.48,
+      "end": 12.66,
+      "type": "word"
+    },
+    {
+      "text": "cooking.",
+      "start": 12.66,
+      "end": 12.88,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 12.88,
+      "end": 13.22,
+      "type": "spacing"
+    },
+    {
+      "text": "Toiletry,",
+      "start": 13.22,
+      "end": 13.52,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 13.52,
+      "end": 13.76,
+      "type": "spacing"
+    },
+    {
+      "text": "laundry,",
+      "start": 13.76,
+      "end": 13.92,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 13.92,
+      "end": 14.16,
+      "type": "spacing"
+    },
+    {
+      "text": "everything,",
+      "start": 14.16,
+      "end": 14.48,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 14.48,
+      "end": 14.68,
+      "type": "spacing"
+    },
+    {
+      "text": "1000",
+      "start": 14.68,
+      "end": 14.9,
+      "type": "word"
+    },
+    {
+      "text": "rupees.",
+      "start": 14.9,
+      "end": 15.14,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 15.14,
+      "end": 15.3,
+      "type": "spacing"
+    },
+    {
+      "text": "Emergency",
+      "start": 15.3,
+      "end": 15.62,
+      "type": "word"
+    },
+    {
+      "text": "fund,",
+      "start": 15.62,
+      "end": 16.04,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 16.04,
+      "end": 16.22,
+      "type": "spacing"
+    },
+    {
+      "text": "every",
+      "start": 16.22,
+      "end": 16.34,
+      "type": "word"
+    },
+    {
+      "text": "month,",
+      "start": 16.34,
+      "end": 16.56,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 16.56,
+      "end": 16.74,
+      "type": "spacing"
+    },
+    {
+      "text": "1500",
+      "start": 16.74,
+      "end": 16.96,
+      "type": "word"
+    },
+    {
+      "text": "rupees.",
+      "start": 16.96,
+      "end": 17.28,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 17.28,
+      "end": 17.34,
+      "type": "spacing"
+    },
+    {
+      "text": "So,",
+      "start": 17.34,
+      "end": 17.42,
+      "type": "word"
+    },
+    {
+      "text": "total",
+      "start": 17.42,
+      "end": 17.64,
+      "type": "word"
+    },
+    {
+      "text": "is",
+      "start": 17.64,
+      "end": 17.86,
+      "type": "word"
+    },
+    {
+      "text": "12",
+      "start": 17.86,
+      "end": 18.46,
+      "type": "word"
+    },
+    {
+      "text": ",000",
+      "start": 18.46,
+      "end": 18.66,
+      "type": "word"
+    },
+    {
+      "text": "rupees.",
+      "start": 18.66,
+      "end": 18.82,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 18.82,
+      "end": 18.88,
+      "type": "spacing"
+    },
+    {
+      "text": "Out",
+      "start": 18.88,
+      "end": 18.96,
+      "type": "word"
+    },
+    {
+      "text": "of",
+      "start": 18.96,
+      "end": 18.96,
+      "type": "word"
+    },
+    {
+      "text": "the",
+      "start": 18.96,
+      "end": 18.98,
+      "type": "word"
+    },
+    {
+      "text": "remaining",
+      "start": 18.98,
+      "end": 19.18,
+      "type": "word"
+    },
+    {
+      "text": "3",
+      "start": 19.18,
+      "end": 19.44,
+      "type": "word"
+    },
+    {
+      "text": ",000",
+      "start": 19.44,
+      "end": 19.6,
+      "type": "word"
+    },
+    {
+      "text": "rupees,",
+      "start": 19.6,
+      "end": 19.9,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 19.9,
+      "end": 20.04,
+      "type": "spacing"
+    },
+    {
+      "text": "1000",
+      "start": 20.04,
+      "end": 20.28,
+      "type": "word"
+    },
+    {
+      "text": "rupees",
+      "start": 20.28,
+      "end": 20.54,
+      "type": "word"
+    },
+    {
+      "text": "for",
+      "start": 20.54,
+      "end": 20.72,
+      "type": "word"
+    },
+    {
+      "text": "your",
+      "start": 20.72,
+      "end": 20.84,
+      "type": "word"
+    },
+    {
+      "text": "entertainment.",
+      "start": 20.84,
+      "end": 21.24,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 21.24,
+      "end": 21.66,
+      "type": "spacing"
+    },
+    {
+      "text": "For",
+      "start": 21.66,
+      "end": 21.72,
+      "type": "word"
+    },
+    {
+      "text": "your",
+      "start": 21.72,
+      "end": 21.84,
+      "type": "word"
+    },
+    {
+      "text": "party.",
+      "start": 21.84,
+      "end": 22.1,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 22.1,
+      "end": 22.42,
+      "type": "spacing"
+    },
+    {
+      "text": "2000",
+      "start": 22.42,
+      "end": 22.7,
+      "type": "word"
+    },
+    {
+      "text": "rupees",
+      "start": 22.7,
+      "end": 22.98,
+      "type": "word"
+    },
+    {
+      "text": "for",
+      "start": 22.98,
+      "end": 23.04,
+      "type": "word"
+    },
+    {
+      "text": "investment.",
+      "start": 23.04,
+      "end": 23.36,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 23.36,
+      "end": 23.54,
+      "type": "spacing"
+    },
+    {
+      "text": "12",
+      "start": 23.54,
+      "end": 23.74,
+      "type": "word"
+    },
+    {
+      "text": "%",
+      "start": 23.74,
+      "end": 23.98,
+      "type": "word"
+    },
+    {
+      "text": "return,",
+      "start": 23.98,
+      "end": 24.24,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 24.24,
+      "end": 24.48,
+      "type": "spacing"
+    },
+    {
+      "text": "10",
+      "start": 24.48,
+      "end": 24.62,
+      "type": "word"
+    },
+    {
+      "text": "%",
+      "start": 24.62,
+      "end": 24.84,
+      "type": "word"
+    },
+    {
+      "text": "step",
+      "start": 24.84,
+      "end": 25.06,
+      "type": "word"
+    },
+    {
+      "text": "up.",
+      "start": 25.06,
+      "end": 25.2,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 25.2,
+      "end": 25.52,
+      "type": "spacing"
+    },
+    {
+      "text": "In",
+      "start": 25.52,
+      "end": 25.7,
+      "type": "word"
+    },
+    {
+      "text": "5",
+      "start": 25.7,
+      "end": 25.88,
+      "type": "word"
+    },
+    {
+      "text": "years,",
+      "start": 25.88,
+      "end": 26.08,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 26.08,
+      "end": 26.2,
+      "type": "spacing"
+    },
+    {
+      "text": "you'll",
+      "start": 26.2,
+      "end": 26.3,
+      "type": "word"
+    },
+    {
+      "text": "have",
+      "start": 26.3,
+      "end": 26.48,
+      "type": "word"
+    },
+    {
+      "text": "2",
+      "start": 26.48,
+      "end": 26.9,
+      "type": "word"
+    },
+    {
+      "text": "lakh",
+      "start": 26.9,
+      "end": 27.06,
+      "type": "word"
+    },
+    {
+      "text": "rupees.",
+      "start": 27.06,
+      "end": 27.28,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 27.28,
+      "end": 27.46,
+      "type": "spacing"
+    },
+    {
+      "text": "In",
+      "start": 27.46,
+      "end": 27.54,
+      "type": "word"
+    },
+    {
+      "text": "10",
+      "start": 27.54,
+      "end": 27.7,
+      "type": "word"
+    },
+    {
+      "text": "years,",
+      "start": 27.7,
+      "end": 27.96,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 27.96,
+      "end": 28.42,
+      "type": "spacing"
+    },
+    {
+      "text": "6",
+      "start": 28.42,
+      "end": 28.68,
+      "type": "word"
+    },
+    {
+      "text": ",8",
+      "start": 28.68,
+      "end": 29.24,
+      "type": "word"
+    },
+    {
+      "text": ",000",
+      "start": 29.24,
+      "end": 29.48,
+      "type": "word"
+    },
+    {
+      "text": "rupees.",
+      "start": 29.48,
+      "end": 29.62,
+      "type": "word"
+    },
+    {
+      "text": "And",
+      "start": 29.62,
+      "end": 29.82,
+      "type": "word"
+    },
+    {
+      "text": "20",
+      "start": 29.82,
+      "end": 30.0,
+      "type": "word"
+    },
+    {
+      "text": "years",
+      "start": 30.0,
+      "end": 30.2,
+      "type": "word"
+    },
+    {
+      "text": "later,",
+      "start": 30.2,
+      "end": 30.4,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 30.4,
+      "end": 30.62,
+      "type": "spacing"
+    },
+    {
+      "text": "48",
+      "start": 30.62,
+      "end": 30.94,
+      "type": "word"
+    },
+    {
+      "text": ",90",
+      "start": 30.94,
+      "end": 32.08,
+      "type": "word"
+    },
+    {
+      "text": ",000",
+      "start": 32.08,
+      "end": 32.66,
+      "type": "word"
+    },
+    {
+      "text": "rupees.",
+      "start": 32.66,
+      "end": 32.86,
+      "type": "word"
+    }
+  ],
+  "_engine": "whisper",
+  "_source": "C:\\Video-Editor-Kit\\creator-teardowns\\ankur-warikoo\\video\\YFPguWpM_yM.mp4"
+}

@@ -1,0 +1,927 @@
+{
+  "text": "We want to invest in 2 ,000 rupees. We want to invest in three ways. First, we put all our money in the FD. And every year we increase it by 10 percent. After 10 years, you'll have 5 lakhs. After 20 years, you'll have 22 lakhs. After 30 years, you'll have 75 lakhs. After 40 years, you'll have 2 crores. After 20 years, you'll have 2 crores. Isn't that a waste of money? But if we break this 2 ,000, we'll have 1 ,000 FDs and 1 ,000 NIFTY 50s in the index mutual fund. After 10 years, instead of 5 lakhs, you'll have 7 lakhs. After 20 years, instead of 22 lakhs, you'll have 4 lakhs. After 30 years, instead of 75 lakhs, you'll have 2 crores.",
+  "language_code": "en",
+  "audio_duration_secs": 41.173,
+  "words": [
+    {
+      "text": "We",
+      "start": 0.0,
+      "end": 0.14,
+      "type": "word"
+    },
+    {
+      "text": "want",
+      "start": 0.14,
+      "end": 0.14,
+      "type": "word"
+    },
+    {
+      "text": "to",
+      "start": 0.14,
+      "end": 0.14,
+      "type": "word"
+    },
+    {
+      "text": "invest",
+      "start": 0.14,
+      "end": 0.14,
+      "type": "word"
+    },
+    {
+      "text": "in",
+      "start": 0.14,
+      "end": 0.14,
+      "type": "word"
+    },
+    {
+      "text": "2",
+      "start": 0.14,
+      "end": 0.2,
+      "type": "word"
+    },
+    {
+      "text": ",000",
+      "start": 0.2,
+      "end": 0.38,
+      "type": "word"
+    },
+    {
+      "text": "rupees.",
+      "start": 0.38,
+      "end": 0.5,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 0.5,
+      "end": 1.18,
+      "type": "spacing"
+    },
+    {
+      "text": "We",
+      "start": 1.18,
+      "end": 1.32,
+      "type": "word"
+    },
+    {
+      "text": "want",
+      "start": 1.32,
+      "end": 1.32,
+      "type": "word"
+    },
+    {
+      "text": "to",
+      "start": 1.32,
+      "end": 1.32,
+      "type": "word"
+    },
+    {
+      "text": "invest",
+      "start": 1.32,
+      "end": 1.32,
+      "type": "word"
+    },
+    {
+      "text": "in",
+      "start": 1.32,
+      "end": 1.32,
+      "type": "word"
+    },
+    {
+      "text": "three",
+      "start": 1.32,
+      "end": 1.48,
+      "type": "word"
+    },
+    {
+      "text": "ways.",
+      "start": 1.48,
+      "end": 1.84,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 1.84,
+      "end": 2.62,
+      "type": "spacing"
+    },
+    {
+      "text": "First,",
+      "start": 2.62,
+      "end": 2.82,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 2.82,
+      "end": 3.2,
+      "type": "spacing"
+    },
+    {
+      "text": "we",
+      "start": 3.2,
+      "end": 3.24,
+      "type": "word"
+    },
+    {
+      "text": "put",
+      "start": 3.24,
+      "end": 3.24,
+      "type": "word"
+    },
+    {
+      "text": "all",
+      "start": 3.24,
+      "end": 3.3,
+      "type": "word"
+    },
+    {
+      "text": "our",
+      "start": 3.3,
+      "end": 3.44,
+      "type": "word"
+    },
+    {
+      "text": "money",
+      "start": 3.44,
+      "end": 3.64,
+      "type": "word"
+    },
+    {
+      "text": "in",
+      "start": 3.64,
+      "end": 3.96,
+      "type": "word"
+    },
+    {
+      "text": "the",
+      "start": 3.96,
+      "end": 4.02,
+      "type": "word"
+    },
+    {
+      "text": "FD.",
+      "start": 4.02,
+      "end": 4.16,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 4.16,
+      "end": 4.58,
+      "type": "spacing"
+    },
+    {
+      "text": "And",
+      "start": 4.58,
+      "end": 4.72,
+      "type": "word"
+    },
+    {
+      "text": "every",
+      "start": 4.72,
+      "end": 4.88,
+      "type": "word"
+    },
+    {
+      "text": "year",
+      "start": 4.88,
+      "end": 5.08,
+      "type": "word"
+    },
+    {
+      "text": "we",
+      "start": 5.08,
+      "end": 5.28,
+      "type": "word"
+    },
+    {
+      "text": "increase",
+      "start": 5.28,
+      "end": 5.34,
+      "type": "word"
+    },
+    {
+      "text": "it",
+      "start": 5.34,
+      "end": 5.34,
+      "type": "word"
+    },
+    {
+      "text": "by",
+      "start": 5.34,
+      "end": 5.38,
+      "type": "word"
+    },
+    {
+      "text": "10",
+      "start": 5.38,
+      "end": 5.66,
+      "type": "word"
+    },
+    {
+      "text": "percent.",
+      "start": 5.66,
+      "end": 5.84,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 5.84,
+      "end": 6.56,
+      "type": "spacing"
+    },
+    {
+      "text": "After",
+      "start": 6.56,
+      "end": 6.64,
+      "type": "word"
+    },
+    {
+      "text": "10",
+      "start": 6.64,
+      "end": 6.76,
+      "type": "word"
+    },
+    {
+      "text": "years,",
+      "start": 6.76,
+      "end": 6.94,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 6.94,
+      "end": 7.1,
+      "type": "spacing"
+    },
+    {
+      "text": "you'll",
+      "start": 7.1,
+      "end": 7.24,
+      "type": "word"
+    },
+    {
+      "text": "have",
+      "start": 7.24,
+      "end": 7.4,
+      "type": "word"
+    },
+    {
+      "text": "5",
+      "start": 7.4,
+      "end": 7.84,
+      "type": "word"
+    },
+    {
+      "text": "lakhs.",
+      "start": 7.84,
+      "end": 8.1,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 8.1,
+      "end": 8.24,
+      "type": "spacing"
+    },
+    {
+      "text": "After",
+      "start": 8.24,
+      "end": 8.24,
+      "type": "word"
+    },
+    {
+      "text": "20",
+      "start": 8.24,
+      "end": 8.38,
+      "type": "word"
+    },
+    {
+      "text": "years,",
+      "start": 8.38,
+      "end": 8.58,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 8.58,
+      "end": 8.86,
+      "type": "spacing"
+    },
+    {
+      "text": "you'll",
+      "start": 8.86,
+      "end": 8.86,
+      "type": "word"
+    },
+    {
+      "text": "have",
+      "start": 8.86,
+      "end": 8.86,
+      "type": "word"
+    },
+    {
+      "text": "22",
+      "start": 8.86,
+      "end": 9.08,
+      "type": "word"
+    },
+    {
+      "text": "lakhs.",
+      "start": 9.08,
+      "end": 9.38,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 9.38,
+      "end": 9.48,
+      "type": "spacing"
+    },
+    {
+      "text": "After",
+      "start": 9.48,
+      "end": 9.48,
+      "type": "word"
+    },
+    {
+      "text": "30",
+      "start": 9.48,
+      "end": 9.6,
+      "type": "word"
+    },
+    {
+      "text": "years,",
+      "start": 9.6,
+      "end": 9.86,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 9.86,
+      "end": 10.18,
+      "type": "spacing"
+    },
+    {
+      "text": "you'll",
+      "start": 10.18,
+      "end": 10.18,
+      "type": "word"
+    },
+    {
+      "text": "have",
+      "start": 10.18,
+      "end": 10.18,
+      "type": "word"
+    },
+    {
+      "text": "75",
+      "start": 10.18,
+      "end": 10.32,
+      "type": "word"
+    },
+    {
+      "text": "lakhs.",
+      "start": 10.32,
+      "end": 11.02,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 11.02,
+      "end": 11.08,
+      "type": "spacing"
+    },
+    {
+      "text": "After",
+      "start": 11.08,
+      "end": 11.16,
+      "type": "word"
+    },
+    {
+      "text": "40",
+      "start": 11.16,
+      "end": 11.34,
+      "type": "word"
+    },
+    {
+      "text": "years,",
+      "start": 11.34,
+      "end": 11.54,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 11.54,
+      "end": 11.8,
+      "type": "spacing"
+    },
+    {
+      "text": "you'll",
+      "start": 11.8,
+      "end": 11.82,
+      "type": "word"
+    },
+    {
+      "text": "have",
+      "start": 11.82,
+      "end": 11.82,
+      "type": "word"
+    },
+    {
+      "text": "2",
+      "start": 11.82,
+      "end": 11.94,
+      "type": "word"
+    },
+    {
+      "text": "crores.",
+      "start": 11.94,
+      "end": 12.24,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 12.24,
+      "end": 12.52,
+      "type": "spacing"
+    },
+    {
+      "text": "After",
+      "start": 12.52,
+      "end": 12.58,
+      "type": "word"
+    },
+    {
+      "text": "20",
+      "start": 12.58,
+      "end": 12.58,
+      "type": "word"
+    },
+    {
+      "text": "years,",
+      "start": 12.58,
+      "end": 12.58,
+      "type": "word"
+    },
+    {
+      "text": "you'll",
+      "start": 12.58,
+      "end": 12.58,
+      "type": "word"
+    },
+    {
+      "text": "have",
+      "start": 12.58,
+      "end": 12.58,
+      "type": "word"
+    },
+    {
+      "text": "2",
+      "start": 12.58,
+      "end": 12.58,
+      "type": "word"
+    },
+    {
+      "text": "crores.",
+      "start": 12.58,
+      "end": 12.94,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 12.94,
+      "end": 13.02,
+      "type": "spacing"
+    },
+    {
+      "text": "Isn't",
+      "start": 13.02,
+      "end": 13.22,
+      "type": "word"
+    },
+    {
+      "text": "that",
+      "start": 13.22,
+      "end": 13.32,
+      "type": "word"
+    },
+    {
+      "text": "a",
+      "start": 13.32,
+      "end": 13.38,
+      "type": "word"
+    },
+    {
+      "text": "waste",
+      "start": 13.38,
+      "end": 13.38,
+      "type": "word"
+    },
+    {
+      "text": "of",
+      "start": 13.38,
+      "end": 13.58,
+      "type": "word"
+    },
+    {
+      "text": "money?",
+      "start": 13.58,
+      "end": 13.58,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 13.58,
+      "end": 13.86,
+      "type": "spacing"
+    },
+    {
+      "text": "But",
+      "start": 13.86,
+      "end": 14.06,
+      "type": "word"
+    },
+    {
+      "text": "if",
+      "start": 14.06,
+      "end": 14.22,
+      "type": "word"
+    },
+    {
+      "text": "we",
+      "start": 14.22,
+      "end": 14.36,
+      "type": "word"
+    },
+    {
+      "text": "break",
+      "start": 14.36,
+      "end": 14.36,
+      "type": "word"
+    },
+    {
+      "text": "this",
+      "start": 14.36,
+      "end": 14.5,
+      "type": "word"
+    },
+    {
+      "text": "2",
+      "start": 14.5,
+      "end": 14.62,
+      "type": "word"
+    },
+    {
+      "text": ",000,",
+      "start": 14.62,
+      "end": 14.74,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 14.74,
+      "end": 14.96,
+      "type": "spacing"
+    },
+    {
+      "text": "we'll",
+      "start": 14.96,
+      "end": 15.4,
+      "type": "word"
+    },
+    {
+      "text": "have",
+      "start": 15.4,
+      "end": 15.4,
+      "type": "word"
+    },
+    {
+      "text": "1",
+      "start": 15.4,
+      "end": 15.52,
+      "type": "word"
+    },
+    {
+      "text": ",000",
+      "start": 15.52,
+      "end": 15.7,
+      "type": "word"
+    },
+    {
+      "text": "FDs",
+      "start": 15.7,
+      "end": 16.06,
+      "type": "word"
+    },
+    {
+      "text": "and",
+      "start": 16.06,
+      "end": 16.32,
+      "type": "word"
+    },
+    {
+      "text": "1",
+      "start": 16.32,
+      "end": 16.44,
+      "type": "word"
+    },
+    {
+      "text": ",000",
+      "start": 16.44,
+      "end": 16.62,
+      "type": "word"
+    },
+    {
+      "text": "NIFTY",
+      "start": 16.62,
+      "end": 17.08,
+      "type": "word"
+    },
+    {
+      "text": "50s",
+      "start": 17.08,
+      "end": 17.48,
+      "type": "word"
+    },
+    {
+      "text": "in",
+      "start": 17.48,
+      "end": 17.52,
+      "type": "word"
+    },
+    {
+      "text": "the",
+      "start": 17.52,
+      "end": 17.54,
+      "type": "word"
+    },
+    {
+      "text": "index",
+      "start": 17.54,
+      "end": 17.8,
+      "type": "word"
+    },
+    {
+      "text": "mutual",
+      "start": 17.8,
+      "end": 18.0,
+      "type": "word"
+    },
+    {
+      "text": "fund.",
+      "start": 18.0,
+      "end": 18.16,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 18.16,
+      "end": 18.24,
+      "type": "spacing"
+    },
+    {
+      "text": "After",
+      "start": 18.24,
+      "end": 18.28,
+      "type": "word"
+    },
+    {
+      "text": "10",
+      "start": 18.28,
+      "end": 18.4,
+      "type": "word"
+    },
+    {
+      "text": "years,",
+      "start": 18.4,
+      "end": 18.6,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 18.6,
+      "end": 18.94,
+      "type": "spacing"
+    },
+    {
+      "text": "instead",
+      "start": 18.94,
+      "end": 18.94,
+      "type": "word"
+    },
+    {
+      "text": "of",
+      "start": 18.94,
+      "end": 18.94,
+      "type": "word"
+    },
+    {
+      "text": "5",
+      "start": 18.94,
+      "end": 19.04,
+      "type": "word"
+    },
+    {
+      "text": "lakhs,",
+      "start": 19.04,
+      "end": 19.32,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 19.32,
+      "end": 19.6,
+      "type": "spacing"
+    },
+    {
+      "text": "you'll",
+      "start": 19.6,
+      "end": 19.72,
+      "type": "word"
+    },
+    {
+      "text": "have",
+      "start": 19.72,
+      "end": 19.72,
+      "type": "word"
+    },
+    {
+      "text": "7",
+      "start": 19.72,
+      "end": 19.88,
+      "type": "word"
+    },
+    {
+      "text": "lakhs.",
+      "start": 19.88,
+      "end": 20.16,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 20.16,
+      "end": 20.24,
+      "type": "spacing"
+    },
+    {
+      "text": "After",
+      "start": 20.24,
+      "end": 20.26,
+      "type": "word"
+    },
+    {
+      "text": "20",
+      "start": 20.26,
+      "end": 20.38,
+      "type": "word"
+    },
+    {
+      "text": "years,",
+      "start": 20.38,
+      "end": 20.56,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 20.56,
+      "end": 20.82,
+      "type": "spacing"
+    },
+    {
+      "text": "instead",
+      "start": 20.82,
+      "end": 20.82,
+      "type": "word"
+    },
+    {
+      "text": "of",
+      "start": 20.82,
+      "end": 20.82,
+      "type": "word"
+    },
+    {
+      "text": "22",
+      "start": 20.82,
+      "end": 20.98,
+      "type": "word"
+    },
+    {
+      "text": "lakhs,",
+      "start": 20.98,
+      "end": 21.24,
+      "type": "word"
+    },
+    {
+      "text": "you'll",
+      "start": 21.24,
+      "end": 21.28,
+      "type": "word"
+    },
+    {
+      "text": "have",
+      "start": 21.28,
+      "end": 21.36,
+      "type": "word"
+    },
+    {
+      "text": "4",
+      "start": 21.36,
+      "end": 21.76,
+      "type": "word"
+    },
+    {
+      "text": "lakhs.",
+      "start": 21.76,
+      "end": 22.18,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 22.18,
+      "end": 22.3,
+      "type": "spacing"
+    },
+    {
+      "text": "After",
+      "start": 22.3,
+      "end": 22.4,
+      "type": "word"
+    },
+    {
+      "text": "30",
+      "start": 22.4,
+      "end": 22.5,
+      "type": "word"
+    },
+    {
+      "text": "years,",
+      "start": 22.5,
+      "end": 22.74,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 22.74,
+      "end": 22.92,
+      "type": "spacing"
+    },
+    {
+      "text": "instead",
+      "start": 22.92,
+      "end": 22.98,
+      "type": "word"
+    },
+    {
+      "text": "of",
+      "start": 22.98,
+      "end": 22.98,
+      "type": "word"
+    },
+    {
+      "text": "75",
+      "start": 22.98,
+      "end": 23.22,
+      "type": "word"
+    },
+    {
+      "text": "lakhs,",
+      "start": 23.22,
+      "end": 23.7,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 23.7,
+      "end": 23.94,
+      "type": "spacing"
+    },
+    {
+      "text": "you'll",
+      "start": 23.94,
+      "end": 24.14,
+      "type": "word"
+    },
+    {
+      "text": "have",
+      "start": 24.14,
+      "end": 24.14,
+      "type": "word"
+    },
+    {
+      "text": "2",
+      "start": 24.14,
+      "end": 24.28,
+      "type": "word"
+    },
+    {
+      "text": "crores.",
+      "start": 24.28,
+      "end": 24.72,
+      "type": "word"
+    }
+  ],
+  "_engine": "whisper",
+  "_source": "C:\\Video-Editor-Kit\\creator-teardowns\\ankur-warikoo\\video\\45cqtAU5BvE.mp4"
+}

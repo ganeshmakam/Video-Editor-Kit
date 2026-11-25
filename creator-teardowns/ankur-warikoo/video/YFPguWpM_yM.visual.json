@@ -1,0 +1,24 @@
+{
+  "id": "YFPguWpM_yM",
+  "duration_s": 33.41,
+  "fps": 25.0,
+  "width": 1080,
+  "height": 1920,
+  "cuts": [
+    2.4
+  ],
+  "shots_s": [
+    2.4,
+    31.014
+  ],
+  "cuts_per_10s": 0.3,
+  "median_shot_s": 16.71,
+  "zooms": [],
+  "zooms_per_min": 0.0,
+  "sheets": [
+    "C:\\Video-Editor-Kit\\creator-teardowns\\ankur-warikoo\\sheets\\YFPguWpM_yM-01.jpg",
+    "C:\\Video-Editor-Kit\\creator-teardowns\\ankur-warikoo\\sheets\\YFPguWpM_yM-02.jpg",
+    "C:\\Video-Editor-Kit\\creator-teardowns\\ankur-warikoo\\sheets\\YFPguWpM_yM-03.jpg",
+    "C:\\Video-Editor-Kit\\creator-teardowns\\ankur-warikoo\\sheets\\YFPguWpM_yM-04.jpg"
+  ]
+}

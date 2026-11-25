@@ -1,0 +1,137 @@
+{
+  "handle": "tenfoldmarc",
+  "name": "Marc Cleroux (@tenfoldmarc)",
+  "style_name": "Floating UI cards and kinetic captions (\"Marc style\")",
+  "videos": 3,
+  "source": "3 hand-picked Instagram reels, 720x1280, 30 fps, pulled 2026-10-13",
+  "aspect": "9:16",
+  "pace": {
+    "wpm": 229,
+    "max_pause_s": 0.34,
+    "cuts_per_10s": 3.01,
+    "median_shot_s": 2.0
+  },
+  "zoom": {
+    "per_min": 2.4,
+    "kind": "punch",
+    "scale": 1.15,
+    "duration_s": 0.0,
+    "on": "every_cut"
+  },
+  "zoom_note": "The script's 'every_cut' label overstates it. It found 4 zoom events in 100 s (0 in the first reel): 2 instant punch-ins on a cut, 1 slow 1.5 s push to 1.34x (shown as the 'Digital Zoom' effect) and 1 punch out. Variety comes from changing location and angle at each sentence, not from zooms.",
+  "per_video": {
+    "Dd-D7GEzDKx": { "duration_s": 25.0, "wpm": 270, "cuts": 5, "cuts_per_10s": 2.0, "median_shot_s": 3.88, "zooms": 0 },
+    "DeGSnoWzZTi": { "duration_s": 28.6, "wpm": 200, "cuts": 11, "cuts_per_10s": 3.84, "median_shot_s": 1.78, "zooms": 1 },
+    "DeXE2T0z7QW": { "duration_s": 46.5, "wpm": 228, "cuts": 14, "cuts_per_10s": 3.01, "median_shot_s": 2.0, "zooms": 3 }
+  },
+  "face": {
+    "share_pct": 100,
+    "note": "The speaker is on screen for the whole reel. Graphics sit over, beside or behind him; nothing replaces the footage. The nearest thing to a full-screen graphic is 5.0-7.4 s of the second reel, where a white app screen covers the top two thirds and he stays in the lower third."
+  },
+  "camera": {
+    "setups": "A new location or angle at almost every sentence: floor against a trunk, couch wide, low angle from the floor, armchair by a window, tight low angle on the face. 4 to 6 setups in a 25 s reel.",
+    "framing": "Phone footage, wide lens, speaker centred, mostly medium-wide with clear space above or beside the head for cards.",
+    "cut_placement": "On the sentence boundary, 0.07 to 0.35 s before the first word of the next sentence.",
+    "grade_changes": "Used as an effect, not throughout: warm faded grade for 'cool girl', dark crushed grade with a vignette for 'cool dude', lights dimmed to a spotlight for one line."
+  },
+  "captions": {
+    "present": true,
+    "words_per_caption": 3,
+    "y_pct": 61,
+    "size_pct": 3.6,
+    "case": "lower",
+    "font_match": "Inter Tight",
+    "weight": 800,
+    "color": "#FFFFFF",
+    "highlight_color": "#F5E37A",
+    "stroke": false,
+    "box": false,
+    "animation": "word_highlight",
+    "coverage": "Every spoken word is captioned.",
+    "build": "Words are added one at a time on the spoken word until the phrase (2 to 4 words, up to 2 lines) is complete, then the block clears. Each new word comes in over about 3 frames from blurred and faint to sharp.",
+    "highlight_rule": "The keyword of a phrase is pale yellow instead of white (claude, 7 video effects, orbit, spotlight, automatically). About one phrase in three has one.",
+    "hero_word": "Once or twice per reel one word is set about twice the caption size in yellow under the phrase (videos., no sense, skill., like this), about 6.9% of frame height.",
+    "shadow": "soft dark drop shadow, no outline",
+    "tracking": "tight, about -0.03em",
+    "position_note": "On the chest, always below the chin (54 to 62% from the top). It moves to the top of the frame (about 5 to 8%) when a card takes the middle.",
+    "which_videos": "Reels 1 (hook and close) and 3 (all of it) use this style. Reel 2 uses the 'wide caps' alternate throughout. The alternates exist because the reels are demos of several caption looks.",
+    "alternates": [
+      {
+        "name": "wide caps",
+        "seen_in": "DeGSnoWzZTi, whole reel",
+        "look": "Small extended all-caps sans, white, 2 to 3 words, one line, at about 70% from the top, soft shadow. Font match: Unbounded 700 or Syne 800.",
+        "hero": "Two-line lockup tilted about 8 degrees: a white brush script word over a cream wide italic caps word (stand OUT, you need EDITS, boring YAPS, fully EDITED, 100% for you). Font match: Kaushan Script over Unbounded 800 italic."
+      },
+      {
+        "name": "cool girl",
+        "seen_in": "Dd-D7GEzDKx 7.5-13.9 s",
+        "look": "Light sentence-case sans in white (match: Inter 400) with the key words in a large pale yellow italic serif (cool girl, drop, for you. Match: Cormorant Garamond italic), small sparkle marks, warm faded grade."
+      },
+      {
+        "name": "cool dude",
+        "seen_in": "Dd-D7GEzDKx 13.9-19.4 s",
+        "look": "Tiny wide-tracked caps for the running words (match: Montserrat 500, tracking about 0.3em) and the key words in a large bold white serif that rises from behind a mask (cool dude, like this., tech bro, design. Match: DM Serif Display), dark grade with vignette."
+      }
+    ]
+  },
+  "graphics": {
+    "rule": "The graphic shows the thing being named, as a small piece of product UI or a cluster of phone screens, floating in the room with the speaker. One card or cluster per sentence.",
+    "card_look": "Rounded corners (about 12 to 16 px at 720 wide), soft drop shadow, slight 3D tilt of a few degrees, either cream/white or near-black. Width is 35 to 90% of the frame.",
+    "depth": "Cards and giant words often sit behind the speaker's head and shoulders, which needs a cut-out mask of the speaker (claude, course, edited behind the head; the headline wall behind him).",
+    "motion_inside_cards": "Cards are not stills. The UI plays: files drop in, a slash command is typed, checklist rows tick, a progress bar fills, a comment is typed and posted, a slider wipes.",
+    "types_seen": [
+      "phone-screen cards of other creators' reels with their handle underneath, left and right of the head",
+      "headline wall: 5 to 6 phone-screen cards fanned behind the speaker",
+      "numbered card row above the head (1 to 7)",
+      "orbit: phone cards circling the speaker, passing in front and behind",
+      "dark code editor card scrolling a SKILL.md file",
+      "cream Claude desktop window: drop files, type /video-edit, progress checklist, finished file",
+      "mock chat bubbles and a 'Video editor' tool card on a white screen",
+      "invoice card (Your video editor, Monthly total $6,120)",
+      "editing-timeline strip across the top third with a 'Render failed' dialog",
+      "settings card with a toggle and a yellow 'ONE SKILL' tag",
+      "requirements checklist with red crosses and a green tick",
+      "dark step checklist that fills in and counts 0 of 3 to 3 of 3",
+      "raw clip / edited clip picture-in-picture card with a small tag",
+      "freeze frame with numbered pill labels on leader lines",
+      "before/after slider with a white divider line and pills",
+      "Instagram profile card, comment sheet with the keyword being typed, DM card with the link"
+    ],
+    "labels": "Small white pill at the top centre naming the item (#2 Orbit, #5 Checklist), bold black sans, about 2.5% of frame height. It stays for the whole item and swaps on the cut.",
+    "density": "A new card, cluster or text treatment every 2 to 4 seconds; inside a card something changes about every half second."
+  },
+  "transitions": {
+    "default": "hard cut to a new location on the sentence boundary; the caption block blurs out over the last 2 to 3 frames before the cut",
+    "blur_dip": "into a new look: the incoming shot starts fully defocused and sharpens over about 5 frames (0.17 s). Seen into 'cool dude' at 13.93 s.",
+    "whip": "motion-blurred slide between two shots over about 3 frames (10.2 s in reel 2)",
+    "flash_line": "a thin white horizontal line flashes across the frame for 3 to 4 frames as an overlay retracts (16.9 s in reel 2)",
+    "card_in": "cards fly in from behind the speaker with motion blur and settle in 6 to 8 frames (0.2 to 0.27 s), staggered 1 to 2 frames apart",
+    "card_out": "blur and fade over 2 to 4 frames, or cut with the shot",
+    "not_used": ["cross dissolves", "glitch or RGB split", "light leaks", "shake", "zoom on every cut"]
+  },
+  "audio": {
+    "measured_not_heard": true,
+    "integrated_lufs": -14.2,
+    "true_peak_dbfs": -0.6,
+    "music": {
+      "level": "Quiet bed in reels 1 and 3: the gaps between phrases sit 18.5 dB and 15.7 dB under the speech. Reel 2 is the exception, see swells.",
+      "swells": "Low end rises about 20 dB for the showcase moments: 3.5-7.5 s of reel 2 (the 'like this, like this, or like that' montage, where the gaps are as loud as the voice), 16.5-18.5 s of reel 2 (into 'So I created'), 17.5-18.5 s of reel 3 ('kill the lights'), 1.0-2.0 s of reels 1 and 3 (the hook).",
+      "tempo": "not measurable; the beat is too weak under the voice (autocorrelation 0.04 to 0.07)",
+      "ending": "no outro; reel 3 ends in digital silence within a second of the last word"
+    },
+    "sfx": "Likely but not confirmed. In reel 3, 12 of 14 cuts have a low-frequency onset within 0.15 s (about 42% expected by chance). Reels 1 and 2 are near chance (3 of 5, 6 of 11). The level in pauses jumps where cards land (12.1 s in reel 1). Treat as soft low hits on cuts and card entrances; the type of sound was not identified."
+  },
+  "structure": {
+    "hook": "0.0 s, opens on 'Everybody's ...' in all three, 6 to 10 words, 2.4 to 2.8 s, with a cluster of other people's reels already on screen",
+    "body": "one claim per sentence, each sentence gets a new location and one graphic",
+    "disarm": "one self-deprecating line before the close (not a tech bro, can't edit)",
+    "close": "comment-keyword call to action, 13 to 29 words, starting 79 to 89% through, with a typed-comment mockup"
+  },
+  "notes": {
+    "views": "Instagram returned no view counts. Likes and comments only: 3,621 / 24,359, 236 / 1,754, 634 / 2,705.",
+    "control_group": "None. The three reels were hand-picked, so nothing here says which move drives performance.",
+    "resolution": "720p copies. Font names are closest free matches, not identifications.",
+    "transcripts": "Whisper. It wrote 'Cloud' for Claude, 'apps' for yaps and 'Scale' for skill; the burned-in captions confirm the right words.",
+    "events_json": "Not written. Card timings in teardown.md are read from 2 fps sheets and 30 fps strips, not logged frame by frame."
+  }
+}

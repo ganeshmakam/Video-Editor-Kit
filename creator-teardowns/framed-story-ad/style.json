@@ -1,0 +1,55 @@
+{
+  "handle": "framed-story-ad",
+  "name": "Framed Story Ad",
+  "source": "https://www.youtube.com/shorts/hhhiOZDc4lM (Ankur Warikoo, WebVeda course ad, 260,789 views)",
+  "videos": 1,
+  "aspect": "9:16",
+  "pace": {
+    "wpm": 204,
+    "max_pause_s": 0.76,
+    "cuts_per_10s": 4.75,
+    "median_shot_s": 1.28
+  },
+  "zoom": {
+    "per_min": 0.0,
+    "kind": null,
+    "scale": 1.0,
+    "duration_s": 0.0,
+    "on": null
+  },
+  "captions": {
+    "present": true,
+    "words_per_caption": 4,
+    "y_pct": 62,
+    "size_pct": 1.6,
+    "case": "sentence",
+    "font_match": "Inter",
+    "weight": 600,
+    "color": "#FFFFFF",
+    "highlight_color": "#FFE000",
+    "stroke": false,
+    "box": false,
+    "animation": "word_highlight"
+  },
+  "caption_notes": "Two tiers: small white lead-in words, then the key word about 1.6x bigger. Key word is yellow #FFE000 on footage, blue-violet #4B5BD6 on white panels, white on blue panels. Words build in with a short blur-to-sharp fade. On chest or inside a panel, never on the face.",
+  "frame": {
+    "header": "Top 4-20%: small spaced caps kicker, huge yellow glowing title, logo, three pills",
+    "window": "About 22-85% of height, 63% of width, small rounded corners; all story content plays inside",
+    "footer": "About 88-95%: yellow CTA button plus mic icon",
+    "background": "Red-to-black glow with drifting 3D brand icons"
+  },
+  "devices": {
+    "bw_to_colour": "Past self in black and white; colour returns on the decision line",
+    "small_face": "Face shrinks to a small square under the words at the low point",
+    "panels": "Flat blue #4B5BD6, white and navy #232A6B paper panels with a palm-leaf shadow and folded corners; vertical panels wipe across the face to make 2- and 3-way splits",
+    "transitions": "Blur dissolve for a change of time or mood; hard cuts for lists and the reveal",
+    "list": "One literal shot per item, 1-1.5 s each",
+    "offer": "Second shoot for the sales part; course cards fan into a deck then carousel one per name; price anchored high and rolled down to per day",
+    "end": "Blue gradient card, tick draws, wordmark"
+  },
+  "audio": {
+    "music": "Bed 4-26 dB under speech, heavy low end (19% of energy). Not confirmed by ear.",
+    "sfx": "Not verified."
+  },
+  "notes": "Speech is Hindi; WPM is counted on Whisper's English translation, so treat it as approximate."
+}

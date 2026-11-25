@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  @font-face { font-family: "Inter Tight"; src: url("fonts/InterTight-500.woff2") format("woff2"); font-weight: 500 800; font-display: block; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; padding:0; width:100%; height:100%; overflow:hidden; background:#000; font-family:"Inter Tight", system-ui, sans-serif; color:#fff; }
+  #stage { position:relative; width:100%; height:100%; overflow:hidden; background:#000; }
+  :root { --fx-brand:#F5E37A; }
+  #video-wrap { position:absolute; left:0; top:0; width:1080px; height:1920px; overflow:hidden; z-index:1; }
+  #video-zoom { position:absolute; inset:0; transform-origin:50% 40%; will-change:transform; }
+  #video-zoom video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; }
+  #behind { position:absolute; inset:0; z-index:2; }
+  #fg-matte { z-index:3; opacity:0; }
+  .clipvid { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; display:block; }
+  .card-host { position:absolute; left:0; top:0; width:1080px; height:1920px; pointer-events:none; overflow:hidden; }
+</style>
+</head>
+<body>
+  <div id="stage" data-composition-id="fx-demo" data-start="0" data-duration="25.433" data-fps="30" data-width="1080" data-height="1920">
+    <div id="video-wrap">
+      <div id="video-zoom">
+        <video id="bg-video" src="input-video.mp4" playsinline data-has-audio="true" data-start="2.6" data-duration="22.833" data-track-index="1"></video>
+        <div id="behind"></div>
+        <video id="fg-matte" src="subject-matte.webm" playsinline muted data-start="2.6" data-duration="22.833" data-track-index="2"></video>
+      </div>
+    </div>
+    <video id="flat-vid" class="clip clipvid" src="fx-flat.mp4" playsinline muted data-start="17.9" data-duration="1.6" data-media-start="0" data-track-index="5" style="z-index:3;"></video>
+    <div class="card-host clip" id="h-fx" data-start="0" data-duration="25.433" data-track-index="3" style="z-index:10;"></div>
+    <div class="card-host clip" id="h-top" data-start="0" data-duration="25.433" data-track-index="4" style="z-index:20;"></div>
+
+    <script src="gsap.min.js"></script>
+    <script src="fx-library.js"></script>
+    <script>
+      (function () {
+        const I = 2.6;                                  // the chat intro plays first; footage starts at I
+        const S = function (s) { return I + s; };       // source time -> composition time
+        const D = 25.433, CUT1 = 7.9333, CUT2 = 15.3;
+        const tl = window.gsap.timeline({ paused: true });
+
+        FX.chatIntro(tl, { host: '#h-top', t: 0, dur: I, command: '/tier-list', desc: 'A tier list that builds itself under your face',
+          thumb: 'img/fx-first.jpg', first: 'img/fx-first.jpg', brandHex: '#F5E37A' });
+
+        // clip 1 (chin y 1020, head x 330-760)
+        FX.lowerThird(tl, { host: '#h-fx', t: S(0.3), dur: 3, name: 'Marcus Chen', role: 'Founder, Tenfold Media', y: 1120 });   // chin 1050 at this moment + 70
+        FX.tierList(tl, { host: '#h-fx', t: S(3.6), dur: 3, y: 1080, topic: 'AI tools',
+          rows: { S: ['Claude'], A: ['Notion', 'Perplexity', 'Zapier'], B: ['Canva', 'Gemini'], C: ['ElevenLabs', 'Midjourney'], D: ['Siri'] } });
+        FX.whip(tl, { t: S(7.2) });
+        FX.circleWipe(tl, { host: '#h-fx', t: S(CUT1), still: 'img/fx-cut-a.jpg', cx: 540, cy: 820 });
+
+        // clip 2 (chin y 1110, head x 320-790)
+        FX.overShoulder(tl, { t: S(8.6), left: { label: 'Before', value: '1,204', x: 100, y: 860, w: 280 },
+          right: { label: 'After', value: '412K', x: 700, y: 860, w: 280 } });
+        FX.stickerFreeze(tl, { host: '#h-fx', t: S(12.0), hold: 1.5, name: 'Marcus Chen', role: 'Creator', tagY: 1170 });
+
+        // clip 3 (chin y 1050): flash on the cut, flat -> graded wipe, light leak, stutter, baked RGB split at 20.0
+        FX.flash(tl, { host: '#h-top', t: S(CUT2) });
+        FX.gradeWipe(tl, { host: '#h-fx', flat: '#flat-vid', t: S(16.0), from: S(CUT2), end: S(17.6) });
+        FX.lightLeak(tl, { t: S(17.8), dur: 0.8 });
+        FX.stutter(tl, { host: '#h-fx', t: S(19.0), stills: ['img/fx-stutter-0.jpg', 'img/fx-stutter-1.jpg', 'img/fx-stutter-2.jpg'] });
+
+        tl.to({}, { duration: D }, 0);
+        window.__timelines = window.__timelines || {};
+        window.__timelines["fx-demo"] = tl;
+      })();
+    </script>
+  </div>
+</body>
+</html>

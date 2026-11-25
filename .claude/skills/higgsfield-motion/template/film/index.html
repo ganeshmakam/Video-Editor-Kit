@@ -1,0 +1,31 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Agent Ad film</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=block" rel="stylesheet">
+<style>
+  html,body{margin:0;background:#000;overflow:hidden}
+  #film{position:relative;overflow:hidden;background:#000}
+  #world{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
+  #world > div{overflow:hidden}
+  html.overlay, html.overlay body, html.overlay #film{background:transparent}
+</style></head>
+<body>
+<div id="film"><div id="world"></div></div>
+<script src="config.js"></script>
+<script src="engine.js"></script>
+<script src="ui.js"></script>
+<!-- one <script> per scene module: a syntax error in one must not break the others -->
+<script src="scenes/s01_05_intro.js"></script>
+<script src="scenes/s10_17_agent.js"></script>
+<script src="scenes/s18_23_chat.js"></script>
+<script src="scenes/s24_27_outro.js"></script>
+<script src="scenes/live.js"></script>
+<script>
+  if (FILM.overlay) document.documentElement.classList.add('overlay');
+  FILM.fonts = ['400 100px Inter', '500 100px Inter', '600 100px Inter', '700 100px Inter', '800 100px Inter'];
+  (async () => {
+    await Promise.all([FILM.loadMedia('aerial', 46), FILM.loadMedia('viewer', 104), FILM.loadMedia('car_van', 101), FILM.loadMedia('car_clean', 101)]);
+    await FILM.start({ dur: CFG.dur, fps: CFG.fps });
+  })();
+</script>
+</body></html>

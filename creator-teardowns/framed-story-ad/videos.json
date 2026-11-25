@@ -1,0 +1,24 @@
+{
+  "handle": "warikoo-ref2",
+  "platform": "tiktok",
+  "profile_url": "1 hand-picked urls",
+  "count": 1,
+  "median_views": 260789,
+  "videos": [
+    {
+      "id": "hhhiOZDc4lM",
+      "title": "How To YouTube_4_B1_Subscription_Vertical_BW_Frame",
+      "description": "",
+      "duration": 78,
+      "view_count": 260789,
+      "like_count": 781,
+      "comment_count": null,
+      "repost_count": null,
+      "save_count": null,
+      "timestamp": 1788794629,
+      "webpage_url": "https://www.youtube.com/watch?v=hhhiOZDc4lM",
+      "vs_median": 1.0,
+      "outlier": false
+    }
+  ]
+}

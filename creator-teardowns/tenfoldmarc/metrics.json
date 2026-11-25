@@ -1,0 +1,120 @@
+[
+  {
+    "id": "Dd-D7GEzDKx",
+    "views": null,
+    "vs_median": null,
+    "duration_s": 24.9,
+    "words": 112,
+    "wpm": 270,
+    "wpm_thirds": [
+      246,
+      289,
+      275
+    ],
+    "first_word_at": 0.0,
+    "sentences": 7,
+    "sent_len_median": 17,
+    "sent_len_range": [
+      9,
+      25
+    ],
+    "pause_median_ms": 200,
+    "pauses_over_300ms": 3,
+    "pauses_per_min": 7.2,
+    "longest_pause_s": 0.56,
+    "filler_rate_per_100w": 4.5,
+    "hype_hits": {},
+    "you": 13,
+    "i": 1,
+    "we": 0,
+    "you_per_100w": 11.6,
+    "top_ngrams": [
+      "edit your videos",
+      "all you need",
+      "you can get",
+      "can get the",
+      "get the cool",
+      "aesthetic like this",
+      "you can get the",
+      "can get the cool",
+      "you can get the cool"
+    ],
+    "hook_text": "Everybody's talking about how Claude can edit your videos.",
+    "close_text": "design. So if you want your Claude to edit your videos like this, just drop your follow, comment, edit, and I'll send you the free skill."
+  },
+  {
+    "id": "DeGSnoWzZTi",
+    "views": null,
+    "vs_median": null,
+    "duration_s": 28.5,
+    "words": 95,
+    "wpm": 200,
+    "wpm_thirds": [
+      196,
+      196,
+      221
+    ],
+    "first_word_at": 0.0,
+    "sentences": 4,
+    "sent_len_median": 25.5,
+    "sent_len_range": [
+      13,
+      31
+    ],
+    "pause_median_ms": 280,
+    "pauses_over_300ms": 3,
+    "pauses_per_min": 6.3,
+    "longest_pause_s": 0.38,
+    "filler_rate_per_100w": 6.3,
+    "hype_hits": {},
+    "you": 8,
+    "i": 1,
+    "we": 0,
+    "you_per_100w": 8.4,
+    "top_ngrams": [
+      "if you want"
+    ],
+    "hook_text": "Everybody's yapping nowadays so if you want to stand out, you",
+    "close_text": "anything about video editing in order to use it. If you want it, just comment video and I'll send you the link."
+  },
+  {
+    "id": "DeXE2T0z7QW",
+    "views": null,
+    "vs_median": null,
+    "duration_s": 46.4,
+    "words": 176,
+    "wpm": 228,
+    "wpm_thirds": [
+      217,
+      245,
+      225
+    ],
+    "first_word_at": 0.0,
+    "sentences": 11,
+    "sent_len_median": 16,
+    "sent_len_range": [
+      6,
+      29
+    ],
+    "pause_median_ms": 180,
+    "pauses_over_300ms": 4,
+    "pauses_per_min": 5.2,
+    "longest_pause_s": 0.42,
+    "filler_rate_per_100w": 2.8,
+    "hype_hits": {},
+    "you": 8,
+    "i": 6,
+    "we": 0,
+    "you_per_100w": 4.5,
+    "top_ngrams": [
+      "if you want",
+      "video effects that",
+      "effects that cloud",
+      "this is the",
+      "this is what",
+      "video effects that cloud"
+    ],
+    "hook_text": "Everybody's talking about cloud editing videos, so here",
+    "close_text": "effects that cloud can create automatically for you, then just comment video and I'll send them to you."
+  }
+]

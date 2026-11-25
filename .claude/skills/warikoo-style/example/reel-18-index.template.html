@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  @font-face { font-family: "Montserrat"; src: url("fonts/Montserrat-600.woff2") format("woff2"); font-weight: 600; font-display: block; }
+  @font-face { font-family: "Montserrat"; src: url("fonts/Montserrat-800.woff2") format("woff2"); font-weight: 800; font-display: block; }
+  @font-face { font-family: "Montserrat"; src: url("fonts/Montserrat-900.woff2") format("woff2"); font-weight: 900; font-display: block; }
+  @font-face { font-family: "Poppins"; src: url("fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; font-display: block; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; padding:0; width:100%; height:100%; overflow:hidden; background:#0D0F12; font-family: "Montserrat", system-ui, sans-serif; color:#fff; }
+  #stage { position:relative; width:100%; height:100%; overflow:hidden; background:#0D0F12; }
+  :root { --gold:#F2B10C; --green:#22B422; --red:#FF4B3E; --deepred:#D01919; --card:#161A20; --line:rgba(255,255,255,.12); }
+  /* graphic background: faint dot grid and one soft glow */
+  #bg { position:absolute; inset:0; z-index:1; background:
+      radial-gradient(circle at 78% 46%, rgba(34,180,34,.13), rgba(34,180,34,0) 42%),
+      linear-gradient(180deg, #0D0F12 0%, #101418 55%, #0A0C0E 100%); }
+  #dots { position:absolute; inset:0; z-index:2; opacity:.5; background-image:radial-gradient(rgba(255,255,255,.16) 1.6px, transparent 1.7px); background-size:36px 36px; }
+  /* the speaker: full frame for the hook, then a bordered card at the top */
+  #video-wrap { position:absolute; left:0; top:0; width:1080px; height:1920px; overflow:hidden; z-index:8; border:0 solid #fff; border-radius:0; background:#000; }
+  #video-zoom { position:absolute; left:0; top:0; width:1080px; height:1920px; transform-origin:0 0; will-change:transform; }
+  #video-zoom video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; }
+  #card-grad { position:absolute; left:0; right:0; bottom:0; height:170px; background:linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.82)); opacity:0; z-index:3; }
+  .card-host { position:absolute; left:0; top:0; width:1080px; height:1920px; pointer-events:none; overflow:hidden; }
+  .layer { position:absolute; inset:0; opacity:0; }
+  .el { position:absolute; opacity:0; will-change:transform, opacity; }
+  /* hook */
+  #hook-scrim { position:absolute; left:0; top:0; width:1080px; height:560px; background:linear-gradient(180deg, rgba(0,0,0,.78) 0%, rgba(0,0,0,.5) 55%, rgba(0,0,0,0) 100%); }
+  #flag { left:66px; top:150px; width:156px; height:116px; background:#C8102E; border-radius:12px; box-shadow:0 14px 34px rgba(0,0,0,.55); overflow:hidden; border:3px solid rgba(255,255,255,.9); }
+  #flag i { position:absolute; background:#fff; }
+  #flag i.v { left:44px; top:0; width:20px; height:100%; } #flag i.h { left:0; top:45px; width:100%; height:20px; }
+  #hk-1 { left:250px; top:134px; font-weight:900; font-size:126px; line-height:1; color:var(--gold); letter-spacing:-.01em; text-shadow:0 8px 30px rgba(0,0,0,.6); white-space:nowrap; }
+  #hk-2 { left:66px; top:296px; font-weight:900; font-size:66px; line-height:1; white-space:nowrap; text-shadow:0 6px 24px rgba(0,0,0,.6); opacity:1; }
+  #hk-2 span { display:inline-block; opacity:0; }
+  /* header */
+  #g-title { left:60px; top:640px; font-weight:900; font-size:46px; line-height:56px; letter-spacing:.01em; white-space:nowrap; }
+  #pill { right:60px; top:640px; width:340px; height:56px; border-radius:28px; border:2px solid rgba(255,255,255,.28); background:rgba(255,255,255,.06); font-weight:800; font-size:24px; letter-spacing:.06em; }
+  #pill span { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; opacity:0; white-space:nowrap; }
+  /* hero tiles */
+  .tile { top:712px; width:465px; height:300px; border-radius:22px; background:var(--card); border:2px solid var(--line); overflow:hidden; }
+  #t-face { left:60px; } #t-voice { left:555px; background:linear-gradient(160deg, #1A1F26, #12161B); }
+  #t-face img { position:absolute; left:-14px; top:0; width:494px; height:300px; display:block; }
+  #t-face .shade { position:absolute; inset:0; background:linear-gradient(180deg, rgba(8,10,12,.30), rgba(8,10,12,.52)); }
+  .tag { position:absolute; left:16px; top:14px; font-weight:800; font-size:23px; letter-spacing:.14em; background:rgba(0,0,0,.55); padding:5px 12px; border-radius:8px; border:1px solid rgba(255,255,255,.2); }
+  #mesh { position:absolute; left:0; top:0; }
+  #mesh path { fill:none; stroke:#F2B10C; stroke-width:1.6; stroke-linejoin:round; stroke-dasharray:1; stroke-dashoffset:1; }
+  #mesh circle { fill:#F2B10C; }
+  #scan { position:absolute; left:0; top:0; width:465px; height:3px; background:#F2B10C; box-shadow:0 0 18px 4px rgba(242,177,12,.55); opacity:0; }
+  #bars { position:absolute; left:30px; top:56px; width:405px; height:220px; display:flex; align-items:center; justify-content:space-between; color:#fff; }
+  #bars i { display:block; width:5px; height:6px; border-radius:3px; background:currentColor; }
+  #brk { left:44px; top:696px; } #brk path { fill:none; stroke:#F2B10C; stroke-width:5; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:1; stroke-dashoffset:1; }
+  #vinyl { left:465px; top:787px; width:150px; height:150px; border-radius:50%; box-shadow:0 12px 30px rgba(0,0,0,.6); }
+  #copy { left:474px; top:796px; width:132px; height:132px; border-radius:50%; background:#0F1215; border:5px solid var(--gold); color:var(--gold); font-weight:900; font-size:84px; line-height:120px; text-align:center; box-shadow:0 14px 36px rgba(0,0,0,.6); }
+  #copy-ring, #seal-ring { border-radius:50%; border:4px solid var(--gold); }
+  #copy-ring { left:474px; top:796px; width:132px; height:132px; }
+  #song { left:672px; top:962px; font-weight:800; font-size:20px; letter-spacing:.12em; color:var(--gold); background:#0F1215; border:1.5px solid rgba(242,177,12,.6); border-radius:8px; padding:4px 10px; white-space:nowrap; }
+  #seal { left:434px; top:686px; width:84px; height:84px; border-radius:50%; background:var(--green); box-shadow:0 10px 30px rgba(34,180,34,.45), 0 0 0 5px #0D0F12; display:flex; align-items:center; justify-content:center; }
+  #seal-ring { left:434px; top:686px; width:84px; height:84px; border-color:var(--green); }
+  /* law cards */
+  .law { top:1030px; width:465px; height:210px; border-radius:22px; background:var(--card); border:2px dashed rgba(255,255,255,.2); }
+  #l-dk { left:60px; } #l-us { left:555px; }
+  .law img { position:absolute; left:22px; top:23px; width:164px; height:164px; border-radius:16px; display:block; opacity:0; }
+  .law .ph { position:absolute; left:22px; top:23px; width:164px; height:164px; border-radius:16px; background:rgba(255,255,255,.06); }
+  .law .lab { position:absolute; left:208px; top:28px; font-weight:800; font-size:22px; letter-spacing:.12em; color:rgba(255,255,255,.6); opacity:0; white-space:nowrap; }
+  .law .val { position:absolute; left:208px; top:64px; font-weight:900; font-size:45px; line-height:1.04; color:var(--gold); opacity:0; white-space:nowrap; }
+  #l-us .val { font-size:38px; top:60px; line-height:1.02; }
+  .chk { position:absolute; right:14px; top:14px; width:46px; height:46px; border-radius:50%; background:var(--green); display:flex; align-items:center; justify-content:center; opacity:0; }
+  #track { position:absolute; left:208px; top:150px; width:236px; height:50px; opacity:0; }
+  #track .rail { position:absolute; left:8px; top:9px; width:220px; height:5px; border-radius:3px; background:rgba(255,255,255,.16); }
+  #track .fill { position:absolute; left:8px; top:9px; width:110px; height:5px; border-radius:3px; background:var(--gold); transform-origin:0 50%; }
+  #track .nd { position:absolute; top:0; width:23px; height:23px; border-radius:50%; background:#161A20; border:4px solid rgba(255,255,255,.3); }
+  #track .n1 { left:0; border-color:var(--gold); background:var(--gold); } #track .n2 { left:107px; } #track .n3 { left:213px; }
+  #track .pulse { position:absolute; left:107px; top:0; width:23px; height:23px; border-radius:50%; border:3px solid var(--gold); opacity:0; }
+  #track .tl { position:absolute; left:0; top:31px; width:236px; text-align:center; font-weight:800; font-size:13.5px; letter-spacing:.05em; color:var(--gold); opacity:0; white-space:nowrap; }
+  /* threat row */
+  #threat { left:60px; top:1258px; width:960px; height:170px; border-radius:22px; background:rgba(255,255,255,.03); border:2px dashed rgba(255,255,255,.2); }
+  #th-lab { position:absolute; left:26px; top:32px; font-weight:900; font-size:34px; opacity:0; color:var(--red); white-space:nowrap; letter-spacing:.01em; }
+  #th-strike { position:absolute; left:22px; top:52px; width:392px; height:5px; border-radius:3px; background:#fff; transform-origin:0 50%; opacity:0; }
+  .th-sub { position:absolute; left:26px; top:88px; font-weight:600; font-size:26px; color:rgba(255,255,255,.75); white-space:nowrap; opacity:0; }
+  #th-sub2 { color:var(--green); font-weight:800; }
+  .fk { position:absolute; top:34px; width:96px; height:96px; opacity:0; }
+  .fk img { position:absolute; inset:0; width:96px; height:96px; border-radius:50%; display:block; border:3px solid var(--red); }
+  .fk img.gr { border-color:rgba(255,255,255,.3); opacity:0; }
+  .fk b { position:absolute; left:50%; bottom:-9px; translate:-50% 0; font-weight:900; font-size:14px; letter-spacing:.08em; background:var(--deepred); color:#fff; padding:2px 8px; border-radius:6px; }
+  .fk i { position:absolute; left:-4px; top:45px; width:104px; height:7px; border-radius:4px; background:var(--red); rotate:-38deg; transform-origin:0 50%; opacity:0; box-shadow:0 0 0 2px #1a0d0d; }
+  /* comment bar */
+  #cta { left:60px; top:1446px; width:960px; height:94px; border-radius:47px; background:#1B2027; border:2px solid rgba(255,255,255,.18); }
+  #cta .av { position:absolute; left:14px; top:13px; width:64px; height:64px; border-radius:50%; overflow:hidden; border:2px solid rgba(255,255,255,.5); }
+  #cta .av img { position:absolute; left:-54px; top:-18px; width:165px; }
+  #cta-ph { position:absolute; left:100px; top:0; line-height:90px; font-weight:600; font-size:32px; color:rgba(255,255,255,.42); white-space:nowrap; }
+  #cta-tx { position:absolute; left:100px; top:0; line-height:90px; font-weight:900; font-size:40px; letter-spacing:.04em; white-space:nowrap; }
+  #cta-tx u { text-decoration:none; display:inline-block; width:3px; height:40px; background:var(--gold); vertical-align:middle; margin-left:5px; }
+  #cta-send { position:absolute; right:12px; top:12px; width:66px; height:66px; border-radius:50%; background:rgba(255,255,255,.14); display:flex; align-items:center; justify-content:center; }
+  /* captions: one quiet phrase at a time */
+  #cap { position:absolute; left:0; top:1440px; width:1080px; height:0; z-index:40; display:flex; align-items:center; justify-content:center; pointer-events:none; }
+  #cap-in { font-weight:600; font-size:39px; line-height:1.15; color:#fff; white-space:nowrap; padding:12px 26px 14px; border-radius:14px; background:rgba(0,0,0,.6); text-shadow:0 2px 10px rgba(0,0,0,.7); visibility:hidden; }
+</style>
+</head>
+<body>
+  <div id="stage" data-composition-id="reel-18-warikoo" data-start="0" data-duration="21.240" data-fps="30" data-width="1080" data-height="1920">
+    <div id="bg"></div><div id="dots"></div>
+
+    <div id="video-wrap">
+      <div id="video-zoom">
+        <video id="bg-video" src="input-video.mp4" playsinline data-has-audio="true" data-start="0" data-duration="21.240" data-track-index="1"></video>
+      </div>
+      <div id="card-grad"></div>
+    </div>
+
+    <!-- hook: giant title in the top third -->
+    <div class="card-host clip" id="h-hook" data-card-id="hook" data-anchor="Denmark just moved" data-start="0" data-duration="2.9" data-track-index="3" style="z-index:12;">
+      <div class="layer" id="hook">
+        <div id="hook-scrim"></div>
+        <div class="el" id="flag"><i class="v"></i><i class="h"></i></div>
+        <div class="el" id="hk-1">DENMARK</div>
+        <div class="el" id="hk-2"><span id="hk-w1">YOUR&nbsp;</span><span id="hk-w2">FACE&nbsp;</span><span id="hk-w3">+ VOICE</span></div>
+      </div>
+    </div>
+
+    <!-- the one graphic: it only grows -->
+    <div class="card-host clip" id="h-gfx" data-card-id="gfx" data-anchor="legally yours" data-start="2.6" data-duration="18.64" data-track-index="4" style="z-index:10;">
+      <div class="layer" id="gfx">
+        <div class="el" id="g-title">YOUR FACE + VOICE</div>
+        <div class="el" id="pill"><span id="p-0" style="color:rgba(255,255,255,.6);">UNPROTECTED</span><span id="p-1" style="color:#111;">PROTECTED</span><span id="p-2" style="color:#fff;">AUTHORIZED CLONE</span><span id="p-3" style="color:#fff;">OFFICIAL ✓</span></div>
+
+        <div class="el tile" id="t-face">
+          <img src="img/me.jpg" /><div class="shade"></div>
+          <svg id="mesh" width="465" height="300" viewBox="0 0 465 300"><g transform="translate(-14 11.7) scale(1.0622)">
+            <path id="mesh-p" pathLength="1" d="M239 42 L186 82 L205 110 L239 42 L273 110 L292 82 L239 42 M205 110 L273 110 M205 110 L207 128 L239 175 L271 128 L273 110 M207 128 L271 128 M186 82 L180 170 L207 128 M292 82 L298 170 L271 128 M180 170 L214 207 L239 175 L264 207 L298 170 M214 207 L264 207 M180 170 L196 230 L214 207 L239 252 L264 207 L282 230 L298 170 M196 230 L239 252 L282 230"/>
+            <g id="mesh-d"><circle cx="239" cy="42" r="3.4"/><circle cx="186" cy="82" r="3.4"/><circle cx="292" cy="82" r="3.4"/><circle cx="205" cy="110" r="3.4"/><circle cx="273" cy="110" r="3.4"/><circle cx="207" cy="128" r="3.4"/><circle cx="271" cy="128" r="3.4"/><circle cx="239" cy="175" r="3.4"/><circle cx="180" cy="170" r="3.4"/><circle cx="298" cy="170" r="3.4"/><circle cx="214" cy="207" r="3.4"/><circle cx="264" cy="207" r="3.4"/><circle cx="196" cy="230" r="3.4"/><circle cx="282" cy="230" r="3.4"/><circle cx="239" cy="252" r="3.4"/></g></g>
+          </svg>
+          <div id="scan"></div>
+          <div class="tag">FACE</div>
+        </div>
+        <div class="el tile" id="t-voice"><div class="tag">VOICE</div><div id="bars"></div></div>
+        <svg class="el" id="brk" width="992" height="332" viewBox="0 0 992 332"><path id="brk-p" pathLength="1" d="M4 44 L4 4 L44 4 M948 4 L988 4 L988 44 M988 288 L988 328 L948 328 M44 328 L4 328 L4 288"/></svg>
+        <img class="el" id="vinyl" src="img/vinyl.png" />
+        <div class="el" id="copy-ring"></div>
+        <div class="el" id="copy">©</div>
+        <div class="el" id="song">A REAL SONG</div>
+        <div class="el" id="seal-ring"></div>
+        <div class="el" id="seal"><svg width="46" height="46" viewBox="0 0 46 46"><path id="seal-p" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" d="M9 24 L19 34 L37 13" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+
+        <div class="el law" id="l-dk">
+          <div class="ph"></div><img id="dk-img" src="img/nyhavn.jpg" />
+          <div class="lab" id="dk-lab">DENMARK</div>
+          <div class="val" id="dk-val">LEGALLY<br/>YOURS</div>
+          <div class="chk" id="dk-chk"><svg width="24" height="24" viewBox="0 0 46 46"><path d="M9 24 L19 34 L37 13" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </div>
+        <div class="el law" id="l-us">
+          <div class="ph"></div><img id="us-img" src="img/capitol.jpg" />
+          <div class="lab" id="us-lab">U.S. CONGRESS</div>
+          <div class="val" id="us-val">FEDERAL<br/>BILL</div>
+          <div id="track"><div class="rail"></div><div class="fill" id="tr-fill"></div><div class="nd n1"></div><div class="nd n2" id="tr-n2"></div><div class="nd n3"></div><div class="pulse" id="tr-pulse"></div><div class="tl" id="tr-lab">MOVING THROUGH CONGRESS</div></div>
+        </div>
+
+        <div class="el" id="threat">
+          <div id="th-lab">AI LIKENESS THEFT</div><div id="th-strike"></div>
+          <div class="th-sub" id="th-sub1">A real, growing problem</div>
+          <div class="th-sub" id="th-sub2">Nobody else. You first.</div>
+          <div class="fk" id="fk1" style="left:440px;"><img src="img/me-red.jpg" /><img class="gr" src="img/me-grey.jpg" /><b>FAKE</b><i></i></div>
+          <div class="fk" id="fk2" style="left:542px;"><img src="img/me-red.jpg" /><img class="gr" src="img/me-grey.jpg" /><b>FAKE</b><i></i></div>
+          <div class="fk" id="fk3" style="left:644px;"><img src="img/me-red.jpg" /><img class="gr" src="img/me-grey.jpg" /><b>FAKE</b><i></i></div>
+          <div class="fk" id="fk4" style="left:746px;"><img src="img/me-red.jpg" /><img class="gr" src="img/me-grey.jpg" /><b>FAKE</b><i></i></div>
+          <div class="fk" id="fk5" style="left:848px;"><img src="img/me-red.jpg" /><img class="gr" src="img/me-grey.jpg" /><b>FAKE</b><i></i></div>
+        </div>
+
+        <div class="el" id="cta">
+          <div class="av"><img src="img/me.jpg" /></div>
+          <div id="cta-ph">Add a comment…</div>
+          <div id="cta-tx"></div>
+          <div id="cta-send"><svg width="28" height="28" viewBox="0 0 28 28"><path id="cta-arrow" d="M14 23 L14 6 M6 13 L14 5 L22 13" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="cap"><div id="cap-in"></div></div>
+
+    <audio id="sfx-1" src="sfx/pop.mp3" data-start="0.22" data-duration="0.5" data-track-index="10" data-volume="0.14"></audio>
+    <audio id="sfx-2" src="sfx/click-soft.mp3" data-start="3.28" data-duration="0.35" data-track-index="11" data-volume="0.3"></audio>
+    <audio id="sfx-3" src="sfx/pop.mp3" data-start="5.62" data-duration="0.5" data-track-index="10" data-volume="0.2"></audio>
+    <audio id="sfx-4" src="sfx/click-soft.mp3" data-start="8.10" data-duration="0.35" data-track-index="11" data-volume="0.3"></audio>
+    <audio id="sfx-5" src="sfx/click-soft.mp3" data-start="11.00" data-duration="0.35" data-track-index="10" data-volume="0.22"></audio>
+    <audio id="sfx-6" src="sfx/click-soft.mp3" data-start="11.55" data-duration="0.35" data-track-index="11" data-volume="0.22"></audio>
+    <audio id="sfx-7" src="sfx/click-soft.mp3" data-start="12.20" data-duration="0.35" data-track-index="10" data-volume="0.22"></audio>
+    <audio id="sfx-8" src="sfx/click-soft.mp3" data-start="12.56" data-duration="0.35" data-track-index="11" data-volume="0.22"></audio>
+    <audio id="sfx-9" src="sfx/click-soft.mp3" data-start="13.00" data-duration="0.35" data-track-index="10" data-volume="0.22"></audio>
+    <audio id="sfx-10" src="sfx/pop.mp3" data-start="14.95" data-duration="0.5" data-track-index="11" data-volume="0.22"></audio>
+    <audio id="sfx-11" src="sfx/typing.mp3" data-start="19.62" data-duration="0.45" data-track-index="10" data-volume="0.2"></audio>
+    <audio id="sfx-12" src="sfx/pop.mp3" data-start="20.70" data-duration="0.5" data-track-index="11" data-volume="0.2"></audio>
+
+    <script src="gsap.min.js"></script>
+    <script>
+      (function () {
+        const D = 21.24, T = 2.7333;           // T: the hook resolves into the split layout (frame 82)
+        const GOLD = '#F2B10C', GREEN = '#179417', WHITE = '#FFFFFF';
+        const ENV = __ENV__;
+        const tl = window.gsap.timeline({ paused: true });
+        const up = function (sel, t, dy, dur) { tl.fromTo(sel, { opacity: 0, y: dy == null ? 34 : dy }, { opacity: 1, y: 0, duration: dur || 0.5, ease: 'power3.out', immediateRender: false }, t); };
+        const fade = function (sel, t, dur, to) { tl.fromTo(sel, { opacity: 0 }, { opacity: to == null ? 1 : to, duration: dur || 0.35, ease: 'power1.out', immediateRender: false }, t); };
+        const stamp = function (sel, t) { tl.fromTo(sel, { opacity: 0, scale: 1.7 }, { opacity: 1, scale: 1, duration: 0.22, ease: 'power3.in', immediateRender: false }, t); };
+        const ring = function (sel, t) { tl.fromTo(sel, { opacity: 0.8, scale: 1 }, { opacity: 0, scale: 1.9, duration: 0.6, ease: 'power2.out', immediateRender: false }, t); };
+        const settle = function (sel, t) { tl.to(sel, { color: WHITE, duration: 0.4, ease: 'power1.inOut' }, t); };
+        const pill = function (i, t, bg, bd) {
+          tl.to('#pill span', { opacity: 0, duration: 0.15 }, t);
+          tl.to('#p-' + i, { opacity: 1, duration: 0.2 }, t + 0.12);
+          tl.to('#pill', { backgroundColor: bg, borderColor: bd, duration: 0.3 }, t);
+          tl.fromTo('#pill', { scale: 1 }, { scale: 1.08, duration: 0.12, yoyo: true, repeat: 1, ease: 'power1.out', immediateRender: false }, t);
+        };
+
+        // ---- speaker: full frame, zoom-blur, then the card ----
+        tl.set('#video-wrap', { left: 0, top: 0, width: 1080, height: 1920, borderWidth: 0, borderRadius: 0 }, 0);
+        tl.set('#video-zoom', { scale: 1, x: 0, y: 0, filter: 'blur(0px)' }, 0);
+        tl.to('#video-zoom', { scale: 1.5, x: -277, y: -360, filter: 'blur(16px)', duration: 0.14, ease: 'power2.in' }, T - 0.14);
+        tl.set('#video-wrap', { left: 137, top: 96, width: 806, height: 620, borderWidth: 3, borderRadius: 20 }, T);
+        tl.set('#video-zoom', { scale: 0.745, x: -3, y: -282, filter: 'blur(0px)' }, T);
+        // the source re-frames at each of its two cuts: keep the chin above the caption in all three
+        tl.set('#video-zoom', { y: -366 }, 7.597);
+        tl.set('#video-zoom', { y: -296 }, 13.530);
+        tl.set('#gfx', { scale: 0.9, y: 100, transformOrigin: '540px 640px' }, 0);
+        tl.set('#card-grad', { opacity: 1 }, T);
+        tl.fromTo('#video-wrap', { scale: 1.06 }, { scale: 1, duration: 0.3, ease: 'power3.out', immediateRender: false }, T);
+
+        // ---- hook ----
+        tl.set('#hook', { opacity: 1 }, 0);
+        tl.fromTo('#flag', { opacity: 0, scale: 0.5, rotation: -24 }, { opacity: 1, scale: 1, rotation: -8, duration: 0.3, ease: 'power3.out', immediateRender: false }, 0.12);
+        up('#hk-1', 0.10, 46, 0.42);
+        tl.fromTo('#hk-w1', { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.28, ease: 'power3.out', immediateRender: false }, 1.30);
+        tl.fromTo('#hk-w2', { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.28, ease: 'power3.out', immediateRender: false }, 1.78);
+        tl.fromTo('#hk-w3', { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.28, ease: 'power3.out', immediateRender: false }, 2.12);
+        tl.set('#hk-2', { opacity: 1 }, 0);
+        tl.to('#hook', { opacity: 0, duration: 0.12 }, T - 0.14);
+
+        // ---- the graphic ----
+        tl.set('#gfx', { opacity: 1 }, T);
+        up('#g-title', T + 0.02); up('#pill', T + 0.06); fade('#p-0', T + 0.10, 0.3);
+        up('#t-face', T + 0.08, 60); up('#t-voice', T + 0.14, 60);
+        tl.fromTo('#l-dk', { opacity: 0, y: 60 }, { opacity: 0.5, y: 0, duration: 0.22, ease: 'power3.out', immediateRender: false }, T + 0.16);
+        tl.fromTo('#l-us', { opacity: 0, y: 60 }, { opacity: 0.5, y: 0, duration: 0.5, ease: 'power3.out', immediateRender: false }, T + 0.26);
+        tl.fromTo('#threat', { opacity: 0, y: 60 }, { opacity: 0.5, y: 0, duration: 0.5, ease: 'power3.out', immediateRender: false }, T + 0.32);
+        // face mesh draws on, and a scan line keeps sweeping
+        tl.fromTo('#mesh-p', { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.0, ease: 'power1.inOut', immediateRender: false }, T + 0.35);
+        tl.fromTo('#mesh-d circle', { opacity: 0 }, { opacity: 1, duration: 0.2, stagger: 0.04, immediateRender: false }, T + 0.4);
+        tl.set('#scan', { opacity: 0.9 }, T + 0.5);
+        tl.fromTo('#scan', { y: 0 }, { y: 297, duration: 1.5, ease: 'sine.inOut', yoyo: true, repeat: 11, immediateRender: false }, T + 0.5);
+
+        // 1. Denmark: legally yours
+        tl.to('#l-dk', { opacity: 1, borderColor: 'rgba(255,255,255,0.14)', borderStyle: 'solid', duration: 0.25 }, 3.14);
+        fade('#dk-img', 3.14, 0.3); fade('#dk-lab', 3.18, 0.25);
+        up('#dk-val', 3.28, 22, 0.4); stamp('#dk-chk', 3.62);
+        // protected: brackets close round face and voice
+        tl.fromTo('#brk', { opacity: 0 }, { opacity: 1, duration: 0.1, immediateRender: false }, 4.02);
+        tl.fromTo('#brk-p', { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.5, ease: 'power2.out', immediateRender: false }, 4.02);
+        pill(1, 4.06, GOLD, GOLD);
+        settle('#dk-val', 5.5);
+        // copyright stamp, and the song it protects
+        stamp('#copy', 5.62); ring('#copy-ring', 5.84);
+        tl.fromTo('#vinyl', { opacity: 0, x: 0, y: 0, scale: 0.86 }, { opacity: 1, x: 398, y: 62, scale: 1, duration: 0.5, ease: 'power3.out', immediateRender: false }, 6.86);
+        tl.fromTo('#vinyl', { rotation: 0 }, { rotation: 1800, duration: D - 6.86, ease: 'none', immediateRender: false }, 6.86);
+        up('#song', 7.0, 12, 0.3);
+        tl.to('#copy', { color: WHITE, borderColor: WHITE, duration: 0.4 }, 7.55);
+        tl.to('#pill', { backgroundColor: 'rgba(255,255,255,0.08)', borderColor: 'rgba(255,255,255,0.7)', duration: 0.4 }, 7.55);
+        tl.to('#p-1', { color: WHITE, duration: 0.4 }, 7.55);
+        tl.to('#brk-p', { stroke: 'rgba(255,255,255,0.75)', duration: 0.4 }, 7.55);
+        tl.to('#song', { color: 'rgba(255,255,255,0.85)', borderColor: 'rgba(255,255,255,0.3)', duration: 0.4 }, 7.75);
+
+        // 2. the U.S.: a federal bill moving through Congress
+        tl.to('#l-us', { opacity: 1, borderColor: 'rgba(255,255,255,0.14)', borderStyle: 'solid', duration: 0.3 }, 7.66);
+        fade('#us-img', 7.66, 0.35); fade('#us-lab', 7.72, 0.3);
+        up('#us-val', 8.10, 22, 0.4);
+        fade('#track', 8.6, 0.25);
+        tl.fromTo('#tr-fill', { scaleX: 0 }, { scaleX: 1, duration: 0.85, ease: 'power2.inOut', immediateRender: false }, 8.84);
+        tl.to('#tr-n2', { backgroundColor: GOLD, borderColor: GOLD, duration: 0.2 }, 9.6);
+        fade('#tr-lab', 9.5, 0.3);
+        tl.fromTo('#tr-pulse', { opacity: 0.9, scale: 1 }, { opacity: 0, scale: 2.4, duration: 0.9, ease: 'power2.out', repeat: 11, immediateRender: false }, 9.65);
+        settle('#us-val', 10.3);
+
+        // 3. the threat: fakes multiply
+        tl.to('#threat', { opacity: 1, backgroundColor: 'rgba(208,25,25,0.10)', borderColor: 'rgba(255,75,62,0.55)', borderStyle: 'solid', duration: 0.3 }, 10.30);
+        up('#th-lab', 10.34, 18, 0.35);
+        ['#fk1', '#fk2', '#fk3', '#fk4', '#fk5'].forEach(function (s, i) {
+          const t = [11.00, 11.55, 12.20, 12.56, 13.00][i];
+          tl.fromTo(s, { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.26, ease: 'power3.out', immediateRender: false }, t);
+        });
+        fade('#th-sub1', 12.2, 0.3);
+
+        // 4. the answer: your own authorized clone
+        pill(2, 14.36, GREEN, GREEN);
+        tl.to('#t-face, #t-voice', { borderColor: GREEN, duration: 0.35 }, 14.4);
+        tl.to('#mesh-p', { stroke: GREEN, duration: 0.35 }, 14.4); tl.to('#mesh-d circle', { fill: GREEN, duration: 0.35 }, 14.4);
+        tl.to('#scan', { backgroundColor: GREEN, boxShadow: '0 0 18px 4px rgba(34,180,34,0.55)', duration: 0.35 }, 14.4);
+        tl.to('#bars', { color: GREEN, duration: 0.35 }, 14.4);
+        tl.to('#brk-p', { stroke: GREEN, duration: 0.35 }, 14.4);
+        stamp('#seal', 14.95); ring('#seal-ring', 15.15);
+        tl.to('#seal-p', { strokeDashoffset: 0, duration: 0.25, ease: 'power2.out' }, 15.12);
+        // nobody else gets to build a fake one: blocked, one by one
+        ['#fk1', '#fk2', '#fk3', '#fk4', '#fk5'].forEach(function (s, i) {
+          const t = [15.90, 16.30, 16.62, 16.88, 17.26][i];
+          tl.to(s + ' img.gr', { opacity: 1, duration: 0.18 }, t);
+          tl.to(s + ' b', { opacity: 0, duration: 0.12 }, t);
+          tl.set(s + ' i', { opacity: 1 }, t);
+          tl.fromTo(s + ' i', { scaleX: 0 }, { scaleX: 1, duration: 0.16, ease: 'power2.out', immediateRender: false }, t);
+          tl.to(s, { scale: 0.88, duration: 0.2, ease: 'power2.out' }, t);
+        });
+        tl.set('#th-strike', { opacity: 1 }, 17.56);
+        tl.fromTo('#th-strike', { scaleX: 0 }, { scaleX: 1, duration: 0.3, ease: 'power2.inOut', immediateRender: false }, 17.56);
+        tl.to('#th-lab', { color: 'rgba(255,255,255,0.45)', duration: 0.3 }, 17.6);
+        tl.to('#threat', { backgroundColor: 'rgba(255,255,255,0.04)', borderColor: 'rgba(255,255,255,0.16)', duration: 0.4 }, 17.6);
+        tl.to('#th-sub1', { opacity: 0, duration: 0.2 }, 18.2);
+        fade('#th-sub2', 18.36, 0.3);
+
+        // 5. comment "clone"
+        up('#cta', 19.06, 40, 0.4);
+        (function () {
+          const tx = document.querySelector('#cta-tx'), ph = document.querySelector('#cta-ph'); const o = { n: 0 }; const W = 'CLONE';
+          tl.fromTo(o, { n: 0 }, { n: 5, duration: 0.42, ease: 'none', immediateRender: false,
+            onUpdate: function () { const k = Math.floor(o.n + 0.001); tx.innerHTML = k > 0 ? W.slice(0, k) + '<u></u>' : ''; ph.style.opacity = k > 0 ? 0 : 1; } }, 19.62);
+        })();
+        tl.to('#cta-send', { backgroundColor: GOLD, duration: 0.2 }, 20.1);
+        tl.to('#cta-arrow', { stroke: '#111', duration: 0.2 }, 20.1);
+        tl.to('#cta', { borderColor: GOLD, duration: 0.25 }, 20.1);
+        pill(3, 20.70, GREEN, GREEN);
+
+        // ---- voice bars (his real audio level) and captions, both read from the clock ----
+        const bars = document.querySelector('#bars'); const NB = 44; const bs = [];
+        for (let i = 0; i < NB; i++) { const b = document.createElement('i'); bars.appendChild(b); bs.push(b); }
+        const CAPS = [
+          [0.00, 1.50, "Denmark just moved to make"], [1.52, 2.70, "your own face and voice"], [2.7334, 4.02, "legally yours,"],
+          [4.08, 5.62, "protected the exact same way"], [5.68, 7.56, "a copyright protects a real song here."],
+          [7.60, 8.86, "There's now a federal bill"], [8.88, 10.12, "moving through Congress"], [10.16, 11.90, "because AI likeness theft"],
+          [11.92, 13.48, "is a real growing problem."], [13.52, 15.56, "Building your own authorized clone"], [15.60, 17.26, "means nobody else ever gets"],
+          [17.28, 19.06, "to build a fake one of you first."], [19.12, 20.14, "Comment “clone”"], [20.16, 21.24, "to make yours official."]];
+        const capIn = document.querySelector('#cap-in'), cap = document.querySelector('#cap');
+        const clock = { t: 0 }; let last = -2;
+        const paint = function () {
+          const t = clock.t; const f = Math.floor(t * 30);
+          for (let i = 0; i < NB; i++) {
+            const e = ENV[Math.max(0, Math.min(ENV.length - 1, f - (NB - 1 - i)))] || 0;
+            const shape = 0.55 + 0.45 * Math.abs(Math.sin(i * 1.7 + 0.6));
+            bs[i].style.height = (6 + e * shape * 204).toFixed(1) + 'px';
+          }
+          let k = -1; for (let i = 0; i < CAPS.length; i++) { if (t >= CAPS[i][0] - 0.02 && t < CAPS[i][1]) { k = i; break; } }
+          const split = t >= T;
+          cap.style.top = (split ? 672 : 1440) + 'px';
+          capIn.style.background = split ? 'transparent' : 'rgba(0,0,0,0.6)';
+          if (k !== last) { last = k; if (k < 0) { capIn.style.visibility = 'hidden'; } else { capIn.textContent = CAPS[k][2]; capIn.style.visibility = 'visible'; } }
+        };
+        tl.fromTo(clock, { t: 0 }, { t: D, duration: D, ease: 'none', onUpdate: paint, immediateRender: false }, 0);
+        paint();
+
+        tl.to({}, { duration: D }, 0);
+        window.__timelines = window.__timelines || {};
+        window.__timelines["reel-18-warikoo"] = tl;
+      })();
+    </script>
+  </div>
+</body>
+</html>

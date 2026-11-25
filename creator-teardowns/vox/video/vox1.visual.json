@@ -1,0 +1,204 @@
+{
+  "id": "vox1",
+  "duration_s": 70.84,
+  "fps": 29.97,
+  "width": 720,
+  "height": 1280,
+  "cuts": [
+    2.236,
+    6.573,
+    15.315,
+    17.284,
+    18.585,
+    20.687,
+    22.623,
+    23.524,
+    26.159,
+    28.929,
+    33.267,
+    41.441,
+    41.808,
+    42.309,
+    44.678,
+    44.945,
+    45.712,
+    46.88,
+    48.015,
+    48.682,
+    51.051,
+    55.155,
+    60.327,
+    63.864,
+    64.998,
+    66.133,
+    66.834,
+    67.367,
+    69.97
+  ],
+  "shots_s": [
+    2.236,
+    4.337,
+    8.742,
+    1.969,
+    1.301,
+    2.102,
+    1.936,
+    0.901,
+    2.635,
+    2.77,
+    4.338,
+    8.174,
+    0.367,
+    0.501,
+    2.369,
+    0.267,
+    0.767,
+    1.168,
+    1.135,
+    0.667,
+    2.369,
+    4.104,
+    5.172,
+    3.537,
+    1.134,
+    1.135,
+    0.701,
+    0.533,
+    2.603,
+    0.871
+  ],
+  "cuts_per_10s": 4.09,
+  "median_shot_s": 1.95,
+  "zooms": [
+    {
+      "t": 0.567,
+      "kind": "push",
+      "scale": 1.1,
+      "duration_s": 1.5,
+      "on_cut": false
+    },
+    {
+      "t": 15.315,
+      "kind": "punch",
+      "scale": 2.0,
+      "duration_s": 0.0,
+      "on_cut": true
+    },
+    {
+      "t": 15.349,
+      "kind": "push",
+      "scale": 1.06,
+      "duration_s": 1.5,
+      "on_cut": false
+    },
+    {
+      "t": 17.351,
+      "kind": "push",
+      "scale": 1.19,
+      "duration_s": 1.0,
+      "on_cut": false
+    },
+    {
+      "t": 20.687,
+      "kind": "punch",
+      "scale": 0.5,
+      "duration_s": 0.0,
+      "on_cut": true
+    },
+    {
+      "t": 28.996,
+      "kind": "push",
+      "scale": 1.17,
+      "duration_s": 4.0,
+      "on_cut": false
+    },
+    {
+      "t": 33.267,
+      "kind": "punch",
+      "scale": 0.5,
+      "duration_s": 0.0,
+      "on_cut": true
+    },
+    {
+      "t": 45.712,
+      "kind": "punch",
+      "scale": 2.0,
+      "duration_s": 0.0,
+      "on_cut": true
+    },
+    {
+      "t": 45.746,
+      "kind": "push",
+      "scale": 1.04,
+      "duration_s": 1.0,
+      "on_cut": false
+    },
+    {
+      "t": 46.88,
+      "kind": "punch",
+      "scale": 0.5,
+      "duration_s": 0.0,
+      "on_cut": true
+    },
+    {
+      "t": 51.051,
+      "kind": "punch",
+      "scale": 1.8,
+      "duration_s": 0.0,
+      "on_cut": true
+    },
+    {
+      "t": 51.084,
+      "kind": "push",
+      "scale": 1.13,
+      "duration_s": 3.0,
+      "on_cut": false
+    },
+    {
+      "t": 55.155,
+      "kind": "punch",
+      "scale": 0.5,
+      "duration_s": 0.0,
+      "on_cut": true
+    },
+    {
+      "t": 60.327,
+      "kind": "punch",
+      "scale": 2.0,
+      "duration_s": 0.0,
+      "on_cut": true
+    },
+    {
+      "t": 60.394,
+      "kind": "push",
+      "scale": 1.13,
+      "duration_s": 3.0,
+      "on_cut": false
+    },
+    {
+      "t": 64.998,
+      "kind": "punch",
+      "scale": 0.56,
+      "duration_s": 0.0,
+      "on_cut": true
+    },
+    {
+      "t": 69.97,
+      "kind": "punch",
+      "scale": 2.0,
+      "duration_s": 0.0,
+      "on_cut": true
+    }
+  ],
+  "zooms_per_min": 14.4,
+  "sheets": [
+    "C:\\Video-Editor-Kit\\creator-teardowns\\vox\\sheets\\vox1-01.jpg",
+    "C:\\Video-Editor-Kit\\creator-teardowns\\vox\\sheets\\vox1-02.jpg",
+    "C:\\Video-Editor-Kit\\creator-teardowns\\vox\\sheets\\vox1-03.jpg",
+    "C:\\Video-Editor-Kit\\creator-teardowns\\vox\\sheets\\vox1-04.jpg",
+    "C:\\Video-Editor-Kit\\creator-teardowns\\vox\\sheets\\vox1-05.jpg",
+    "C:\\Video-Editor-Kit\\creator-teardowns\\vox\\sheets\\vox1-06.jpg",
+    "C:\\Video-Editor-Kit\\creator-teardowns\\vox\\sheets\\vox1-07.jpg",
+    "C:\\Video-Editor-Kit\\creator-teardowns\\vox\\sheets\\vox1-08.jpg"
+  ]
+}

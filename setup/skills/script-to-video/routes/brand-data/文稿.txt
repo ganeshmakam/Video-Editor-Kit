@@ -1,0 +1,35 @@
+You can borrow cash against your Bitcoin without selling it.
+But how much can you borrow? What does it cost? And what happens if Bitcoin's price drops?
+Let's break it down!
+First, let's understand LTV — Loan-to-Value.
+Say you own Bitcoin worth ₹2 lakh.
+With the lender's 50% initial LTV, you could borrow up to ₹1 lakh, subject to approval.
+Your Bitcoin acts as collateral for the loan.
+Simple, right?
+Now, let's talk numbers!
+Say you borrow ₹1 lakh for 12 months, at 16% annual interest.
+Does that mean ₹16,000 in interest?
+Not quite!
+With reducing-balance interest, your monthly EMI is approximately ₹9,073.
+And your total interest over the year?
+Around ₹8,877!
+That's because interest is calculated on your outstanding loan balance, which reduces with each EMI.
+Add a one-time processing fee of 2.36%, including GST, and your total borrowing cost comes to approximately ₹11,237.
+Now, here's something important.
+If Bitcoin's price falls, your collateral loses value and your LTV rises.
+At 70% LTV, you may need to add more Bitcoin or repay part of your loan.
+That's called a margin call.
+If LTV reaches 80% and the situation isn't resolved within the applicable time, some of your Bitcoin collateral may be sold.
+That's called liquidation.
+As you repay your EMIs, your outstanding loan also decreases, helping reduce your LTV.
+Wondering where your Bitcoin goes?
+CoinLend uses a multisignature custody arrangement.
+Think of it as a digital vault requiring two out of three authorised keys to move your Bitcoin.
+And once you've fully repaid your loan?
+Your Bitcoin collateral is released!
+So, there you have it!
+You now understand how much you can borrow, what it costs, and how your Bitcoin collateral works.
+Remember, borrowing involves costs and risks. Always review the loan terms before proceeding.
+Selling your Bitcoin isn't your only option!
+Your Bitcoin. Your liquidity.
+Discover the brand's website.

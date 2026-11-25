@@ -1,0 +1,18 @@
+{
+  "_": "Live-action shots: which clip fills each L-slot and from where. Slot in/out times come from film/config.js (CFG.shots). Replace a clip file in assets/clips (same name) or change 'in' here, then run scripts/assemble.py; the motion render is untouched.",
+  "live": {
+    "L06": {"clip": "c01-ssd-plug.mp4",        "in": 1.40, "note": "hand plugs the CAM_001 drive into the laptop"},
+    "L07": {"clip": "c02-table-wide.mp4",      "in": 3.10, "note": "wide at the table, says 'Please'"},
+    "L08": {"clip": "c03-face-closeup.mp4",    "in": 0.00, "note": "close-up: 'edit the commercial video for my client.'"},
+    "L09": {"clip": "c04-medium-typing.mp4",   "in": 0.00, "note": "medium, typing: 'And fix all possible issues.'"},
+    "L15": {"clip": "c05-coffee-machine.mp4",  "in": 0.20, "note": "takes the carafe, puts it back, presses the button"},
+    "L21": {"clip": "c07-pour.mp4",            "in": 1.00, "note": "pours into the copper mug held in the other hand"},
+    "L26": {"clip": "c09-reaction.mp4",        "in": 0.30, "note": "delighted, then hands to cheeks: 'Oh... my credits!'"},
+    "L28": {"clip": "c10-wide-pullback.mp4",   "in": 0.50, "note": "wide pull-back, end caption"}
+  },
+  "inside_motion": {
+    "_": "Footage shown inside code scenes, extracted by scripts/extract_media.py into film/media/",
+    "s17 viewer": "c08b-car-clean.mp4", "s19 aerial reveal": "c06-aerial.mp4",
+    "s22-s23 cleanup wipe": "c08-car-van.mp4 + c08b-car-clean.mp4 (same take, van removed in Higgsfield video edit)"
+  }
+}

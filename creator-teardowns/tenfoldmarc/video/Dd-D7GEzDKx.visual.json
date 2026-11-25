@@ -1,0 +1,31 @@
+{
+  "id": "Dd-D7GEzDKx",
+  "duration_s": 25.03,
+  "fps": 30.0,
+  "width": 720,
+  "height": 1280,
+  "cuts": [
+    3.067,
+    7.467,
+    13.933,
+    16.067,
+    19.433
+  ],
+  "shots_s": [
+    3.067,
+    4.4,
+    6.466,
+    2.134,
+    3.366,
+    5.595
+  ],
+  "cuts_per_10s": 2.0,
+  "median_shot_s": 3.88,
+  "zooms": [],
+  "zooms_per_min": 0.0,
+  "sheets": [
+    "C:\\Video-Editor-Kit\\creator-teardowns\\tenfoldmarc\\sheets\\Dd-D7GEzDKx-01.jpg",
+    "C:\\Video-Editor-Kit\\creator-teardowns\\tenfoldmarc\\sheets\\Dd-D7GEzDKx-02.jpg",
+    "C:\\Video-Editor-Kit\\creator-teardowns\\tenfoldmarc\\sheets\\Dd-D7GEzDKx-03.jpg"
+  ]
+}

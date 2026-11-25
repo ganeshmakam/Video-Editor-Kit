@@ -1,0 +1,69 @@
+{
+    "handle":  "vox",
+    "platform":  "local",
+    "profile_url":  "Reference-Videos (5 local files)",
+    "count":  5,
+    "median_views":  null,
+    "videos":  [
+                   {
+                       "id":  "vox1",
+                       "title":  "SaveClip.App_AQM_dv2uR-wdaCzt8Nt-KG91wARqy-FqJFDwNC3jbqj8DriKGHvjziJi6LPi0p5eOBFbl9pD2IEfGrLAg0w-WYS7w5tmgtEjGIqXwu0.mp4",
+                       "source_file":  "C:\\Video-Editor-Kit\\Reference-Videos\\SaveClip.App_AQM_dv2uR-wdaCzt8Nt-KG91wARqy-FqJFDwNC3jbqj8DriKGHvjziJi6LPi0p5eOBFbl9pD2IEfGrLAg0w-WYS7w5tmgtEjGIqXwu0.mp4",
+                       "duration":  71,
+                       "view_count":  null,
+                       "like_count":  null,
+                       "comment_count":  null,
+                       "webpage_url":  "C:\\Video-Editor-Kit\\Reference-Videos\\SaveClip.App_AQM_dv2uR-wdaCzt8Nt-KG91wARqy-FqJFDwNC3jbqj8DriKGHvjziJi6LPi0p5eOBFbl9pD2IEfGrLAg0w-WYS7w5tmgtEjGIqXwu0.mp4",
+                       "vs_median":  null,
+                       "outlier":  false
+                   },
+                   {
+                       "id":  "vox2",
+                       "title":  "SaveClip.App_AQNBXp7JGgzzoGjef8voMu7YFC4HR_6ZnC0Y1M3iPWF8Zo1j-hxF3JKCqOYR3Y2Hop2hVinJnerbbqjPeAqs54ibafaMD16MG5xJ3k4.mp4",
+                       "source_file":  "C:\\Video-Editor-Kit\\Reference-Videos\\SaveClip.App_AQNBXp7JGgzzoGjef8voMu7YFC4HR_6ZnC0Y1M3iPWF8Zo1j-hxF3JKCqOYR3Y2Hop2hVinJnerbbqjPeAqs54ibafaMD16MG5xJ3k4.mp4",
+                       "duration":  42,
+                       "view_count":  null,
+                       "like_count":  null,
+                       "comment_count":  null,
+                       "webpage_url":  "C:\\Video-Editor-Kit\\Reference-Videos\\SaveClip.App_AQNBXp7JGgzzoGjef8voMu7YFC4HR_6ZnC0Y1M3iPWF8Zo1j-hxF3JKCqOYR3Y2Hop2hVinJnerbbqjPeAqs54ibafaMD16MG5xJ3k4.mp4",
+                       "vs_median":  null,
+                       "outlier":  false
+                   },
+                   {
+                       "id":  "vox3",
+                       "title":  "SaveClip.App_AQNJT4QvC_MBq3m5_ufyIAtE7055mnA1KktrSwxT53Y1RyS1EGer-Zas6X_vZlWnYR3-GfJV_T3Qfi-oysyEE1pCeyGsjnvAgX2iun0.mp4",
+                       "source_file":  "C:\\Video-Editor-Kit\\Reference-Videos\\SaveClip.App_AQNJT4QvC_MBq3m5_ufyIAtE7055mnA1KktrSwxT53Y1RyS1EGer-Zas6X_vZlWnYR3-GfJV_T3Qfi-oysyEE1pCeyGsjnvAgX2iun0.mp4",
+                       "duration":  32,
+                       "view_count":  null,
+                       "like_count":  null,
+                       "comment_count":  null,
+                       "webpage_url":  "C:\\Video-Editor-Kit\\Reference-Videos\\SaveClip.App_AQNJT4QvC_MBq3m5_ufyIAtE7055mnA1KktrSwxT53Y1RyS1EGer-Zas6X_vZlWnYR3-GfJV_T3Qfi-oysyEE1pCeyGsjnvAgX2iun0.mp4",
+                       "vs_median":  null,
+                       "outlier":  false
+                   },
+                   {
+                       "id":  "vox4",
+                       "title":  "SaveClip.App_AQOy5rviRdy5uTUGNfS2AZHcXksti6wz0KAOfpf8SF4PKZC4fTxLVY4oEnPpERlAuXdF5fqX8aIWyVyoBb92KYKm0t4VAZyxnfLqfQM.mp4",
+                       "source_file":  "C:\\Video-Editor-Kit\\Reference-Videos\\SaveClip.App_AQOy5rviRdy5uTUGNfS2AZHcXksti6wz0KAOfpf8SF4PKZC4fTxLVY4oEnPpERlAuXdF5fqX8aIWyVyoBb92KYKm0t4VAZyxnfLqfQM.mp4",
+                       "duration":  23,
+                       "view_count":  null,
+                       "like_count":  null,
+                       "comment_count":  null,
+                       "webpage_url":  "C:\\Video-Editor-Kit\\Reference-Videos\\SaveClip.App_AQOy5rviRdy5uTUGNfS2AZHcXksti6wz0KAOfpf8SF4PKZC4fTxLVY4oEnPpERlAuXdF5fqX8aIWyVyoBb92KYKm0t4VAZyxnfLqfQM.mp4",
+                       "vs_median":  null,
+                       "outlier":  false
+                   },
+                   {
+                       "id":  "vox5",
+                       "title":  "SaveClip.App_AQPUyDuXEoDx1kTteiHX0-UMgyCfBCQi-wL5XxZPaq7NSvGnktswlW5BNyfL0U2BlbPmOirz9ieK5pAd_wGiuYRYP4Oa3Sp2KBx8kKU.mp4",
+                       "source_file":  "C:\\Video-Editor-Kit\\Reference-Videos\\SaveClip.App_AQPUyDuXEoDx1kTteiHX0-UMgyCfBCQi-wL5XxZPaq7NSvGnktswlW5BNyfL0U2BlbPmOirz9ieK5pAd_wGiuYRYP4Oa3Sp2KBx8kKU.mp4",
+                       "duration":  38,
+                       "view_count":  null,
+                       "like_count":  null,
+                       "comment_count":  null,
+                       "webpage_url":  "C:\\Video-Editor-Kit\\Reference-Videos\\SaveClip.App_AQPUyDuXEoDx1kTteiHX0-UMgyCfBCQi-wL5XxZPaq7NSvGnktswlW5BNyfL0U2BlbPmOirz9ieK5pAd_wGiuYRYP4Oa3Sp2KBx8kKU.mp4",
+                       "vs_median":  null,
+                       "outlier":  false
+                   }
+               ]
+}

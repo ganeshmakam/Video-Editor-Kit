@@ -1,0 +1,993 @@
+{
+  "text": "The people who think that the share market is a big deal, it's made for them. If you do an SIP for a year, then you can get the best return of 60%. But the first return can be 40 % negative. The best return of 3 years of SIP is 39%. But your worst return is minus 8%. You can still lose the money. But you see, 5 years of SIP. Maximum 39 % return. Minimum 5 % return. Meaning, in any 5 year period, your money won't be negative. Then you see the SIP for 10 years. Maximum 21 % return. Minimum 8 % return. In 15 years of SIP, maximum 15 % minimum is 9 % return. And if you do an SIP for 20 years, then you will get a maximum of 15 % return. And the minimum is 13 % return.",
+  "language_code": "en",
+  "audio_duration_secs": 38.993,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.0,
+      "end": 0.12,
+      "type": "word"
+    },
+    {
+      "text": "people",
+      "start": 0.12,
+      "end": 0.26,
+      "type": "word"
+    },
+    {
+      "text": "who",
+      "start": 0.26,
+      "end": 0.38,
+      "type": "word"
+    },
+    {
+      "text": "think",
+      "start": 0.38,
+      "end": 0.52,
+      "type": "word"
+    },
+    {
+      "text": "that",
+      "start": 0.52,
+      "end": 0.76,
+      "type": "word"
+    },
+    {
+      "text": "the",
+      "start": 0.76,
+      "end": 0.82,
+      "type": "word"
+    },
+    {
+      "text": "share",
+      "start": 0.82,
+      "end": 0.94,
+      "type": "word"
+    },
+    {
+      "text": "market",
+      "start": 0.94,
+      "end": 1.14,
+      "type": "word"
+    },
+    {
+      "text": "is",
+      "start": 1.14,
+      "end": 1.34,
+      "type": "word"
+    },
+    {
+      "text": "a",
+      "start": 1.34,
+      "end": 1.42,
+      "type": "word"
+    },
+    {
+      "text": "big",
+      "start": 1.42,
+      "end": 1.6,
+      "type": "word"
+    },
+    {
+      "text": "deal,",
+      "start": 1.6,
+      "end": 1.8,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 1.8,
+      "end": 2.02,
+      "type": "spacing"
+    },
+    {
+      "text": "it's",
+      "start": 2.02,
+      "end": 2.34,
+      "type": "word"
+    },
+    {
+      "text": "made",
+      "start": 2.34,
+      "end": 2.34,
+      "type": "word"
+    },
+    {
+      "text": "for",
+      "start": 2.34,
+      "end": 2.6,
+      "type": "word"
+    },
+    {
+      "text": "them.",
+      "start": 2.6,
+      "end": 2.6,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 2.6,
+      "end": 2.82,
+      "type": "spacing"
+    },
+    {
+      "text": "If",
+      "start": 2.82,
+      "end": 2.96,
+      "type": "word"
+    },
+    {
+      "text": "you",
+      "start": 2.96,
+      "end": 3.12,
+      "type": "word"
+    },
+    {
+      "text": "do",
+      "start": 3.12,
+      "end": 3.12,
+      "type": "word"
+    },
+    {
+      "text": "an",
+      "start": 3.12,
+      "end": 3.12,
+      "type": "word"
+    },
+    {
+      "text": "SIP",
+      "start": 3.12,
+      "end": 3.6,
+      "type": "word"
+    },
+    {
+      "text": "for",
+      "start": 3.6,
+      "end": 3.82,
+      "type": "word"
+    },
+    {
+      "text": "a",
+      "start": 3.82,
+      "end": 3.82,
+      "type": "word"
+    },
+    {
+      "text": "year,",
+      "start": 3.82,
+      "end": 3.82,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 3.82,
+      "end": 3.96,
+      "type": "spacing"
+    },
+    {
+      "text": "then",
+      "start": 3.96,
+      "end": 4.02,
+      "type": "word"
+    },
+    {
+      "text": "you",
+      "start": 4.02,
+      "end": 4.14,
+      "type": "word"
+    },
+    {
+      "text": "can",
+      "start": 4.14,
+      "end": 4.14,
+      "type": "word"
+    },
+    {
+      "text": "get",
+      "start": 4.14,
+      "end": 4.14,
+      "type": "word"
+    },
+    {
+      "text": "the",
+      "start": 4.14,
+      "end": 4.14,
+      "type": "word"
+    },
+    {
+      "text": "best",
+      "start": 4.14,
+      "end": 4.3,
+      "type": "word"
+    },
+    {
+      "text": "return",
+      "start": 4.3,
+      "end": 4.56,
+      "type": "word"
+    },
+    {
+      "text": "of",
+      "start": 4.56,
+      "end": 4.96,
+      "type": "word"
+    },
+    {
+      "text": "60%.",
+      "start": 4.96,
+      "end": 5.64,
+      "type": "word"
+    },
+    {
+      "text": "But",
+      "start": 5.64,
+      "end": 6.04,
+      "type": "word"
+    },
+    {
+      "text": "the",
+      "start": 6.04,
+      "end": 6.1,
+      "type": "word"
+    },
+    {
+      "text": "first",
+      "start": 6.1,
+      "end": 6.34,
+      "type": "word"
+    },
+    {
+      "text": "return",
+      "start": 6.34,
+      "end": 6.6,
+      "type": "word"
+    },
+    {
+      "text": "can",
+      "start": 6.6,
+      "end": 6.96,
+      "type": "word"
+    },
+    {
+      "text": "be",
+      "start": 6.96,
+      "end": 6.96,
+      "type": "word"
+    },
+    {
+      "text": "40",
+      "start": 6.96,
+      "end": 7.16,
+      "type": "word"
+    },
+    {
+      "text": "%",
+      "start": 7.16,
+      "end": 7.78,
+      "type": "word"
+    },
+    {
+      "text": "negative.",
+      "start": 7.78,
+      "end": 8.18,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 8.18,
+      "end": 8.74,
+      "type": "spacing"
+    },
+    {
+      "text": "The",
+      "start": 8.74,
+      "end": 8.78,
+      "type": "word"
+    },
+    {
+      "text": "best",
+      "start": 8.78,
+      "end": 8.86,
+      "type": "word"
+    },
+    {
+      "text": "return",
+      "start": 8.86,
+      "end": 8.86,
+      "type": "word"
+    },
+    {
+      "text": "of",
+      "start": 8.86,
+      "end": 8.86,
+      "type": "word"
+    },
+    {
+      "text": "3",
+      "start": 8.86,
+      "end": 8.88,
+      "type": "word"
+    },
+    {
+      "text": "years",
+      "start": 8.88,
+      "end": 9.06,
+      "type": "word"
+    },
+    {
+      "text": "of",
+      "start": 9.06,
+      "end": 9.12,
+      "type": "word"
+    },
+    {
+      "text": "SIP",
+      "start": 9.12,
+      "end": 9.36,
+      "type": "word"
+    },
+    {
+      "text": "is",
+      "start": 9.36,
+      "end": 9.56,
+      "type": "word"
+    },
+    {
+      "text": "39%.",
+      "start": 9.56,
+      "end": 10.88,
+      "type": "word"
+    },
+    {
+      "text": "But",
+      "start": 10.88,
+      "end": 11.2,
+      "type": "word"
+    },
+    {
+      "text": "your",
+      "start": 11.2,
+      "end": 11.54,
+      "type": "word"
+    },
+    {
+      "text": "worst",
+      "start": 11.54,
+      "end": 11.96,
+      "type": "word"
+    },
+    {
+      "text": "return",
+      "start": 11.96,
+      "end": 12.2,
+      "type": "word"
+    },
+    {
+      "text": "is",
+      "start": 12.2,
+      "end": 12.38,
+      "type": "word"
+    },
+    {
+      "text": "minus",
+      "start": 12.38,
+      "end": 12.6,
+      "type": "word"
+    },
+    {
+      "text": "8%.",
+      "start": 12.6,
+      "end": 13.42,
+      "type": "word"
+    },
+    {
+      "text": "You",
+      "start": 13.42,
+      "end": 13.78,
+      "type": "word"
+    },
+    {
+      "text": "can",
+      "start": 13.78,
+      "end": 13.92,
+      "type": "word"
+    },
+    {
+      "text": "still",
+      "start": 13.92,
+      "end": 13.92,
+      "type": "word"
+    },
+    {
+      "text": "lose",
+      "start": 13.92,
+      "end": 13.92,
+      "type": "word"
+    },
+    {
+      "text": "the",
+      "start": 13.92,
+      "end": 13.92,
+      "type": "word"
+    },
+    {
+      "text": "money.",
+      "start": 13.92,
+      "end": 14.26,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 14.26,
+      "end": 14.78,
+      "type": "spacing"
+    },
+    {
+      "text": "But",
+      "start": 14.78,
+      "end": 15.18,
+      "type": "word"
+    },
+    {
+      "text": "you",
+      "start": 15.18,
+      "end": 15.28,
+      "type": "word"
+    },
+    {
+      "text": "see,",
+      "start": 15.28,
+      "end": 15.36,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 15.36,
+      "end": 15.6,
+      "type": "spacing"
+    },
+    {
+      "text": "5",
+      "start": 15.6,
+      "end": 15.78,
+      "type": "word"
+    },
+    {
+      "text": "years",
+      "start": 15.78,
+      "end": 16.04,
+      "type": "word"
+    },
+    {
+      "text": "of",
+      "start": 16.04,
+      "end": 16.14,
+      "type": "word"
+    },
+    {
+      "text": "SIP.",
+      "start": 16.14,
+      "end": 16.34,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 16.34,
+      "end": 16.48,
+      "type": "spacing"
+    },
+    {
+      "text": "Maximum",
+      "start": 16.48,
+      "end": 16.88,
+      "type": "word"
+    },
+    {
+      "text": "39",
+      "start": 16.88,
+      "end": 17.34,
+      "type": "word"
+    },
+    {
+      "text": "%",
+      "start": 17.34,
+      "end": 17.56,
+      "type": "word"
+    },
+    {
+      "text": "return.",
+      "start": 17.56,
+      "end": 17.82,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 17.82,
+      "end": 18.1,
+      "type": "spacing"
+    },
+    {
+      "text": "Minimum",
+      "start": 18.1,
+      "end": 18.34,
+      "type": "word"
+    },
+    {
+      "text": "5",
+      "start": 18.34,
+      "end": 18.9,
+      "type": "word"
+    },
+    {
+      "text": "%",
+      "start": 18.9,
+      "end": 19.1,
+      "type": "word"
+    },
+    {
+      "text": "return.",
+      "start": 19.1,
+      "end": 19.32,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 19.32,
+      "end": 19.5,
+      "type": "spacing"
+    },
+    {
+      "text": "Meaning,",
+      "start": 19.5,
+      "end": 19.64,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 19.64,
+      "end": 19.76,
+      "type": "spacing"
+    },
+    {
+      "text": "in",
+      "start": 19.76,
+      "end": 19.76,
+      "type": "word"
+    },
+    {
+      "text": "any",
+      "start": 19.76,
+      "end": 19.86,
+      "type": "word"
+    },
+    {
+      "text": "5",
+      "start": 19.86,
+      "end": 20.14,
+      "type": "word"
+    },
+    {
+      "text": "year",
+      "start": 20.14,
+      "end": 20.32,
+      "type": "word"
+    },
+    {
+      "text": "period,",
+      "start": 20.32,
+      "end": 20.66,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 20.66,
+      "end": 20.9,
+      "type": "spacing"
+    },
+    {
+      "text": "your",
+      "start": 20.9,
+      "end": 21.12,
+      "type": "word"
+    },
+    {
+      "text": "money",
+      "start": 21.12,
+      "end": 21.4,
+      "type": "word"
+    },
+    {
+      "text": "won't",
+      "start": 21.4,
+      "end": 21.64,
+      "type": "word"
+    },
+    {
+      "text": "be",
+      "start": 21.64,
+      "end": 21.86,
+      "type": "word"
+    },
+    {
+      "text": "negative.",
+      "start": 21.86,
+      "end": 22.18,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 22.18,
+      "end": 22.68,
+      "type": "spacing"
+    },
+    {
+      "text": "Then",
+      "start": 22.68,
+      "end": 22.84,
+      "type": "word"
+    },
+    {
+      "text": "you",
+      "start": 22.84,
+      "end": 22.92,
+      "type": "word"
+    },
+    {
+      "text": "see",
+      "start": 22.92,
+      "end": 22.92,
+      "type": "word"
+    },
+    {
+      "text": "the",
+      "start": 22.92,
+      "end": 22.92,
+      "type": "word"
+    },
+    {
+      "text": "SIP",
+      "start": 22.92,
+      "end": 23.42,
+      "type": "word"
+    },
+    {
+      "text": "for",
+      "start": 23.42,
+      "end": 23.42,
+      "type": "word"
+    },
+    {
+      "text": "10",
+      "start": 23.42,
+      "end": 23.42,
+      "type": "word"
+    },
+    {
+      "text": "years.",
+      "start": 23.42,
+      "end": 23.42,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 23.42,
+      "end": 23.86,
+      "type": "spacing"
+    },
+    {
+      "text": "Maximum",
+      "start": 23.86,
+      "end": 24.26,
+      "type": "word"
+    },
+    {
+      "text": "21",
+      "start": 24.26,
+      "end": 24.58,
+      "type": "word"
+    },
+    {
+      "text": "%",
+      "start": 24.58,
+      "end": 24.84,
+      "type": "word"
+    },
+    {
+      "text": "return.",
+      "start": 24.84,
+      "end": 25.12,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 25.12,
+      "end": 25.3,
+      "type": "spacing"
+    },
+    {
+      "text": "Minimum",
+      "start": 25.3,
+      "end": 25.64,
+      "type": "word"
+    },
+    {
+      "text": "8",
+      "start": 25.64,
+      "end": 26.1,
+      "type": "word"
+    },
+    {
+      "text": "%",
+      "start": 26.1,
+      "end": 26.42,
+      "type": "word"
+    },
+    {
+      "text": "return.",
+      "start": 26.42,
+      "end": 26.78,
+      "type": "word"
+    },
+    {
+      "text": "In",
+      "start": 26.78,
+      "end": 26.98,
+      "type": "word"
+    },
+    {
+      "text": "15",
+      "start": 26.98,
+      "end": 27.22,
+      "type": "word"
+    },
+    {
+      "text": "years",
+      "start": 27.22,
+      "end": 27.44,
+      "type": "word"
+    },
+    {
+      "text": "of",
+      "start": 27.44,
+      "end": 27.56,
+      "type": "word"
+    },
+    {
+      "text": "SIP,",
+      "start": 27.56,
+      "end": 27.74,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 27.74,
+      "end": 28.02,
+      "type": "spacing"
+    },
+    {
+      "text": "maximum",
+      "start": 28.02,
+      "end": 28.52,
+      "type": "word"
+    },
+    {
+      "text": "15",
+      "start": 28.52,
+      "end": 28.86,
+      "type": "word"
+    },
+    {
+      "text": "%",
+      "start": 28.86,
+      "end": 29.22,
+      "type": "word"
+    },
+    {
+      "text": "minimum",
+      "start": 29.22,
+      "end": 29.58,
+      "type": "word"
+    },
+    {
+      "text": "is",
+      "start": 29.58,
+      "end": 30.1,
+      "type": "word"
+    },
+    {
+      "text": "9",
+      "start": 30.1,
+      "end": 30.28,
+      "type": "word"
+    },
+    {
+      "text": "%",
+      "start": 30.28,
+      "end": 30.64,
+      "type": "word"
+    },
+    {
+      "text": "return.",
+      "start": 30.64,
+      "end": 30.88,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 30.88,
+      "end": 31.4,
+      "type": "spacing"
+    },
+    {
+      "text": "And",
+      "start": 31.4,
+      "end": 31.52,
+      "type": "word"
+    },
+    {
+      "text": "if",
+      "start": 31.52,
+      "end": 31.66,
+      "type": "word"
+    },
+    {
+      "text": "you",
+      "start": 31.66,
+      "end": 31.82,
+      "type": "word"
+    },
+    {
+      "text": "do",
+      "start": 31.82,
+      "end": 31.86,
+      "type": "word"
+    },
+    {
+      "text": "an",
+      "start": 31.86,
+      "end": 31.86,
+      "type": "word"
+    },
+    {
+      "text": "SIP",
+      "start": 31.86,
+      "end": 32.64,
+      "type": "word"
+    },
+    {
+      "text": "for",
+      "start": 32.64,
+      "end": 32.82,
+      "type": "word"
+    },
+    {
+      "text": "20",
+      "start": 32.82,
+      "end": 32.82,
+      "type": "word"
+    },
+    {
+      "text": "years,",
+      "start": 32.82,
+      "end": 32.82,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 32.82,
+      "end": 32.98,
+      "type": "spacing"
+    },
+    {
+      "text": "then",
+      "start": 32.98,
+      "end": 33.28,
+      "type": "word"
+    },
+    {
+      "text": "you",
+      "start": 33.28,
+      "end": 33.72,
+      "type": "word"
+    },
+    {
+      "text": "will",
+      "start": 33.72,
+      "end": 33.74,
+      "type": "word"
+    },
+    {
+      "text": "get",
+      "start": 33.74,
+      "end": 33.74,
+      "type": "word"
+    },
+    {
+      "text": "a",
+      "start": 33.74,
+      "end": 33.74,
+      "type": "word"
+    },
+    {
+      "text": "maximum",
+      "start": 33.74,
+      "end": 33.74,
+      "type": "word"
+    },
+    {
+      "text": "of",
+      "start": 33.74,
+      "end": 33.92,
+      "type": "word"
+    },
+    {
+      "text": "15",
+      "start": 33.92,
+      "end": 34.26,
+      "type": "word"
+    },
+    {
+      "text": "%",
+      "start": 34.26,
+      "end": 34.6,
+      "type": "word"
+    },
+    {
+      "text": "return.",
+      "start": 34.6,
+      "end": 34.84,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 34.84,
+      "end": 35.36,
+      "type": "spacing"
+    },
+    {
+      "text": "And",
+      "start": 35.36,
+      "end": 35.46,
+      "type": "word"
+    },
+    {
+      "text": "the",
+      "start": 35.46,
+      "end": 35.6,
+      "type": "word"
+    },
+    {
+      "text": "minimum",
+      "start": 35.6,
+      "end": 35.9,
+      "type": "word"
+    },
+    {
+      "text": "is",
+      "start": 35.9,
+      "end": 36.42,
+      "type": "word"
+    },
+    {
+      "text": "13",
+      "start": 36.42,
+      "end": 36.76,
+      "type": "word"
+    },
+    {
+      "text": "%",
+      "start": 36.76,
+      "end": 37.64,
+      "type": "word"
+    },
+    {
+      "text": "return.",
+      "start": 37.64,
+      "end": 38.26,
+      "type": "word"
+    }
+  ],
+  "_engine": "whisper",
+  "_source": "C:\\Video-Editor-Kit\\creator-teardowns\\ankur-warikoo\\video\\KSb2ZRB8lT0.mp4"
+}

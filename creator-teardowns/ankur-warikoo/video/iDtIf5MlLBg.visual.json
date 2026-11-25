@@ -1,0 +1,37 @@
+{
+  "id": "iDtIf5MlLBg",
+  "duration_s": 43.49,
+  "fps": 25.0,
+  "width": 1080,
+  "height": 1920,
+  "cuts": [
+    0.16,
+    4.28,
+    37.56
+  ],
+  "shots_s": [
+    0.16,
+    4.12,
+    33.28,
+    5.934
+  ],
+  "cuts_per_10s": 0.69,
+  "median_shot_s": 5.03,
+  "zooms": [
+    {
+      "t": 4.28,
+      "kind": "punch",
+      "scale": 2.0,
+      "duration_s": 0.0,
+      "on_cut": true
+    }
+  ],
+  "zooms_per_min": 1.4,
+  "sheets": [
+    "C:\\Video-Editor-Kit\\creator-teardowns\\ankur-warikoo\\sheets\\iDtIf5MlLBg-01.jpg",
+    "C:\\Video-Editor-Kit\\creator-teardowns\\ankur-warikoo\\sheets\\iDtIf5MlLBg-02.jpg",
+    "C:\\Video-Editor-Kit\\creator-teardowns\\ankur-warikoo\\sheets\\iDtIf5MlLBg-03.jpg",
+    "C:\\Video-Editor-Kit\\creator-teardowns\\ankur-warikoo\\sheets\\iDtIf5MlLBg-04.jpg",
+    "C:\\Video-Editor-Kit\\creator-teardowns\\ankur-warikoo\\sheets\\iDtIf5MlLBg-05.jpg"
+  ]
+}

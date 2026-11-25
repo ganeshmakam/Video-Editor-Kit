@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  @font-face { font-family: "Kalam"; src: url("fonts/Kalam-700.woff2") format("woff2"); font-weight: 700; font-display: block; }
+  @font-face { font-family: "Kalam"; src: url("fonts/Kalam-400.woff2") format("woff2"); font-weight: 400; font-display: block; }
+  @font-face { font-family: "Jakarta"; src: url("fonts/PlusJakartaSans-800.woff2") format("woff2"); font-weight: 800; font-display: block; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; padding:0; width:100%; height:100%; overflow:hidden; background:#000; }
+  #stage { position:relative; width:100%; height:100%; overflow:hidden; background:#000; }
+  /* top: the whiteboard on a wall */
+  #top { position:absolute; left:0; top:0; width:1080px; height:960px; overflow:hidden; z-index:2;
+    background: radial-gradient(ellipse at 50% 30%, #E9E4D8 0%, #D6CFC0 70%, #CBC3B2 100%); }
+  #board { position:absolute; left:0; top:0; width:3240px; height:1400px; transform-origin:0 0; will-change:transform;
+    background: linear-gradient(170deg, #FBFAF6 0%, #F4F2EC 55%, #EEEBE3 100%);
+    box-shadow: 0 0 0 18px #C8CCD2, 0 0 0 22px #9EA4AC, 0 40px 90px rgba(60,50,30,.45); }
+  #tray { position:absolute; left:120px; top:1400px; width:3000px; height:46px; margin-top:22px; border-radius:0 0 14px 14px; background:linear-gradient(180deg,#B9BEC5,#8E949C); }
+  #ink { position:absolute; left:0; top:0; mix-blend-mode:multiply; }
+  #ink path { fill:none; stroke-linecap:round; stroke-linejoin:round; }
+  #ink text { font-family:"Kalam", cursive; font-weight:700; }
+  #ghost { position:absolute; left:0; top:0; opacity:.07; }
+  #ghost text { font-family:"Kalam", cursive; font-weight:400; fill:#3A5A8C; }
+  #ghost path { fill:none; stroke:#3A5A8C; stroke-width:7; stroke-linecap:round; }
+  #sheen { position:absolute; left:-600px; top:-200px; width:900px; height:2000px; transform:rotate(18deg); opacity:.55;
+    background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.55) 45%, rgba(255,255,255,.7) 50%, rgba(255,255,255,.55) 55%, rgba(255,255,255,0) 100%); }
+  #pen { position:absolute; left:0; top:0; overflow:visible; }
+  #seam { position:absolute; left:0; top:952px; width:1080px; height:16px; z-index:3; background:linear-gradient(180deg, rgba(0,0,0,.35), rgba(0,0,0,0)); }
+  /* bottom: the speaker */
+  #video-wrap { position:absolute; left:0; top:960px; width:1080px; height:960px; overflow:hidden; z-index:1; background:#000; }
+  #video-zoom { position:absolute; left:0; top:0; width:1080px; height:1920px; transform-origin:50% 0; will-change:transform; }
+  #video-zoom video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; }
+  /* captions: on the seam, a marker-black pill */
+  #cap { position:absolute; left:0; top:960px; width:1080px; height:0; z-index:20; display:flex; align-items:center; justify-content:center; }
+  #cap-in { font-family:"Jakarta", system-ui, sans-serif; font-weight:800; font-size:52px; line-height:1; letter-spacing:-.02em; color:#fff; white-space:nowrap;
+    background:#23262C; padding:16px 30px 18px; border-radius:18px; box-shadow:0 10px 30px rgba(0,0,0,.4); visibility:hidden; }
+  #cap-in b { color:#C7B6FF; font-weight:800; }
+</style>
+</head>
+<body>
+  <div id="stage" data-composition-id="reel-3-whiteboard" data-start="0" data-duration="22.567" data-fps="30" data-width="1080" data-height="1920">
+    <div id="video-wrap">
+      <div id="video-zoom">
+        <video id="bg-video" src="input-video.mp4" playsinline data-has-audio="true" data-start="0" data-duration="22.567" data-track-index="1"></video>
+      </div>
+    </div>
+    <div id="top">
+      <div id="board">
+        <svg id="ghost" width="3240" height="1400" viewBox="0 0 3240 1400"></svg>
+        <svg id="ink" width="3240" height="1400" viewBox="0 0 3240 1400"></svg>
+        <div id="sheen"></div>
+        <svg id="pen" width="3240" height="1400" viewBox="0 0 3240 1400"></svg>
+        <div id="tray"></div>
+      </div>
+    </div>
+    <div id="seam"></div>
+    <div id="cap"><div id="cap-in"></div></div>
+
+    <div class="card-host clip" id="h-wb" data-card-id="whiteboard" data-anchor="-" data-unanchored data-start="0" data-duration="22.567" data-track-index="3" style="position:absolute; left:0; top:0; width:0; height:0;"></div>
+
+    <script src="gsap.min.js"></script>
+    <script>
+      (function () {
+        const D = 22.567, CUT1 = 7.5333, CUT2 = 14.8;
+        const EV = __EVENTS__, CAM = __CAM__;
+        const COL = { k: '#23262C', b: '#2A5CB3', p: '#7C5CFF' };
+        const NS = 'http://www.w3.org/2000/svg';
+        const tl = window.gsap.timeline({ paused: true });
+        // ---------- seeded hand wobble ----------
+        let seed = 7; const rnd = function () { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+        const wob = function (pts, amp) {           // resample a polyline and push each point along its normal by a slow wave
+          const out = []; const ph = rnd() * 6.28, ph2 = rnd() * 6.28;
+          for (let i = 0; i < pts.length - 1; i++) {
+            const a = pts[i], b = pts[i + 1], dx = b[0] - a[0], dy = b[1] - a[1], L = Math.hypot(dx, dy), n = Math.max(1, Math.round(L / 14));
+            for (let j = 0; j < n; j++) { const u = j / n, x = a[0] + dx * u, y = a[1] + dy * u; out.push([x, y, -dy / (L || 1), dx / (L || 1)]); }
+          }
+          const last = pts[pts.length - 1]; out.push([last[0], last[1], 0, 0]);
+          let s = 0; return out.map(function (p, i) { s += 1; const w = amp * (Math.sin(s * 0.11 + ph) * 0.7 + Math.sin(s * 0.37 + ph2) * 0.3); return [p[0] + p[2] * w, p[1] + p[3] * w]; });
+        };
+        const d = function (pts) { let s = 'M' + pts[0][0].toFixed(1) + ' ' + pts[0][1].toFixed(1); for (let i = 1; i < pts.length; i++) s += ' L' + pts[i][0].toFixed(1) + ' ' + pts[i][1].toFixed(1); return s; };
+        const arcPts = function (cx, cy, r, a0, a1) { const p = [], n = Math.max(8, Math.round(Math.abs(a1 - a0) / 6)); for (let i = 0; i <= n; i++) { const a = (a0 + (a1 - a0) * i / n) * Math.PI / 180; p.push([cx + r * Math.cos(a), cy + r * Math.sin(a)]); } return p; };
+        const circPts = function (cx, cy, r) { const a0 = -115 + rnd() * 20; return arcPts(cx, cy, r * (0.97 + rnd() * 0.04), a0, a0 + 380); };   // overlaps past closure
+        const figure = function (x, y, s) { const r = 30 * s; return [circPts(x, y - 60 * s, r), [[x, y - 60 * s + r], [x, y + 60 * s]], [[x - 46 * s, y - 4 * s], [x, y - 22 * s], [x + 46 * s, y - 4 * s]], [[x - 38 * s, y + 130 * s], [x, y + 60 * s], [x + 38 * s, y + 130 * s]]]; };
+        const arrowHead = function (x1, y1, x2, y2) { const a = Math.atan2(y2 - y1, x2 - x1), L = 30; return [[x2 - L * Math.cos(a - 0.45), y2 - L * Math.sin(a - 0.45)], [x2, y2], [x2 - L * Math.cos(a + 0.45), y2 - L * Math.sin(a + 0.45)]]; };
+
+        // ---------- build every event as strokes (a list of sub-paths drawn in order) ----------
+        const ink = document.querySelector('#ink');
+        const S = [];   // {t0,t1, parts:[{el,len}], total, kind}
+        EV.forEach(function (e, ei) {
+          const col = COL[e.col]; let subs = [];
+          if (e.kind === 'text') {
+            const tx = document.createElementNS(NS, 'text'); tx.setAttribute('x', e.x); tx.setAttribute('y', e.y); tx.setAttribute('text-anchor', e.a); tx.setAttribute('font-size', e.s); tx.setAttribute('fill', col);
+            tx.setAttribute('transform', 'rotate(' + ((rnd() - 0.5) * 2.4).toFixed(2) + ' ' + e.x + ' ' + e.y + ')');
+            const chars = Array.from(e.s_); const spans = [];
+            chars.forEach(function (c) { const sp = document.createElementNS(NS, 'tspan'); sp.textContent = c; sp.setAttribute('fill-opacity', 0); tx.appendChild(sp); spans.push(sp); });
+            ink.appendChild(tx); S.push({ t0: e.t0, t1: e.t1, text: tx, spans: spans, ext: null }); return;
+          }
+          if (e.kind === 'line') subs = [[[e.x1, e.y1], [e.x2, e.y2]]];
+          if (e.kind === 'poly') subs = e.paths;
+          if (e.kind === 'circle') subs = [circPts(e.cx, e.cy, e.r)];
+          if (e.kind === 'arc') subs = [arcPts(e.cx, e.cy, e.r, e.a0, e.a1)];
+          if (e.kind === 'dots') subs = e.pts.map(function (p) { return arcPts(p[0], p[1], 5, 0, 360); });
+          if (e.kind === 'wave') subs = e.rs.map(function (r) { return arcPts(e.cx, e.cy, r, e.a0, e.a1); });
+          if (e.kind === 'rect') { const o = 10; subs = [[[e.x - o, e.y], [e.x + e.w + o * 0.6, e.y + 2]], [[e.x + e.w, e.y - o], [e.x + e.w - 2, e.y + e.h + o * 0.5]], [[e.x + e.w + o * 0.4, e.y + e.h], [e.x - o, e.y + e.h - 2]], [[e.x, e.y + e.h + o * 0.4], [e.x + 2, e.y - o * 0.6]]]; }
+          if (e.kind === 'arrow') { const mx = (e.x1 + e.x2) / 2, my = (e.y1 + e.y2) / 2 + e.bend; const c = []; for (let i = 0; i <= 16; i++) { const u = i / 16; c.push([(1 - u) * (1 - u) * e.x1 + 2 * u * (1 - u) * mx + u * u * e.x2, (1 - u) * (1 - u) * e.y1 + 2 * u * (1 - u) * my + u * u * e.y2]); } subs = [c, arrowHead(c[14][0], c[14][1], e.x2, e.y2)]; }
+          if (e.kind === 'loop') { const a = arcPts(e.cx, e.cy, e.r, -60, 250); const L = a[a.length - 1], P = a[a.length - 3]; subs = [a, arrowHead(P[0], P[1], L[0], L[1])]; }
+          if (e.kind === 'cross') subs = [[[e.cx - e.r, e.cy - e.r * 0.8], [e.cx + e.r, e.cy + e.r * 0.85]], [[e.cx + e.r * 0.95, e.cy - e.r * 0.85], [e.cx - e.r * 0.9, e.cy + e.r * 0.8]]];
+          if (e.kind === 'figure') subs = figure(e.x, e.y, e.s);
+          if (e.kind === 'bubble') { const x = e.x, y = e.y, w = e.w, h = e.h, r = 26; const b = arcPts(x + r, y + r, r, 180, 270).concat(arcPts(x + w - r, y + r, r, 270, 360)).concat(arcPts(x + w - r, y + h - r, r, 0, 90)).concat([[x + 70, y + h], [x + 22, y + h + 34], [x + 40, y + h]]).concat(arcPts(x + r, y + h - r, r, 90, 180)); b.push([x, y + r - 4]); subs = [b]; }
+          if (e.kind === 'lines') subs = e.ys.map(function (y, i) { return [[e.x1, y], [e.x2 - (e.ragged ? (i % 3) * 60 : 0), y + 1]]; });
+          if (e.kind === 'target') subs = e.rs.map(function (r) { return circPts(e.cx, e.cy, r); }).concat([arcPts(e.cx, e.cy, 8, 0, 360)]);
+          if (e.kind === 'bolt') subs = e.pts.map(function (p) { return [[p[0] - 14, p[1] - 40], [p[0] + 10, p[1] - 6], [p[0] - 10, p[1] + 4], [p[0] + 14, p[1] + 42]]; });
+          if (e.kind === 'grid') { subs = []; subs.push([[e.x, e.y + e.head], [e.x + e.w, e.y + e.head]]); const cw = e.w / e.cols, rh = (e.h - e.head) / e.rows;
+            for (let c = 1; c < e.cols; c++) subs.push([[e.x + c * cw, e.y + e.head], [e.x + c * cw, e.y + e.h]]);
+            for (let r = 1; r < e.rows; r++) subs.push([[e.x, e.y + e.head + r * rh], [e.x + e.w, e.y + e.head + r * rh]]); }
+          if (e.kind === 'ticks') { subs = []; const cw = e.w / e.cols, rh = e.h / e.rows;
+            for (let r = 0; r < e.rows; r++) for (let c = 0; c < e.cols; c++) { const x = e.x + c * cw + cw * 0.28, y = e.y + r * rh + rh * 0.55; subs.push([[x, y], [x + cw * 0.16, y + rh * 0.2], [x + cw * 0.44, y - rh * 0.28]]); } }
+          if (e.kind === 'bracket') subs = [[[e.x1, e.y - 40], [e.x1, e.y], [e.x2, e.y], [e.x2, e.y - 40]]];
+          const parts = []; let total = 0;
+          subs.forEach(function (sp) {
+            const pts = (e.kind === 'dots') ? sp : wob(sp, e.kind === 'ticks' || e.kind === 'dots' ? 0.6 : 2.4);
+            const p = document.createElementNS(NS, 'path'); p.setAttribute('d', d(pts)); p.style.stroke = col; p.style.opacity = e.faint ? 0.5 : 0.94;
+            p.setAttribute('stroke-width', e.kind === 'ticks' ? 6 : (e.kind === 'dots' ? 12 : 8));
+            ink.appendChild(p); const L = p.getTotalLength(); p.style.strokeDasharray = L + ' ' + (L + 2); p.style.strokeDashoffset = L; parts.push({ el: p, len: L }); total += L;
+          });
+          S.push({ t0: e.t0, t1: e.t1, parts: parts, total: total });
+        });
+
+        // ghost marks of old lessons
+        const ghost = document.querySelector('#ghost');
+        [['growth', 300, 160, 70], ['Q3 plan', 2700, 200, 60], ['funnel', 1700, 1000, 64], ['→ leads', 600, 900, 54], ['brand voice', 2400, 1080, 58]].forEach(function (g) {
+          const t = document.createElementNS(NS, 'text'); t.setAttribute('x', g[1]); t.setAttribute('y', g[2]); t.setAttribute('font-size', g[3]); t.setAttribute('transform', 'rotate(-4 ' + g[1] + ' ' + g[2] + ')'); t.textContent = g[0]; ghost.appendChild(t); });
+        [[d(circPts(980, 240, 70))], [d(wob([[150, 980], [480, 990]], 3))], [d(circPts(2050, 230, 54))], [d(wob([[2950, 1000], [3160, 960]], 3))]].forEach(function (g) {
+          const p = document.createElementNS(NS, 'path'); p.setAttribute('d', g[0]); ghost.appendChild(p); });
+
+        // the marker (no hand): white barrel, coloured cap and band, felt nib, soft cast shadow
+        const pen = document.querySelector('#pen');
+        const PG = document.createElementNS(NS, 'g'); pen.appendChild(PG);
+        PG.innerHTML = '<g id="pshadow"><ellipse cx="60" cy="-30" rx="92" ry="20" fill="rgba(40,30,20,.20)" transform="rotate(-38 60 -30)"/></g>' +
+          '<g id="pbody" transform="rotate(-38)"><path d="M0 0 L16 -9 L16 9 Z" fill="#23262C"/><rect x="14" y="-15" width="26" height="30" rx="4" fill="#E9E9EC"/>' +
+          '<rect x="38" y="-17" width="118" height="34" rx="8" fill="#FBFBFD" stroke="#C9CBD1" stroke-width="2"/><rect id="pband" x="100" y="-17" width="14" height="34" fill="#23262C"/>' +
+          '<rect id="pcap" x="150" y="-19" width="52" height="38" rx="10" fill="#23262C"/></g>';
+        const pshadow = PG.querySelector('#pshadow'), pband = PG.querySelector('#pband'), pcap = PG.querySelector('#pcap'), pbody = PG.querySelector('#pbody');
+
+        // ---------- camera ----------
+        const ease = function (u) { return u < 0.5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2; };
+        const camAt = function (t) {
+          let c = [CAM[0][2], CAM[0][3], CAM[0][4]];
+          for (let i = 1; i < CAM.length; i++) { const k = CAM[i]; if (t <= k[0]) break; const u = ease(Math.min(1, (t - k[0]) / (k[1] - k[0])));
+            c = [c[0] + (k[2] - c[0]) * u, c[1] + (k[3] - c[1]) * u, c[2] + (k[4] - c[2]) * u]; }
+          return c;
+        };
+        const board = document.querySelector('#board'), sheen = document.querySelector('#sheen');
+
+        // ---------- one clock paints the board, the pen and the captions ----------
+        const penAt = function (s, t) {   // pen point of stroke s at time t (null if inactive)
+          const u = Math.max(0, Math.min(1, (t - s.t0) / (s.t1 - s.t0)));
+          if (s.text) {
+            if (!s.ext) { try { const n = s.spans.length; const e0 = s.text.getExtentOfChar(0); if (e0 && e0.width > 0) { s.ext = []; for (let i = 0; i < n; i++) s.ext.push(s.text.getExtentOfChar(i)); } } catch (err) {} }
+            if (!s.ext) return null;
+            const k = Math.min(s.spans.length - 1, Math.floor(u * s.spans.length)), e = s.ext[k], f = u * s.spans.length - k;
+            return [e.x + e.width * f, e.y + e.height * (0.62 + 0.18 * Math.sin(f * 6.28))];
+          }
+          let L = u * s.total;
+          for (let i = 0; i < s.parts.length; i++) { const p = s.parts[i]; if (L <= p.len || i === s.parts.length - 1) { const q = p.el.getPointAtLength(Math.min(L, p.len)); return [q.x, q.y]; } L -= p.len; }
+          return null;
+        };
+        const ORDER = S.slice().sort(function (a, b) { return a.t0 - b.t0; });
+        const clock = { t: 0 };
+        const paint = function () {
+          const t = clock.t;
+          // ink
+          S.forEach(function (s) {
+            const u = Math.max(0, Math.min(1, (t - s.t0) / (s.t1 - s.t0)));
+            if (s.text) { const n = s.spans.length, k = u * n; s.spans.forEach(function (sp, i) { sp.setAttribute('fill-opacity', (Math.max(0, Math.min(1, (k - i) * 1.6)) * 0.94).toFixed(2)); }); return; }
+            let L = u * s.total; s.parts.forEach(function (p) { const dl = Math.max(0, Math.min(p.len, L)); p.el.style.strokeDashoffset = (p.len - dl).toFixed(1); p.el.style.visibility = dl > 0.5 ? 'visible' : 'hidden'; L -= p.len; });
+          });
+          // camera
+          const c = camAt(t); board.style.transform = 'translate(' + (-c[0] * c[2]).toFixed(1) + 'px,' + (-c[1] * c[2]).toFixed(1) + 'px) scale(' + c[2].toFixed(4) + ')';
+          sheen.style.left = (c[0] * 0.65 - 600 + t * 18).toFixed(1) + 'px';
+          // pen: on the active stroke, gliding between close strokes, parked off the view otherwise
+          let pos = null, lift = 0, col = '#23262C', act = null, prev = null, next = null;
+          for (let i = 0; i < ORDER.length; i++) { const s = ORDER[i]; if (t >= s.t0 && t <= s.t1) { act = s; break; } if (s.t1 < t) prev = s; if (s.t0 > t && !next) { next = s; } }
+          const park = [c[0] + 1080 / c[2] + 160, c[1] + 160];
+          const colOf = function (s) { return s ? (s.text ? s.text.getAttribute('fill') : s.parts[0].el.style.stroke) : '#23262C'; };
+          if (act) { pos = penAt(act, t); col = colOf(act); }
+          if (!pos) {
+            const a = prev ? penAt(prev, prev.t1) : null, b = next ? penAt(next, next.t0) : null;
+            const gap = (prev && next) ? next.t0 - prev.t1 : 99;
+            if (a && b && gap <= 0.9) { const u = ease((t - prev.t1) / gap); pos = [a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u - Math.sin(u * Math.PI) * 50]; lift = Math.sin(u * Math.PI); col = colOf(next); }
+            else {
+              const out = prev ? Math.min(1, (t - prev.t1) / 0.3) : 1, inn = next ? Math.min(1, (next.t0 - t) / 0.3) : 1, w = Math.min(out, inn);
+              const anchor = (next && inn < 1) ? b : a; col = colOf(inn < 1 ? next : prev);
+              pos = anchor ? [anchor[0] + (park[0] - anchor[0]) * ease(w), anchor[1] + (park[1] - anchor[1]) * ease(w)] : park; lift = w;
+            }
+          }
+          PG.setAttribute('transform', 'translate(' + pos[0].toFixed(1) + ',' + (pos[1] - lift * 18).toFixed(1) + ')');
+          pshadow.setAttribute('transform', 'translate(' + (8 + lift * 34).toFixed(1) + ',' + (12 + lift * 40).toFixed(1) + ') scale(' + (1 + lift * 0.25).toFixed(2) + ')');
+          pshadow.style.opacity = (0.9 - lift * 0.45).toFixed(2);
+          pband.setAttribute('fill', col); pcap.setAttribute('fill', col);
+          pen.style.opacity = c[2] < 0.6 && !act ? 0 : 1;
+          // captions
+          let k = -1; for (let i = 0; i < CAPS.length; i++) { if (t >= CAPS[i][0] - 0.02 && t < CAPS[i][1]) { k = i; break; } }
+          if (k !== lastCap) { lastCap = k; if (k < 0) capIn.style.visibility = 'hidden'; else { capIn.innerHTML = CAPS[k][2]; capIn.style.visibility = 'visible'; } }
+        };
+        const CAPS = [
+          [0.00, 1.18, 'Most <b>AI clones</b>'], [1.20, 1.82, 'out there just'], [1.84, 2.70, '<b>repeat</b> your own'], [2.72, 3.58, '<b>face</b> and <b>voice</b>'],
+          [3.60, 4.78, 'back at the camera.'], [4.80, 5.42, "and that's <b>not</b>"], [5.44, 6.30, 'what actually gets'], [6.32, 7.50, 'clients to say <b>yes.</b>'],
+          [7.52, 8.46, 'We built <b>Jennifer</b>'], [8.48, 9.34, 'a full custom'], [9.36, 10.30, '<b>brand prompt,</b>'], [10.32, 11.34, 'engineered around her'],
+          [11.36, 12.22, '<b>ideal clients\'</b>'], [12.24, 13.18, 'exact <b>pain points</b>'], [13.20, 13.74, 'and their own'], [13.76, 14.78, '<b>real language</b> too.'],
+          [14.80, 15.58, 'She now posts'], [15.60, 16.30, 'a <b>hundred plus</b>'], [16.32, 17.10, 'pieces of content'], [17.12, 17.50, 'a month'],
+          [17.52, 18.06, 'and closes'], [18.08, 19.02, '<b>four to six</b> clients'], [19.04, 19.90, 'worth <b>$5,000</b>'], [19.92, 20.62, 'to <b>$8,000</b>'],
+          [20.64, 21.50, 'a month, consistently'], [21.52, 22.567, 'by using <b>our system.</b>']];
+        const capIn = document.querySelector('#cap-in'); let lastCap = -2;
+        tl.fromTo(clock, { t: 0 }, { t: D, duration: D, ease: 'none', immediateRender: false, onUpdate: paint }, 0);
+        paint();
+
+        // ---------- the speaker: framed per source clip so his head holds one size and place ----------
+        tl.set('#video-zoom', { y: -300, scale: 1 }, 0);
+        tl.set('#video-zoom', { y: -322, scale: 1 }, CUT1 - 0.003);
+        tl.set('#video-zoom', { y: -285, scale: 1 }, CUT2 - 0.003);
+
+        tl.to({}, { duration: D }, 0);
+        window.__timelines = window.__timelines || {};
+        window.__timelines["reel-3-whiteboard"] = tl;
+      })();
+    </script>
+  </div>
+</body>
+</html>

@@ -1,0 +1,23 @@
+# Your own work stays on your computer
+inbox/*
+!inbox/README.txt
+videos/*
+!videos/_shared/
+Client/*
+!Client/_Template/
+
+# Setup output and caches
+setup/.setup-done
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+*.log
+
+# Machine-local Claude Code settings
+.claude/settings.local.json
+
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store

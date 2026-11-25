@@ -1,0 +1,82 @@
+{
+  "handle": "ankur-warikoo",
+  "name": "Ankur Warikoo",
+  "videos": 6,
+  "aspect": "9:16",
+  "pace": {
+    "wpm": 218,
+    "max_pause_s": 0.5,
+    "cuts_per_10s": 0.32,
+    "median_shot_s": 15.7
+  },
+  "zoom": {
+    "per_min": 0.2,
+    "kind": "punch",
+    "scale": 2.0,
+    "duration_s": 0.0,
+    "on": "every_cut"
+  },
+  "captions": {
+    "present": true,
+    "words_per_caption": 5,
+    "y_pct": 26,
+    "size_pct": 1.4,
+    "case": "sentence",
+    "font_match": "Montserrat",
+    "weight": 600,
+    "color": "#FFFFFF",
+    "highlight_color": null,
+    "stroke": false,
+    "box": false,
+    "animation": "none"
+  },
+  "captions_fullframe_variant": {
+    "note": "Used when the face fills the frame (hooks of KSb2ZRB8lT0 and YFPguWpM_yM, all of WPVXDtdOVrk and f2TZ2RJTFpY).",
+    "y_pct": 78,
+    "box": true,
+    "box_color": "#000000",
+    "box_opacity_estimate": 0.6,
+    "box_radius": "small rounded"
+  },
+  "notes": {
+    "pace_wpm": "Counted on Whisper's English translation of Hindi speech, so treat 218 as approximate.",
+    "zoom": "One event detected in six videos, and it is a graphics change (iDtIf5MlLBg 4.28s), not a zoom on the face. The face is never punched in mid-video. Treat as no zooms.",
+    "cuts": "Camera take is continuous. The only cuts are a 0.16s opening frame and one layout change after the hook (4 of 6 videos)."
+  },
+  "layout": {
+    "hook": "Face full frame, big title text top third, 0-2.8s. Two of six start in the split layout from frame 0.",
+    "body_split": {
+      "used_in": ["KSb2ZRB8lT0", "45cqtAU5BvE", "iDtIf5MlLBg", "YFPguWpM_yM"],
+      "face_card": "16:9 crop of the same take, top of frame, about 4% to 28% of height, 85% of width, thin white border, small rounded corners, caption sits inside its bottom edge on a dark gradient",
+      "graphic_area": "Lower 70% of frame, dark background (near-black #111 to charcoal gradient, or deep green #0E2A26 gradient)"
+    },
+    "body_overlay": {
+      "used_in": ["WPVXDtdOVrk", "f2TZ2RJTFpY"],
+      "face": "Full frame, eyes at about 45-55% height, top third kept empty for graphics",
+      "graphic_area": "Top 5% to 38% of frame, cards over the blurred background above the head"
+    },
+    "hook_to_body_transition": "Zoom-blur push into the face, about 4 frames (0.16s at 25fps), landing on the split layout. Measured at 2.68-2.84s (KSb2ZRB8lT0) and about 2.0-2.4s (YFPguWpM_yM)."
+  },
+  "graphics": {
+    "rule": "One persistent data graphic per video. Nothing is replaced; each spoken number adds one element to the same graphic until it is complete on the last line.",
+    "types": ["bar chart built bar by bar", "decision tree with a results table", "two-column year timeline", "row of colour-coded cards", "stacked budget column", "two progress bars with a year slider"],
+    "title_font_match": "Montserrat",
+    "title_weight": 900,
+    "number_font_match": "Poppins",
+    "number_weight": 800,
+    "colors": {
+      "positive": "#1FA91F",
+      "negative": "#D01919",
+      "active_highlight": "#F2B10C",
+      "text": "#FFFFFF",
+      "background": "#111111"
+    },
+    "active_state": "The value just spoken is yellow/gold, then settles to white when the next one arrives. The chosen column gets a gold filled tab. Final losers turn red, the winner turns green and larger.",
+    "entrance": "Values fade or slide up in over about 0.5s; bars grow from the axis; counters roll to the final number. No bounce, no spin.",
+    "density": "A new element every 1.5 to 3 seconds for the whole body"
+  },
+  "audio": {
+    "music": "Voice-forward. Quietest moments sit 16 to 38 dB below speech, so any bed is very low. Not confirmed by ear.",
+    "sfx": "Not verified. Could not be separated from speech by measurement."
+  }
+}

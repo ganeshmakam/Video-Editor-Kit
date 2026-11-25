@@ -1,0 +1,885 @@
+{
+  "text": "Today, I'm going to teach you how you can create these Vox style animations so you can use them on your next video. And it's surprisingly easy to do. Just head over to Claude and install my custom skill, and if you comment the word Vox, I'll send it over to you. Now, make sure you connect to your Arcad MCP to Claude. Now, this next bit is super easy. In simple English, just describe exactly how you want your animation to look. Claude will then give you a reference image that looks like this. Now, to animate it into that Vox style, just ask it to animate it using the Vox skill. Now, if you comment Arcads, I'll send you the full setup as well as my skill.",
+  "language_code": "en",
+  "audio_duration_secs": 31.836,
+  "words": [
+    {
+      "text": "Today,",
+      "start": 0.0,
+      "end": 0.34,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 0.34,
+      "end": 0.54,
+      "type": "spacing"
+    },
+    {
+      "text": "I'm",
+      "start": 0.54,
+      "end": 0.62,
+      "type": "word"
+    },
+    {
+      "text": "going",
+      "start": 0.62,
+      "end": 0.72,
+      "type": "word"
+    },
+    {
+      "text": "to",
+      "start": 0.72,
+      "end": 0.72,
+      "type": "word"
+    },
+    {
+      "text": "teach",
+      "start": 0.72,
+      "end": 0.88,
+      "type": "word"
+    },
+    {
+      "text": "you",
+      "start": 0.88,
+      "end": 0.98,
+      "type": "word"
+    },
+    {
+      "text": "how",
+      "start": 0.98,
+      "end": 1.12,
+      "type": "word"
+    },
+    {
+      "text": "you",
+      "start": 1.12,
+      "end": 1.2,
+      "type": "word"
+    },
+    {
+      "text": "can",
+      "start": 1.2,
+      "end": 1.32,
+      "type": "word"
+    },
+    {
+      "text": "create",
+      "start": 1.32,
+      "end": 1.48,
+      "type": "word"
+    },
+    {
+      "text": "these",
+      "start": 1.48,
+      "end": 1.68,
+      "type": "word"
+    },
+    {
+      "text": "Vox",
+      "start": 1.68,
+      "end": 2.04,
+      "type": "word"
+    },
+    {
+      "text": "style",
+      "start": 2.04,
+      "end": 2.28,
+      "type": "word"
+    },
+    {
+      "text": "animations",
+      "start": 2.28,
+      "end": 2.66,
+      "type": "word"
+    },
+    {
+      "text": "so",
+      "start": 2.66,
+      "end": 3.22,
+      "type": "word"
+    },
+    {
+      "text": "you",
+      "start": 3.22,
+      "end": 3.34,
+      "type": "word"
+    },
+    {
+      "text": "can",
+      "start": 3.34,
+      "end": 3.46,
+      "type": "word"
+    },
+    {
+      "text": "use",
+      "start": 3.46,
+      "end": 3.68,
+      "type": "word"
+    },
+    {
+      "text": "them",
+      "start": 3.68,
+      "end": 3.8,
+      "type": "word"
+    },
+    {
+      "text": "on",
+      "start": 3.8,
+      "end": 3.98,
+      "type": "word"
+    },
+    {
+      "text": "your",
+      "start": 3.98,
+      "end": 4.1,
+      "type": "word"
+    },
+    {
+      "text": "next",
+      "start": 4.1,
+      "end": 4.4,
+      "type": "word"
+    },
+    {
+      "text": "video.",
+      "start": 4.4,
+      "end": 4.84,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 4.84,
+      "end": 5.2,
+      "type": "spacing"
+    },
+    {
+      "text": "And",
+      "start": 5.2,
+      "end": 5.28,
+      "type": "word"
+    },
+    {
+      "text": "it's",
+      "start": 5.28,
+      "end": 5.4,
+      "type": "word"
+    },
+    {
+      "text": "surprisingly",
+      "start": 5.4,
+      "end": 5.82,
+      "type": "word"
+    },
+    {
+      "text": "easy",
+      "start": 5.82,
+      "end": 6.36,
+      "type": "word"
+    },
+    {
+      "text": "to",
+      "start": 6.36,
+      "end": 6.58,
+      "type": "word"
+    },
+    {
+      "text": "do.",
+      "start": 6.58,
+      "end": 6.86,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 6.86,
+      "end": 7.02,
+      "type": "spacing"
+    },
+    {
+      "text": "Just",
+      "start": 7.02,
+      "end": 7.12,
+      "type": "word"
+    },
+    {
+      "text": "head",
+      "start": 7.12,
+      "end": 7.26,
+      "type": "word"
+    },
+    {
+      "text": "over",
+      "start": 7.26,
+      "end": 7.4,
+      "type": "word"
+    },
+    {
+      "text": "to",
+      "start": 7.4,
+      "end": 7.56,
+      "type": "word"
+    },
+    {
+      "text": "Claude",
+      "start": 7.56,
+      "end": 7.86,
+      "type": "word"
+    },
+    {
+      "text": "and",
+      "start": 7.86,
+      "end": 8.0,
+      "type": "word"
+    },
+    {
+      "text": "install",
+      "start": 8.0,
+      "end": 8.32,
+      "type": "word"
+    },
+    {
+      "text": "my",
+      "start": 8.32,
+      "end": 8.56,
+      "type": "word"
+    },
+    {
+      "text": "custom",
+      "start": 8.56,
+      "end": 9.02,
+      "type": "word"
+    },
+    {
+      "text": "skill,",
+      "start": 9.02,
+      "end": 9.4,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 9.4,
+      "end": 9.68,
+      "type": "spacing"
+    },
+    {
+      "text": "and",
+      "start": 9.68,
+      "end": 9.74,
+      "type": "word"
+    },
+    {
+      "text": "if",
+      "start": 9.74,
+      "end": 9.82,
+      "type": "word"
+    },
+    {
+      "text": "you",
+      "start": 9.82,
+      "end": 9.88,
+      "type": "word"
+    },
+    {
+      "text": "comment",
+      "start": 9.88,
+      "end": 9.98,
+      "type": "word"
+    },
+    {
+      "text": "the",
+      "start": 9.98,
+      "end": 10.14,
+      "type": "word"
+    },
+    {
+      "text": "word",
+      "start": 10.14,
+      "end": 10.26,
+      "type": "word"
+    },
+    {
+      "text": "Vox,",
+      "start": 10.26,
+      "end": 10.76,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 10.76,
+      "end": 11.1,
+      "type": "spacing"
+    },
+    {
+      "text": "I'll",
+      "start": 11.1,
+      "end": 11.22,
+      "type": "word"
+    },
+    {
+      "text": "send",
+      "start": 11.22,
+      "end": 11.34,
+      "type": "word"
+    },
+    {
+      "text": "it",
+      "start": 11.34,
+      "end": 11.46,
+      "type": "word"
+    },
+    {
+      "text": "over",
+      "start": 11.46,
+      "end": 11.62,
+      "type": "word"
+    },
+    {
+      "text": "to",
+      "start": 11.62,
+      "end": 11.72,
+      "type": "word"
+    },
+    {
+      "text": "you.",
+      "start": 11.72,
+      "end": 11.84,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 11.84,
+      "end": 11.94,
+      "type": "spacing"
+    },
+    {
+      "text": "Now,",
+      "start": 11.94,
+      "end": 12.06,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 12.06,
+      "end": 12.22,
+      "type": "spacing"
+    },
+    {
+      "text": "make",
+      "start": 12.22,
+      "end": 12.32,
+      "type": "word"
+    },
+    {
+      "text": "sure",
+      "start": 12.32,
+      "end": 12.48,
+      "type": "word"
+    },
+    {
+      "text": "you",
+      "start": 12.48,
+      "end": 12.6,
+      "type": "word"
+    },
+    {
+      "text": "connect",
+      "start": 12.6,
+      "end": 12.9,
+      "type": "word"
+    },
+    {
+      "text": "to",
+      "start": 12.9,
+      "end": 13.14,
+      "type": "word"
+    },
+    {
+      "text": "your",
+      "start": 13.14,
+      "end": 13.24,
+      "type": "word"
+    },
+    {
+      "text": "Arcad",
+      "start": 13.24,
+      "end": 13.74,
+      "type": "word"
+    },
+    {
+      "text": "MCP",
+      "start": 13.74,
+      "end": 14.48,
+      "type": "word"
+    },
+    {
+      "text": "to",
+      "start": 14.48,
+      "end": 14.7,
+      "type": "word"
+    },
+    {
+      "text": "Claude.",
+      "start": 14.7,
+      "end": 15.18,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 15.18,
+      "end": 15.34,
+      "type": "spacing"
+    },
+    {
+      "text": "Now,",
+      "start": 15.34,
+      "end": 15.44,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 15.44,
+      "end": 15.46,
+      "type": "spacing"
+    },
+    {
+      "text": "this",
+      "start": 15.46,
+      "end": 15.56,
+      "type": "word"
+    },
+    {
+      "text": "next",
+      "start": 15.56,
+      "end": 15.74,
+      "type": "word"
+    },
+    {
+      "text": "bit",
+      "start": 15.74,
+      "end": 15.98,
+      "type": "word"
+    },
+    {
+      "text": "is",
+      "start": 15.98,
+      "end": 16.24,
+      "type": "word"
+    },
+    {
+      "text": "super",
+      "start": 16.24,
+      "end": 16.46,
+      "type": "word"
+    },
+    {
+      "text": "easy.",
+      "start": 16.46,
+      "end": 16.76,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 16.76,
+      "end": 17.0,
+      "type": "spacing"
+    },
+    {
+      "text": "In",
+      "start": 17.0,
+      "end": 17.08,
+      "type": "word"
+    },
+    {
+      "text": "simple",
+      "start": 17.08,
+      "end": 17.3,
+      "type": "word"
+    },
+    {
+      "text": "English,",
+      "start": 17.3,
+      "end": 17.6,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 17.6,
+      "end": 17.74,
+      "type": "spacing"
+    },
+    {
+      "text": "just",
+      "start": 17.74,
+      "end": 17.84,
+      "type": "word"
+    },
+    {
+      "text": "describe",
+      "start": 17.84,
+      "end": 18.22,
+      "type": "word"
+    },
+    {
+      "text": "exactly",
+      "start": 18.22,
+      "end": 18.72,
+      "type": "word"
+    },
+    {
+      "text": "how",
+      "start": 18.72,
+      "end": 19.06,
+      "type": "word"
+    },
+    {
+      "text": "you",
+      "start": 19.06,
+      "end": 19.24,
+      "type": "word"
+    },
+    {
+      "text": "want",
+      "start": 19.24,
+      "end": 19.38,
+      "type": "word"
+    },
+    {
+      "text": "your",
+      "start": 19.38,
+      "end": 19.52,
+      "type": "word"
+    },
+    {
+      "text": "animation",
+      "start": 19.52,
+      "end": 19.9,
+      "type": "word"
+    },
+    {
+      "text": "to",
+      "start": 19.9,
+      "end": 20.26,
+      "type": "word"
+    },
+    {
+      "text": "look.",
+      "start": 20.26,
+      "end": 20.58,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 20.58,
+      "end": 20.7,
+      "type": "spacing"
+    },
+    {
+      "text": "Claude",
+      "start": 20.7,
+      "end": 20.98,
+      "type": "word"
+    },
+    {
+      "text": "will",
+      "start": 20.98,
+      "end": 21.06,
+      "type": "word"
+    },
+    {
+      "text": "then",
+      "start": 21.06,
+      "end": 21.18,
+      "type": "word"
+    },
+    {
+      "text": "give",
+      "start": 21.18,
+      "end": 21.38,
+      "type": "word"
+    },
+    {
+      "text": "you",
+      "start": 21.38,
+      "end": 21.54,
+      "type": "word"
+    },
+    {
+      "text": "a",
+      "start": 21.54,
+      "end": 21.68,
+      "type": "word"
+    },
+    {
+      "text": "reference",
+      "start": 21.68,
+      "end": 22.06,
+      "type": "word"
+    },
+    {
+      "text": "image",
+      "start": 22.06,
+      "end": 22.34,
+      "type": "word"
+    },
+    {
+      "text": "that",
+      "start": 22.34,
+      "end": 22.52,
+      "type": "word"
+    },
+    {
+      "text": "looks",
+      "start": 22.52,
+      "end": 22.7,
+      "type": "word"
+    },
+    {
+      "text": "like",
+      "start": 22.7,
+      "end": 22.92,
+      "type": "word"
+    },
+    {
+      "text": "this.",
+      "start": 22.92,
+      "end": 23.12,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 23.12,
+      "end": 23.36,
+      "type": "spacing"
+    },
+    {
+      "text": "Now,",
+      "start": 23.36,
+      "end": 23.58,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 23.58,
+      "end": 23.7,
+      "type": "spacing"
+    },
+    {
+      "text": "to",
+      "start": 23.7,
+      "end": 23.8,
+      "type": "word"
+    },
+    {
+      "text": "animate",
+      "start": 23.8,
+      "end": 24.08,
+      "type": "word"
+    },
+    {
+      "text": "it",
+      "start": 24.08,
+      "end": 24.3,
+      "type": "word"
+    },
+    {
+      "text": "into",
+      "start": 24.3,
+      "end": 24.44,
+      "type": "word"
+    },
+    {
+      "text": "that",
+      "start": 24.44,
+      "end": 24.58,
+      "type": "word"
+    },
+    {
+      "text": "Vox",
+      "start": 24.58,
+      "end": 24.94,
+      "type": "word"
+    },
+    {
+      "text": "style,",
+      "start": 24.94,
+      "end": 25.22,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 25.22,
+      "end": 25.32,
+      "type": "spacing"
+    },
+    {
+      "text": "just",
+      "start": 25.32,
+      "end": 25.44,
+      "type": "word"
+    },
+    {
+      "text": "ask",
+      "start": 25.44,
+      "end": 25.78,
+      "type": "word"
+    },
+    {
+      "text": "it",
+      "start": 25.78,
+      "end": 25.9,
+      "type": "word"
+    },
+    {
+      "text": "to",
+      "start": 25.9,
+      "end": 26.04,
+      "type": "word"
+    },
+    {
+      "text": "animate",
+      "start": 26.04,
+      "end": 26.38,
+      "type": "word"
+    },
+    {
+      "text": "it",
+      "start": 26.38,
+      "end": 26.66,
+      "type": "word"
+    },
+    {
+      "text": "using",
+      "start": 26.66,
+      "end": 26.9,
+      "type": "word"
+    },
+    {
+      "text": "the",
+      "start": 26.9,
+      "end": 27.18,
+      "type": "word"
+    },
+    {
+      "text": "Vox",
+      "start": 27.18,
+      "end": 27.6,
+      "type": "word"
+    },
+    {
+      "text": "skill.",
+      "start": 27.6,
+      "end": 27.96,
+      "type": "word"
+    },
+    {
+      "text": "Now,",
+      "start": 27.96,
+      "end": 28.32,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 28.32,
+      "end": 28.46,
+      "type": "spacing"
+    },
+    {
+      "text": "if",
+      "start": 28.46,
+      "end": 28.56,
+      "type": "word"
+    },
+    {
+      "text": "you",
+      "start": 28.56,
+      "end": 28.62,
+      "type": "word"
+    },
+    {
+      "text": "comment",
+      "start": 28.62,
+      "end": 28.72,
+      "type": "word"
+    },
+    {
+      "text": "Arcads,",
+      "start": 28.72,
+      "end": 29.22,
+      "type": "word"
+    },
+    {
+      "text": " ",
+      "start": 29.22,
+      "end": 29.34,
+      "type": "spacing"
+    },
+    {
+      "text": "I'll",
+      "start": 29.34,
+      "end": 29.4,
+      "type": "word"
+    },
+    {
+      "text": "send",
+      "start": 29.4,
+      "end": 29.54,
+      "type": "word"
+    },
+    {
+      "text": "you",
+      "start": 29.54,
+      "end": 29.7,
+      "type": "word"
+    },
+    {
+      "text": "the",
+      "start": 29.7,
+      "end": 29.82,
+      "type": "word"
+    },
+    {
+      "text": "full",
+      "start": 29.82,
+      "end": 30.1,
+      "type": "word"
+    },
+    {
+      "text": "setup",
+      "start": 30.1,
+      "end": 30.46,
+      "type": "word"
+    },
+    {
+      "text": "as",
+      "start": 30.46,
+      "end": 30.84,
+      "type": "word"
+    },
+    {
+      "text": "well",
+      "start": 30.84,
+      "end": 31.0,
+      "type": "word"
+    },
+    {
+      "text": "as",
+      "start": 31.0,
+      "end": 31.12,
+      "type": "word"
+    },
+    {
+      "text": "my",
+      "start": 31.12,
+      "end": 31.26,
+      "type": "word"
+    },
+    {
+      "text": "skill.",
+      "start": 31.26,
+      "end": 31.54,
+      "type": "word"
+    }
+  ],
+  "_engine": "whisper",
+  "_source": "C:\\Video-Editor-Kit\\creator-teardowns\\vox\\video\\vox3.mp4"
+}

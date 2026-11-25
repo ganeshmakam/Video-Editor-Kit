@@ -1,0 +1,178 @@
+[
+  {
+    "id": "vox1",
+    "views": null,
+    "vs_median": null,
+    "duration_s": 70.8,
+    "words": 204,
+    "wpm": 173,
+    "wpm_thirds": [
+      181,
+      165,
+      178
+    ],
+    "first_word_at": 0.0,
+    "sentences": 17,
+    "sent_len_median": 11,
+    "sent_len_range": [
+      2,
+      31
+    ],
+    "pause_median_ms": 370,
+    "pauses_over_300ms": 20,
+    "pauses_per_min": 17.0,
+    "longest_pause_s": 0.72,
+    "filler_rate_per_100w": 5.9,
+    "hype_hits": {
+      "crazy": 1
+    },
+    "you": 10,
+    "i": 0,
+    "we": 0,
+    "you_per_100w": 4.9,
+    "top_ngrams": [
+      "higgs field mcp"
+    ],
+    "hook_text": "Look at this voxstyle animation. See it? Now,",
+    "close_text": "the crazy thing is, is you can edit literally anything with just another prompt. And now..."
+  },
+  {
+    "id": "vox2",
+    "views": null,
+    "vs_median": null,
+    "duration_s": 42.0,
+    "words": 117,
+    "wpm": 167,
+    "wpm_thirds": [
+      171,
+      154,
+      193
+    ],
+    "first_word_at": 0.0,
+    "sentences": 19,
+    "sent_len_median": 7,
+    "sent_len_range": [
+      2,
+      10
+    ],
+    "pause_median_ms": 280,
+    "pauses_over_300ms": 9,
+    "pauses_per_min": 12.8,
+    "longest_pause_s": 0.44,
+    "filler_rate_per_100w": 0.9,
+    "hype_hits": {},
+    "you": 6,
+    "i": 0,
+    "we": 0,
+    "you_per_100w": 5.1,
+    "top_ngrams": [],
+    "hook_text": "Most editors think Vox is great because of motion",
+    "close_text": "seconds. You'll never edit the same way again. Which creator do you study for storytelling? Drop it below."
+  },
+  {
+    "id": "vox3",
+    "views": null,
+    "vs_median": null,
+    "duration_s": 31.8,
+    "words": 129,
+    "wpm": 243,
+    "wpm_thirds": [
+      260,
+      232,
+      237
+    ],
+    "first_word_at": 0.0,
+    "sentences": 9,
+    "sent_len_median": 13,
+    "sent_len_range": [
+      6,
+      23
+    ],
+    "pause_median_ms": 160,
+    "pauses_over_300ms": 2,
+    "pauses_per_min": 3.8,
+    "longest_pause_s": 0.36,
+    "filler_rate_per_100w": 3.9,
+    "hype_hits": {},
+    "you": 13,
+    "i": 2,
+    "we": 0,
+    "you_per_100w": 10.1,
+    "top_ngrams": [
+      "if you comment",
+      "to animate it"
+    ],
+    "hook_text": "Today, I'm going to teach you how you can create these Vox style animations so",
+    "close_text": "to animate it using the Vox skill. Now, if you comment Arcads, I'll send you the full setup as well as my skill."
+  },
+  {
+    "id": "vox4",
+    "views": null,
+    "vs_median": null,
+    "duration_s": 22.9,
+    "words": 52,
+    "wpm": 136,
+    "wpm_thirds": [
+      133,
+      165,
+      173
+    ],
+    "first_word_at": 0.0,
+    "sentences": 5,
+    "sent_len_median": 11,
+    "sent_len_range": [
+      1,
+      20
+    ],
+    "pause_median_ms": 300,
+    "pauses_over_300ms": 6,
+    "pauses_per_min": 15.7,
+    "longest_pause_s": 0.82,
+    "filler_rate_per_100w": 1.9,
+    "hype_hits": {},
+    "you": 0,
+    "i": 3,
+    "we": 0,
+    "you_per_100w": 0.0,
+    "top_ngrams": [
+      "all i did",
+      "i did was",
+      "all i did was"
+    ],
+    "hook_text": "During that time, from 2020 to 2024,",
+    "close_text": "home at 5, read for 3 hours, go to bed, do the same thing for 4 years straight."
+  },
+  {
+    "id": "vox5",
+    "views": null,
+    "vs_median": null,
+    "duration_s": 38.3,
+    "words": 140,
+    "wpm": 219,
+    "wpm_thirds": [
+      183,
+      230,
+      244
+    ],
+    "first_word_at": 0.0,
+    "sentences": 9,
+    "sent_len_median": 17,
+    "sent_len_range": [
+      6,
+      25
+    ],
+    "pause_median_ms": 220,
+    "pauses_over_300ms": 3,
+    "pauses_per_min": 4.7,
+    "longest_pause_s": 0.38,
+    "filler_rate_per_100w": 2.9,
+    "hype_hits": {},
+    "you": 9,
+    "i": 0,
+    "we": 0,
+    "you_per_100w": 6.4,
+    "top_ngrams": [],
+    "hook_text": "So you can now make walk style collage animations like this,",
+    "close_text": "Invidio video timeline that you can edit. If you want the full setup guide, top here in the comments and I'll send them over."
+  }
+]
