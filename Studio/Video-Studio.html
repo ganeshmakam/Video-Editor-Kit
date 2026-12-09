@@ -82,7 +82,7 @@
 <body>
 <header>
   <h1>Video Studio</h1>
-  <p>Choose what you want, then copy the request into Claude Code. Claude edits your footage or makes the whole video for you.</p>
+  <p>Choose what you want, then copy the request into your AI app (Claude Code, Codex, Gemini CLI, Cursor, VS Code or Antigravity). It edits your footage or makes the whole video for you.</p>
 </header>
 
 <div class="modes">
@@ -122,7 +122,7 @@
       <div id="scriptForSilent" class="sub"><label class="f">Script to put on screen</label><textarea id="silentScript" placeholder="Paste the words that should appear on screen."></textarea></div>
     </div>
     <div class="m-create hide">
-      <p class="hint">Paste the exact words the voice should say. No script yet? Give a topic and tick the box, Claude drafts one for your OK first.</p>
+      <p class="hint">Paste the exact words the voice should say. No script yet? Give a topic and tick the box, the AI drafts one for your OK first.</p>
       <textarea class="big" id="script" placeholder="Paste your script here..."></textarea>
       <div class="switch" id="writeScript"><i></i><span><b>I only have a topic.</b> Write the script for me first.</span></div>
       <div class="row">
@@ -168,7 +168,7 @@
   <!-- ============ CREATE: look ============ -->
   <section class="m-create hide">
     <h2><span class="num">2</span>Choose a look</h2>
-    <p class="hint">Real frames from finished videos. Click one, or let Claude recommend three options in the brief.</p>
+    <p class="hint">Real frames from finished videos. Click one, or let the AI recommend three options in the brief.</p>
     <div class="cards" id="looks"></div>
     <div id="artPick" class="sub">
       <label class="f">Art style</label>
@@ -229,11 +229,11 @@
   <!-- ============ BOTH: effects ============ -->
   <section>
     <h2><span class="num m-edit-n">4</span>Effects and moves</h2>
-    <p class="hint">Best results come from a few moves that match what is being said. Leave it on Claude, or pick the exact ones you want.</p>
+    <p class="hint">Best results come from a few moves that match what is being said. Leave it to the AI, or pick the exact ones you want.</p>
     <div class="pills" data-group="fxmode">
       <span class="pill on" data-v="auto">Claude decides everything</span>
       <span class="pill" data-v="pick">I will pick</span>
-      <span class="pill" data-v="pick-plus">I will pick, Claude may add more where they fit</span>
+      <span class="pill" data-v="pick-plus">I will pick, the AI may add more where they fit</span>
     </div>
     <div class="sub" id="fxpick">
       <div class="m-edit">
@@ -253,7 +253,7 @@
         <div class="cards fx" data-fxgroup="create"></div>
       </div>
       <p class="summary">Selected: <span class="count" id="fxcount">0</span></p>
-      <div class="warn" id="fxwarn">That is a lot of moves for one short video. Claude will use them only where the script gives a reason, and tell you which it skipped.</div>
+      <div class="warn" id="fxwarn">That is a lot of moves for one short video. The AI will use them only where the script gives a reason, and tell you which it skipped.</div>
     </div>
   </section>
 
@@ -297,7 +297,7 @@
     <div class="phone" id="phone"><div class="cap" id="cap"></div></div>
     <div class="summary" id="summary"></div>
     <div class="warn" id="miss"></div>
-    <button class="btn p" id="copy">Copy request for Claude</button>
+    <button class="btn p" id="copy">Copy request for your AI</button>
     <button class="btn s" id="dl">Download edit-request.json</button>
     <button class="btn s" id="show">Show the request text</button>
     <pre id="out" style="display:none"></pre>
@@ -488,7 +488,7 @@ LOOKS.forEach(l=>{
   lc.appendChild(d);
 });
 const rec=document.createElement("div"); rec.className="card"; rec.dataset.id="recommend";
-rec.innerHTML=`<div class="img icon">${iconHTML("ai")}</div><span class="tick">&#10003;</span><div class="t"><b>Recommend for me</b><span>Claude proposes three looks in the brief and you pick.</span></div>`;
+rec.innerHTML=`<div class="img icon">${iconHTML("ai")}</div><span class="tick">&#10003;</span><div class="t"><b>Recommend for me</b><span>The AI proposes three looks in the brief and you pick.</span></div>`;
 rec.onclick=()=>{S.look="recommend";lc.querySelectorAll(".card").forEach(c=>c.classList.toggle("on",c===rec));$("artPick").classList.remove("on");update();};
 lc.appendChild(rec);
 ART.forEach(a=>{const o=document.createElement("option");o.textContent=a;$("artStyle").appendChild(o);});
@@ -537,7 +537,7 @@ function renderPreview(){
   }
   const st=STYLES.find(x=>x.id===S.styles[0]);
   ph.style.backgroundImage = st.img? `url(${T[st.img]})` : "linear-gradient(135deg,#1b2340,#3b2a6b)";
-  $("pvhint").textContent = st.fmt!==S.groups.format ? "This style was built for "+(st.fmt==="vertical"?"vertical":"landscape")+" video. Claude will adapt it." : "Style frame with your caption settings.";
+  $("pvhint").textContent = st.fmt!==S.groups.format ? "This style was built for "+(st.fmt==="vertical"?"vertical":"landscape")+" video. The AI will adapt it." : "Style frame with your caption settings.";
   if(S.groups.capmode==="none"){cap.style.display="none";return;} cap.style.display="block";
   const c=capSettings(); const base={small:land?11:17,medium:land?14:22,large:land?18:30}[c.size];
   cap.className="cap"+(c.look==="box"?" box":"")+(c.look==="pill"?" pill":"");
@@ -583,7 +583,7 @@ function buildRequest(){
     voice:{source:S.groups.voice,character:S.groups.voicegender,tone:S.groups.voicetone,file:S.groups.voice==="own"?"inbox/"+$("ownVoice").value.trim():undefined},
     length:S.groups.length,
     look:l?{route:l.id,name:l.name,art_style:l.id==="art-styles"?$("artStyle").value:undefined}:{route:"recommend three"},
-    explainer_method:$("grammar").value||"Claude chooses",on_screen_words:S.groups.onscreen};
+    explainer_method:$("grammar").value||"AI chooses",on_screen_words:S.groups.onscreen};
 }
 function promptText(r){
   const fx = r.effects.mode==="claude decides" ? "Choose effects and moves yourself, only where the script gives a reason." :
@@ -597,7 +597,7 @@ Full request (JSON):
 ${JSON.stringify(r,null,2)}`;
   if(r.mode==="edit"){
     const cap = r.captions.mode==="custom" ? `custom: ${r.captions.look}, ${r.captions.case} case, ${r.captions.size}, ${r.captions.pos}, ${r.captions.anim}, ${r.captions.words} words, ${r.captions.font}, keywords in brand colour` : r.captions.mode;
-    return `EDIT my footage using this Video Studio request. Follow CLAUDE.md in this project.
+    return `EDIT my footage using this Video Studio request. Follow AGENTS.md in this project.
 
 What I have: ${r.input}
 Files: ${r.files.join(", ")||"<file names>"}
@@ -611,7 +611,7 @@ ${fx}
 ${r.cut_retakes_and_silence?"Cut retakes and dead air first.":"The footage is already cut."}
 ${tail}`;
   }
-  return `MAKE a video from a script using this Video Studio request (skill script-to-video). Follow CLAUDE.md in this project.
+  return `MAKE a video from a script using this Video Studio request (skill script-to-video). Follow AGENTS.md in this project.
 
 Project: ${r.project}
 Audience and goal: ${r.audience_and_goal||"(not given)"}
@@ -634,13 +634,13 @@ function update(){
   if(S.mode==="create"&&r.voice.source==="own"&&!$("ownVoice").value.trim()) miss.push("your recording's file name");
   $("miss").style.display=miss.length?"block":"none"; $("miss").textContent=miss.length?"Still needed: "+miss.join(", ")+".":"";
   $("summary").innerHTML = S.mode==="edit" ?
-    `<b>Edit</b> &middot; ${r.styles.map(s=>s.name).join(" + ")} &middot; ${r.format}<br>Captions: <b>${r.captions.mode}</b><br>Effects: <b>${r.effects.mode==="claude decides"?"Claude decides":n+" picked"}</b><br>Brand colour: <b style="color:${S.color}">${S.color}</b>` :
-    `<b>Make</b> &middot; ${r.look.name||"Claude recommends"} &middot; ${r.format}<br>Voice: <b>${r.language}, ${r.voice.source}</b><br>Devices: <b>${r.effects.mode==="claude decides"?"Claude decides":n+" picked"}</b><br>Brand colour: <b style="color:${S.color}">${S.color}</b>`;
+    `<b>Edit</b> &middot; ${r.styles.map(s=>s.name).join(" + ")} &middot; ${r.format}<br>Captions: <b>${r.captions.mode}</b><br>Effects: <b>${r.effects.mode==="claude decides"?"AI decides":n+" picked"}</b><br>Brand colour: <b style="color:${S.color}">${S.color}</b>` :
+    `<b>Make</b> &middot; ${r.look.name||"AI recommends"} &middot; ${r.format}<br>Voice: <b>${r.language}, ${r.voice.source}</b><br>Devices: <b>${r.effects.mode==="claude decides"?"AI decides":n+" picked"}</b><br>Brand colour: <b style="color:${S.color}">${S.color}</b>`;
   $("out").textContent=promptText(r);
 }
 const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("on");setTimeout(()=>t.classList.remove("on"),2200);};
 $("copy").onclick=async()=>{const txt=promptText(buildRequest());
-  try{await navigator.clipboard.writeText(txt);toast("Copied. Paste it into Claude Code.");}
+  try{await navigator.clipboard.writeText(txt);toast("Copied. Paste it into your AI app.");}
   catch(e){const o=$("out");o.style.display="block";const rg=document.createRange();rg.selectNodeContents(o);const sel=getSelection();sel.removeAllRanges();sel.addRange(rg);toast("Press Ctrl+C (Cmd+C on Mac) to copy");}};
 $("dl").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(buildRequest(),null,2)],{type:"application/json"}));a.download="edit-request.json";a.click();toast("Saved. Move it into the inbox folder.");};
 $("show").onclick=()=>{const o=$("out");o.style.display=o.style.display==="none"?"block":"none";};

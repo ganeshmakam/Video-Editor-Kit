@@ -13,7 +13,7 @@ at them before designing.
 **Never use `ai-editor:style-edit` for this.** Say what the tools can and cannot do before rendering.
 
 Commands run in Git Bash from the project root. `python` for Python (`python3` is a stub here),
-`VPY=/c/Users/abhis/.ai-video-editor/venv/Scripts/python.exe` for faster-whisper, pillow or numpy.
+`VPY=` the kit venv (`.venv/Scripts/python.exe` on Windows, `.venv/bin/python` on Mac) for faster-whisper, pillow or numpy.
 `SK=.claude/skills/marc-style`, `W=videos/<name>-marc`. Check free disk first (`df -h /c`): the machine runs close to full.
 
 

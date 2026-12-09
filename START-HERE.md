@@ -18,14 +18,17 @@ Setup takes about 45 minutes the first time. After that, each video is: pick, pa
 | A Windows 10/11 PC or a Mac | Everything renders on your machine |
 | 16 GB RAM or more (8 GB works, slowly) | Rendering video frames |
 | 30 GB free disk space | Cut-outs, AI images and renders are large |
-| A paid Claude plan | Pro works for setup and short reels. Max is better for regular use |
-| The Claude desktop app | Claude Code runs inside it |
+| An AI app that can run commands on your computer | Claude Code (easiest, used below), or Codex, Gemini CLI, Cursor, VS Code with Copilot, or Antigravity. See "Other AI apps" |
+| A paid plan for that app | For Claude: Pro works for setup and short reels, Max is better for regular use |
 | Optional: a Higgsfield account | AI voices, AI images and AI video for some "make a video" looks |
 | Optional: ElevenLabs | Another source of AI voices |
 
 ---
 
 ## Part 1: One-time setup
+
+These steps use Claude Code. Using Codex, Gemini CLI, Cursor, VS Code or Antigravity instead? Do Step 2 below, then
+follow **Other AI apps** further down, then carry on from Step 7.
 
 ### Step 1. Install the Claude desktop app
 Download it from **claude.com/download**, install it and sign in.
@@ -93,7 +96,7 @@ Double-click `Studio/Video-Studio.html`. It opens in your browser. At the top, c
 3. Choose on-screen words, story devices (or let Claude decide), brand and sound.
 
 ### Step 3. Copy and paste
-Click **Copy request for Claude**, paste it into Claude Code, press Enter.
+Click **Copy request for your AI**, paste it into your AI app (opened on the kit folder), press Enter.
 
 ### Step 4. Approve the brief
 Claude shows a one-page plan with three directions. Reply with your pick, or "go with your recommendation".
@@ -103,6 +106,30 @@ Finished files land in `videos/<project>/output/` (with and without music). Give
 too small", "the card covers her face", "slower voice". When you like a fix, say **"Save this to the skill."**
 
 ---
+
+## Other AI apps
+
+The kit is not tied to Claude. Any of these apps works, as long as it runs **on your computer** (not a web chat),
+because the videos are rendered on your machine. Each app reads the same instructions (`AGENTS.md`) and the same
+skills.
+
+| App | Open the kit | Then paste the setup request (Part 1, Step 5) |
+|---|---|---|
+| **Codex** (OpenAI, CLI or app) | In a terminal: `cd` into the kit folder, run `codex` | Approve commands when asked, or start with `codex --full-auto` |
+| **Gemini CLI** (Google) | In a terminal: `cd` into the kit folder, run `gemini` | Type `/skills list` after setup to check the skills loaded |
+| **Cursor** | File > Open Folder > the kit folder, open the Agent chat | Use Agent mode, not Ask |
+| **VS Code + GitHub Copilot** | File > Open Folder > the kit folder, open Copilot Chat | Switch the chat to **Agent** mode |
+| **Antigravity** (Google) | Open the kit folder as the workspace | Use the agent panel |
+
+Notes:
+- Setup links the skills into a `.agents/skills` folder, which all five apps read. Start a **new chat or session**
+  after setup so the app picks them up.
+- **Higgsfield and ElevenLabs** (optional): add them as MCP servers in your app's MCP settings (for example
+  `codex mcp add`, `gemini mcp add`, Cursor Settings > MCP, VS Code `MCP: Add Server`). Their websites give the
+  server address. Without them, the code-only looks and the free voice still work.
+- Results depend on the model: use the strongest model your plan offers.
+- Web chats (ChatGPT, Gemini or Claude in a browser) cannot run the kit: they cannot reach your files or render
+  on your computer.
 
 ## The styles (editing)
 
@@ -156,7 +183,7 @@ too small", "the card covers her face", "slower voice". When you like a fix, say
 | "command not found" for node, ffmpeg, uv or python | Open a new thread and ask Claude to run setup again |
 | Render is slow or crashes | Close other apps. Tell Claude: "render with one worker" |
 | Disk full | Delete old folders in `videos/` |
-| AI voice or images fail | Check the Higgsfield connector is connected and has credits |
+| AI voice or images fail | Check Higgsfield is connected in your AI app and has credits |
 | Wrong word in captions or voice | Tell Claude the correct word and where it is |
 | Studio "Copy" does nothing | Click "Show the request text" and copy it by hand |
 
@@ -168,7 +195,7 @@ too small", "the card covers her face", "slower voice". When you like a fix, say
 | `inbox/` | Your raw files |
 | `videos/` | One folder per video, finished files in `output/` |
 | `Client/_Template/` | Brand sheet to copy for each brand |
-| `.claude/skills/` | The skills Claude follows |
+| `.claude/skills/` | The skills every AI app follows (setup links them as `.agents/skills/` too) |
 | `creator-teardowns/` | Measured notes on the reference styles |
 | `setup/` | The installers |
-| `CLAUDE.md` | The instructions Claude reads in this folder |
+| `AGENTS.md` | The instructions every AI app reads in this folder (`CLAUDE.md`, `GEMINI.md` point to it) |

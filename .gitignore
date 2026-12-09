@@ -17,6 +17,9 @@ __pycache__/
 # Machine-local Claude Code settings
 .claude/settings.local.json
 
+# Made by setup: a link to .claude/skills for Codex, Gemini CLI, Cursor, VS Code and Antigravity
+.agents/skills
+
 # OS noise
 Thumbs.db
 desktop.ini

@@ -12,7 +12,7 @@ sheets/). `example/` holds the Reel-19 page and its stills: open the stills befo
 **Never use `ai-editor:style-edit` for this.** Its icon diagrams on a beige panel were rejected ("There is no vox style
 in it"). Say what the tools can and cannot do before rendering, not after.
 
-Commands run in Git Bash from the project root, `py` for Python, `VPY=/c/Users/abhis/.ai-video-editor/venv/Scripts/python.exe`
+Commands run in Git Bash from the project root, `py` for Python, `VPY=` the kit venv (`.venv/Scripts/python.exe` on Windows, `.venv/bin/python` on Mac)
 for anything needing pillow or numpy (run it with `-u -X faulthandler`: a native crash otherwise exits 127 with no output).
 `SK=.claude/skills/vox-collage`, `W=videos/<name>-vox`.
 
