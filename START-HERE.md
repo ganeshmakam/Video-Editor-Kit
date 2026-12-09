@@ -115,8 +115,8 @@ skills.
 
 | App | Open the kit | Then paste the setup request (Part 1, Step 5) |
 |---|---|---|
-| **Codex** (OpenAI, CLI or app) | In a terminal: `cd` into the kit folder, run `codex` | Approve commands when asked, or start with `codex --full-auto` |
-| **Gemini CLI** (Google) | In a terminal: `cd` into the kit folder, run `gemini` | Type `/skills list` after setup to check the skills loaded |
+| **Codex** (OpenAI, CLI or app) | In a terminal: `cd` into the kit folder, run `codex` | Say yes when it asks to trust the folder. Approve commands when asked, or start with `codex --full-auto` |
+| **Gemini CLI** (Google) | In a terminal: `cd` into the kit folder, run `gemini` | When it asks, choose **Trust folder**: Gemini ignores the kit's skills in a folder it does not trust. Type `/skills list` after setup to check |
 | **Cursor** | File > Open Folder > the kit folder, open the Agent chat | Use Agent mode, not Ask |
 | **VS Code + GitHub Copilot** | File > Open Folder > the kit folder, open Copilot Chat | Switch the chat to **Agent** mode |
 | **Antigravity** (Google) | Open the kit folder as the workspace | Use the agent panel |
