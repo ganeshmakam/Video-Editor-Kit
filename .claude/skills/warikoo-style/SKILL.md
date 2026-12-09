@@ -14,7 +14,7 @@ the Reel-18 page and stills: open the stills before designing.
 boxes and arrows". Say what the tools can and cannot do before rendering.
 
 Commands run in Git Bash from the project root, `py` for Python,
-`VPY=/c/Users/abhis/.ai-video-editor/venv/Scripts/python.exe` for pillow or numpy (run it with `-u -X faulthandler`).
+`VPY=` the kit venv (`.venv/Scripts/python.exe` on Windows, `.venv/bin/python` on Mac) for pillow or numpy (run it with `-u -X faulthandler`).
 `SK=.claude/skills/warikoo-style`, `W=videos/<name>-warikoo`.
 
 

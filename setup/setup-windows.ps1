@@ -107,5 +107,19 @@ if ($free -lt 20) { Write-Host "[warning] Only $free GB free. Keep 20 GB or more
 else { Write-Host "[ok]      $free GB free disk space" -ForegroundColor Green }
 
 New-Item -ItemType Directory -Force -Path inbox, videos | Out-Null
+
+# Skills for every AI app: .agents/skills is read by Codex, Gemini CLI, Cursor, VS Code and Antigravity.
+# A junction (no admin rights needed) points it at .claude/skills, so there is one copy of every skill.
+New-Item -ItemType Directory -Force -Path .agents | Out-Null
+if (Test-Path ".agents\skills") { Write-Host "[ok]      Skills linked for other AI apps" -ForegroundColor Green }
+else {
+  cmd /c mklink /J ".agents\skills" ".claude\skills" | Out-Null
+  if (Test-Path ".agents\skills\marc-style\SKILL.md") { Write-Host "[ok]      Skills linked for other AI apps" -ForegroundColor Green }
+  else { Write-Host "[problem] Could not link .agents\skills. Other AI apps can still read .claude\skills." -ForegroundColor Yellow }
+}
+
+# Hindi and Chinese file names need UTF-8 Python in every app, not only Claude Code
+[Environment]::SetEnvironmentVariable("PYTHONUTF8", "1", "User"); $env:PYTHONUTF8 = "1"
+
 Write-Host ""
-Write-Host "Done. Go back to Claude Code and type:  setup finished, run the smoke test" -ForegroundColor Cyan
+Write-Host "Done. Go back to your AI app and type:  setup finished, run the smoke test" -ForegroundColor Cyan

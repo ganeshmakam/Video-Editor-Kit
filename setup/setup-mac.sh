@@ -38,4 +38,11 @@ uv run --with playwright playwright install chromium
 
 df -h . | tail -1
 mkdir -p inbox videos
-echo "Done. Go back to Claude Code and type:  setup finished, run the smoke test"
+
+# Skills for every AI app: .agents/skills is read by Codex, Gemini CLI, Cursor, VS Code and Antigravity.
+mkdir -p .agents
+if [[ -e .agents/skills ]]; then ok "Skills linked for other AI apps"
+elif ln -s ../.claude/skills .agents/skills && [[ -f .agents/skills/marc-style/SKILL.md ]]; then ok "Skills linked for other AI apps"
+else miss "Could not link .agents/skills. Other AI apps can still read .claude/skills."; fi
+
+echo "Done. Go back to your AI app and type:  setup finished, run the smoke test"
